@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <!-- Outer warm paper frame -->
+  <rect x="8" y="8" width="904" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="28" y="42" font-size="22" font-weight="700" fill="#1D1916">NIBS 双样本产业转化时间轴：2012 → 2026 源头长跑 vs. 十五年盈利</text>
+  <text x="28" y="66" font-size="14" fill="#6E6256">同一基础科研土壤（2005 NIBS 揭牌），分化出全球肿瘤商业化与小众首创单抗两条路径</text>
+
+  <!-- TOP TRACK: Wang Xiaodong / BeOne Medicines (2005 -> 2026) -->
+  <rect x="28" y="82" width="864" height="160" rx="8" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.8"/>
+  <rect x="28" y="82" width="864" height="32" rx="8" fill="#1A565E"/>
+  <text x="44" y="103" font-size="15" font-weight="700" fill="#FAF7F0">路线 A · 王晓东 × John V. Oyler：百济神州 → BeOne Medicines（全球肿瘤临床与商业化）</text>
+
+  <!-- Timeline horizontal rail A -->
+  <line x1="72" y1="148" x2="848" y2="148" stroke="#1A565E" stroke-width="2.5"/>
+
+  <!-- Node A1: 2005 -->
+  <circle cx="104" cy="148" r="8" fill="#1A565E"/>
+  <text x="104" y="133" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1A565E">2005.12</text>
+  <text x="104" y="174" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">NIBS 正式揭牌</text>
+  <text x="104" y="196" text-anchor="middle" font-size="13" fill="#6E6256">稳定经费+五年评估</text>
+  <text x="104" y="216" text-anchor="middle" font-size="13" fill="#6E6256">凋亡→坏死性凋亡</text>
+
+  <!-- Node A2: 2010 -->
+  <circle cx="282" cy="148" r="8" fill="#1A565E"/>
+  <text x="282" y="133" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1A565E">2010</text>
+  <text x="282" y="174" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">联创百济神州</text>
+  <text x="282" y="196" text-anchor="middle" font-size="13" fill="#6E6256">押注全球肿瘤临床</text>
+  <text x="282" y="216" text-anchor="middle" font-size="13" fill="#6E6256">十余年重资本投入</text>
+
+  <!-- Node A3: 2019 -->
+  <circle cx="460" cy="148" r="8" fill="#1A565E"/>
+  <text x="460" y="133" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1A565E">2019.11</text>
+  <text x="460" y="174" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">泽布替尼获 FDA 批</text>
+  <text x="460" y="196" text-anchor="middle" font-size="13" fill="#6E6256">BTK 抑制剂出海</text>
+  <text x="460" y="216" text-anchor="middle" font-size="13" fill="#6E6256">进入欧美血液肿瘤</text>
+
+  <!-- Node A4: 2025 -->
+  <circle cx="638" cy="148" r="8" fill="#1A565E"/>
+  <text x="638" y="133" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1A565E">2025.05 / 年报</text>
+  <text x="638" y="174" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">更名 BeOne 首盈利</text>
+  <text x="638" y="196" text-anchor="middle" font-size="13" fill="#6E6256">总营收 $53.4 亿</text>
+  <text x="638" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#1A565E">GAAP 净利 $2.869 亿</text>
+
+  <!-- Node A5: 2026 -->
+  <circle cx="812" cy="148" r="9" fill="#1A565E"/>
+  <text x="812" y="133" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1A565E">2026 Q3 / 11 月</text>
+  <text x="812" y="174" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">单季 $18.9 亿</text>
+  <text x="812" y="196" text-anchor="middle" font-size="13" fill="#6E6256">Brukinsa 单季 $14 亿</text>
+  <text x="812" y="216" text-anchor="middle" font-size="13" fill="#6E6256">Cell 报小鼠 TPNCD</text>
+
+  <!-- FULL-WIDTH BRIDGE BADGE -->
+  <rect x="28" y="250" width="864" height="28" rx="6" fill="#F3E5D3" stroke="#8C5E2A" stroke-width="1.3"/>
+  <text x="460" y="269" text-anchor="middle" font-size="13" font-weight="700" fill="#6E491F">2026.04.24 签约（27 日公告）：百济神州就华辉安健三抗 HH160 签选择权（首付 $2,000 万，潜在最高约 $20.2 亿）</text>
+
+  <!-- BOTTOM TRACK: Li Wenhui x Sui Jianhua / Huahui Health (2012 -> 2028) -->
+  <rect x="28" y="286" width="864" height="158" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.8"/>
+  <rect x="28" y="286" width="864" height="32" rx="8" fill="#B2472E"/>
+  <text x="44" y="307" font-size="15" font-weight="700" fill="#FAF7F0">路线 B · 李文辉 × 隋建华：华辉安健（源头受体发现 → 抗 PreS1 全人源单抗，2012 → 2026）</text>
+
+  <!-- Timeline horizontal rail B -->
+  <line x1="72" y1="352" x2="848" y2="352" stroke="#B2472E" stroke-width="2.5"/>
+
+  <!-- Node B1: 2012 -->
+  <circle cx="104" cy="352" r="8" fill="#B2472E"/>
+  <text x="104" y="337" text-anchor="middle" font-size="13.5" font-weight="700" fill="#B2472E">2012.11</text>
+  <text x="104" y="378" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">eLife 发现 NTCP</text>
+  <text x="104" y="400" text-anchor="middle" font-size="13" fill="#6E6256">破四十余年受体悬案</text>
+  <text x="104" y="420" text-anchor="middle" font-size="13" fill="#6E6256">五年静默攻关终破题</text>
+
+  <!-- Node B2: 2015 -->
+  <circle cx="282" cy="352" r="8" fill="#B2472E"/>
+  <text x="282" y="337" text-anchor="middle" font-size="13.5" font-weight="700" fill="#B2472E">2015 → 2017</text>
+  <text x="282" y="378" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">创华辉 / 2H5-A14</text>
+  <text x="282" y="400" text-anchor="middle" font-size="13" fill="#6E6256">全人源 PreS1 单抗</text>
+  <text x="282" y="420" text-anchor="middle" font-size="13" fill="#6E6256">小鼠证 Fc 持续抑制</text>
+
+  <!-- Node B3: 2023-2025 -->
+  <circle cx="460" cy="352" r="8" fill="#B2472E"/>
+  <text x="460" y="337" text-anchor="middle" font-size="13.5" font-weight="700" fill="#B2472E">2023 → 2025</text>
+  <text x="460" y="378" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">HH003-204 IIb 期</text>
+  <text x="460" y="400" text-anchor="middle" font-size="12.5" fill="#6E6256">基线 ALT 异常疗效集 94 例</text>
+  <text x="460" y="420" text-anchor="middle" font-size="13" fill="#6E6256">AASLD / 说明书披露</text>
+
+  <!-- Node B4: 2026.01 -->
+  <circle cx="638" cy="352" r="9" fill="#B2472E"/>
+  <text x="638" y="337" text-anchor="middle" font-size="13.5" font-weight="700" fill="#B2472E">2026.01 / 07</text>
+  <text x="638" y="378" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">NMPA 附条件批准</text>
+  <text x="638" y="400" text-anchor="middle" font-size="13" fill="#6E6256">中国首款丁肝药落地</text>
+  <text x="638" y="420" text-anchor="middle" font-size="13" fill="#6E6256">Cell 报 HBV SCARF2</text>
+
+  <!-- Node B5: 2026.11 -> 2028/2030 -->
+  <circle cx="812" cy="352" r="8" fill="#FAF7F0" stroke="#B2472E" stroke-width="2.5"/>
+  <text x="812" y="337" text-anchor="middle" font-size="13.5" font-weight="700" fill="#9E3B24">2026.11 → 2028+</text>
+  <text x="812" y="378" text-anchor="middle" font-size="13.5" font-weight="700" fill="#9E3B24">医保与确证进展</text>
+  <text x="812" y="400" text-anchor="middle" font-size="13" fill="#6E6256">未见 2026 医保新增</text>
+  <text x="812" y="420" text-anchor="middle" font-size="13" fill="#6E6256">预计 2028.09 主收集</text>
+
+  <!-- Bottom strip -->
+  <rect x="28" y="454" width="864" height="30" rx="6" fill="#EFE4D1"/>
+  <text x="460" y="475" text-anchor="middle" font-size="14" font-weight="700" fill="#3B2E22">周期启示：2012 受体发现至 2026 首药附条件获批历时约十三年，确证试验与支付落地仍是后续考卷。</text>
+</svg>

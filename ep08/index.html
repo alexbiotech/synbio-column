@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#fafafa">
+  <title>EP08 · 三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 · 合成生物学前沿人物专栏</title>
+  <meta name="description" content="从京都大学心肌细胞分选讲起，逐项拆解三组代表性工作的机制细节与证据层级。">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Hui Ning">
+  <meta property="og:title" content="EP08 · 三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 · 合成生物学前沿人物专栏">
+  <meta property="og:description" content="从京都大学心肌细胞分选讲起，逐项拆解三组代表性工作的机制细节与证据层级。">
+  <meta property="og:url" content="https://alexbiotech.github.io/synbio-column/ep08/">
+  <meta property="og:image" content="https://alexbiotech.github.io/synbio-column/ep08/cards/01.webp">
+  <link rel="canonical" href="https://alexbiotech.github.io/synbio-column/ep08/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/column.css?v=1">
+  <script src="../assets/interactions.js" defer></script>
+  <script src="../assets/column.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="site-shell">
+    <header class="masthead">
+      <a href="https://alexbiotech.github.io/zh/" class="identity">宁辉</a>
+      <nav aria-label="栏目与语言"><a href="https://alexbiotech.github.io/zh/principles/">悟道</a><a href="https://alexbiotech.github.io/zh/ai/" class="domain-nav">AI</a><a href="https://alexbiotech.github.io/zh/biotechnology/" class="domain-nav">生物科技</a><a href="https://alexbiotech.github.io/zh/blog/" class="domain-nav">文章</a><a href="https://alexbiotech.github.io/zh/people/" class="domain-nav">人物</a><a href="https://alexbiotech.github.io/zh/about/" class="domain-nav">关于</a><a class="language-switch" href="https://alexbiotech.github.io/" lang="en-US" hreflang="en-US" aria-label="Switch to English">English</a></nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <a href="../" class="back"><span class="link-mark">全部 24 期</span></a>
+      <header class="ep-header">
+        <p class="ep-meta">第一季 · EP08 · RNA 工程特写</p>
+        <h1>三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接</h1>
+        <p class="ep-subtitle">从京都大学心肌细胞分选讲起，逐项拆解三组代表性工作的机制细节与证据层级。</p>
+        <ul class="ep-people"><li><strong>齊藤博英（京都大学 CiRA / 东京大学 IQB）</strong>：研究问题：如何用 miRNA 门控与分体内含肽剪接，压低非靶细胞背景泄漏？</li><li><strong>Anna Blakney（UBC）</strong>：研究问题：saRNA 的载体选择、编码区密码子与小分子可控表达如何落地？</li><li><strong>魏文胜（北京大学 / 昌平实验室）及合作团队</strong>：研究问题：如何借内源 ADAR 结构设计与环状引导 RNA，修饰转录本与外显子剪接？</li></ul>
+        <nav class="topic-jumps" aria-label="本篇导航"><a href="#article">深度长文</a><a href="#cards">10 张图卡</a><a href="#references">参考资料</a></nav>
+      </header>
+      <section class="cards-section" id="cards" aria-label="图文卡片">
+        <div class="cards-bar">
+          <h2>图卡速览（点击放大）</h2>
+          <div class="cards-controls">
+            <span data-cards-status>1 / 10</span>
+            <button type="button" class="cards-btn" data-cards-prev aria-label="向左滚动图卡">←</button>
+            <button type="button" class="cards-btn" data-cards-next aria-label="向右滚动图卡">→</button>
+          </div>
+        </div>
+        <div class="cards-track"><button type="button" class="card-slide" aria-label="查看第 1 张卡片"><img src="cards/01.webp" width="720" height="960" alt="三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 图卡 1" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 2 张卡片"><img src="cards/02.webp" width="720" height="960" alt="三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 图卡 2" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 3 张卡片"><img src="cards/03.webp" width="720" height="960" alt="三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 图卡 3" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 4 张卡片"><img src="cards/04.webp" width="720" height="960" alt="三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 图卡 4" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 5 张卡片"><img src="cards/05.webp" width="720" height="960" alt="三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 图卡 5" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 6 张卡片"><img src="cards/06.webp" width="720" height="960" alt="三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 图卡 6" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 7 张卡片"><img src="cards/07.webp" width="720" height="960" alt="三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 图卡 7" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 8 张卡片"><img src="cards/08.webp" width="720" height="960" alt="三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 图卡 8" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 9 张卡片"><img src="cards/09.webp" width="720" height="960" alt="三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 图卡 9" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 10 张卡片"><img src="cards/10.webp" width="720" height="960" alt="三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 图卡 10" loading="lazy"></button></div>
+      </section>
+      <article class="ep-article" id="article">
+<p>在一次心肌细胞分选实验中，研究者专门挑出荧光较暗的那一批细胞。</p>
+<p>这项 2015 年发表在 <em>Cell Stem Cell</em> 的工作来自京都大学 iPS 细胞研究所（CiRA）。诱导多能干细胞（iPSC）分化出的心肌细胞缺乏理想表面抗体标志物，培养皿里若残留未分化细胞，移植后还有致瘤风险。团队向细胞送入一段合成信使 RNA（mRNA），在其 5' 非翻译区（5'-UTR）嵌入与心肌细胞高表达微小 RNA（miRNA）互补的序列：心肌细胞内高活性 miRNA 压低了这段报告 mRNA 的翻译，使荧光更暗；研究者顺着低荧光信号直接富集出高纯度心肌细胞。</p>
+<p>此后十年，RNA 工程分化出三个具体追问：<strong>怎么限定在哪些细胞表达？怎么让自扩增 RNA 稳定复制并受控开启？怎么在不递送外源编辑酶的前提下，借细胞自带的酶修改转录本或剪接？</strong></p>
+<p>把京都大学与东京大学的<strong>齊藤博英（Hirohide Saito）</strong>、不列颠哥伦比亚大学（UBC）的 <strong>Anna Blakney</strong>，以及北京大学的<strong>魏文胜</strong>及其合作团队并排观察，可以沿着三条独立技术坐标，看清 2025 至 2026 年核酸工程的真实进展与边界。</p>
+<hr />
+<h2>一、齊藤博英：从 5'-UTR 开关到分体内含肽级联</h2>
+<p>京都大学团队早在 2006 年就报告了 iPSC，CiRA 随后成立。齊藤博英在 CiRA 长期从事核糖核蛋白（RNP）与合成 RNA 开关研究，同时在东京大学定量生命科学研究所（IQB）主持实验室。</p>
+<p>2015 年那篇 <em>Cell Stem Cell</em> 论文（由 Miki 等人完成，末位作者为 Yoshinori Yoshida，齊藤共同指导）对比了 miRNA 结合位点放在 5'-UTR 与 3'-UTR 时的调控差异，最终选用 5'-UTR 构型实现心肌细胞富集，并在小鼠中测试了纯化细胞移植；专门识别并清除残留未分化细胞的策略，则在 2016 年的后续研究（Parr 等）中进一步展开。2018 年，京都大学孵化出 <strong>aceRNA Technologies</strong>，据公司公开资料基于 RNA Switch 平台推进再生医学与药物管线。</p>
+<p>单层翻译开关在实验室里容易跑通，推进到治疗载荷时却遇到一个顽固约束：<strong>背景泄漏（leakage）</strong>。不同细胞类型的 miRNA 活性谱往往存在重叠，单靠一层 5'-UTR 结合很难在非靶细胞中把表达压到绝对为零。如果下游编码的是荧光报告蛋白，少量残留信号尚可接受；一旦换成高毒性效应蛋白，关态表达就会迅速压缩安全窗口。</p>
+<p>2025 年，齊藤团队先后发表了两项不同构型的解法。</p>
+<p>7 月在 <em>Nature Communications</em>，Abe 等人与齊藤提出 <strong>分裂 RNA 开关（Split RNA switch）</strong>。他们把目标蛋白拆成两段，接上<strong>分体内含肽（split intein）</strong>，装进两条在 <strong>3' poly(A) 尾之后</strong>带有 miRNA 结合位点的 ON-switch mRNA 中；两段蛋白翻译并在胞内相遇后，由分体内含肽通过蛋白质反式剪接拼出完整活性蛋白。在 <strong>HEK293FT 培养细胞</strong>实验中，采用同一种 miRNA 输入并配合第三条 <strong>leak-canceller 抑漏 RNA</strong>，开态荧光超过了关态的 <strong>25 倍</strong>；多 miRNA 逻辑运算则在同一论文的另一组实验中演示。</p>
+<p>9 月在 <em>Molecular Therapy Nucleic Acids</em>，Masaki、Fujita 与齊藤报道了另一项单分子方案：<strong>ON-OFF 混合 mRNA 开关</strong>。它在 5'-UTR 放入负责关闭的 OFF 模块，并在 <strong>3' 末端 poly(A) 尾之后</strong>接入负责激活的 ON 调节元件（不同于常规 3'-UTR 内部插入）。在小鼠实验中，这套混合开关相比单独的 ON 开关显著压低了肝脏报告基因表达；不过在同一组比较里，单独的 OFF 开关同样表现有效，且开关比高于混合版本。这组数据很诚实地说明：增加调控层级可以换来额外门控能力，却也要为分子复杂度支付幅度代价。</p>
+<hr />
+
+<figure class="column-figure"><img src="svg/fig1_rna_three_routes.svg" alt="三组代表性实验的分子机制与证据标注 — 每条路线解决不同的可控维度；同一张图里把培养细胞、动物模型与人体观察严格标清。"><figcaption><span>三组代表性实验的分子机制与证据标注 — 每条路线解决不同的可控维度；同一张图里把培养细胞、动物模型与人体观察严格标清。</span><a class="figure-zoom" href="svg/fig1_rna_three_routes.svg" target="_blank" rel="noopener noreferrer">放大查看机制图 ↗</a></figcaption></figure>
+<h2>二、Anna Blakney：自扩增 RNA 的载体权衡、密码子陷阱与小分子开关</h2>
+<p>常规 mRNA 进入胞质后按模板直接翻译，表达随降解回落；<strong>自扩增 RNA（self-amplifying RNA，简称 saRNA）</strong>借用了甲病毒（alphavirus）的非结构复制酶（nsP1–nsP4），进入细胞后先翻译出复制酶，既复制全长基因组 RNA，又转录出大量编码目标蛋白的亚基因组 RNA。</p>
+<p>谈论 saRNA 时，外界常把不同实验里的数字揉成一团，读论文时需要把物种、对照与终点严格拆开。在人体疫苗领域，Arcturus 与明治制果开发的 <strong>ARCT-154（Kostaive）</strong>于 <strong>2023 年 11 月获日本正式上市批准</strong>（随后获欧盟与英国批准；另需区分，印度早于 2022 年 6 月对另一款 saRNA 疫苗 <strong>GEMCOVAC-19</strong> 授予紧急使用授权）。在日本开展的三期双盲头对头加强针试验（Oda 等，2024）中，<strong>5 µg ARCT-154</strong> 对比 <strong>30 µg BNT162b2</strong>，第 28 天对原始株的中和免疫应答达到非劣效标准。而在持续时间方面，另一项独立的小鼠递送研究（Opsomer 等，2024）在第 <strong>35 天</strong>仍检测到荧光素酶报告蛋白信号。人体低剂量加强免疫与小鼠报告蛋白检出时长，各自回答的是不同问题，不能笼统当作通用平台常数。</p>
+<p>华盛顿大学生物工程博士、帝国理工 Robin Shattock 组博士后出身的 <strong>Anna Blakney</strong>（现 UBC 副教授），长期在 saRNA 递送与序列工程一线推进。</p>
+<p>她的第一条主线是<strong>载体与长链适配</strong>。塞进全套复制酶后，saRNA 长度往往接近一万个碱基，对载体包封与释放提出截然不同的要求。2020 年，她与末位作者 Molly Stevens 在 <em>ACS Nano</em> 报道了高分子量生物可还原阳离子聚合物 <strong>pABOL</strong>；2021 年，她与 Shattock 团队在 <em>Journal of Controlled Release</em> 的小鼠头对头比较中给出了耐人寻味的分化结果：<strong>所测 pABOL 制剂带来了更高的报告蛋白表达，而所测 LNP 诱导了更强的总体疫苗免疫应答</strong>。载体选择不存在单一赢家，取决于目标是要低免疫原性的蛋白表达，还是高免疫刺激的疫苗佐剂效应。</p>
+<p>另一道长期困扰 saRNA 的难题是<strong>双链 RNA（dsRNA）中间体引发的先天免疫应答</strong>——复制过程生成的 dsRNA 会激活宿主干扰素通路、抑制翻译。2024 年 7 月在线、2025 年 5 月刊出于 <em>Nature Biotechnology</em> 的一项关键研究中，<strong>McGee 等人</strong>（波士顿大学 Grinstaff 团队）打破了「修饰核苷必然阻断复制酶」的旧共识：常规 mRNA 常用的 <strong>N¹-甲基假尿苷（m¹Ψ）</strong>在 saRNA 中会阻断甲病毒复制酶活性，但在所测构型与实验体系中，以 <strong>5-甲基胞苷（m⁵C）、5-甲基尿苷（m⁵U）或 5-羟甲基胞苷（5hmC）</strong>完成对应核苷种类的完全替换，压制了早期干扰素反应并提升效力。</p>
+<p>而到了 2026 年，Blakney 课题组自己交出了一项直指序列底层规律的原创发现。2026 年 9 月发表在 <em>Molecular Therapy</em> 的论文中，Bathula 与 Blakney 团队发现：<strong>即便骨架上的 VEEV 复制酶完好无损，多个治疗性转基因的编码序列本身就会导致整条 saRNA 丧失复制能力</strong>；仅仅对同一蛋白做<strong>同义密码子重优化</strong>，就能把复制能力救回来。这说明在 saRNA 里，编码区不只是写给核糖体看的氨基酸说明书，它的核苷酸组成同时直接决定复制酶能不能顺利跑完全程。</p>
+<p>同年 6 月 23 日，Lisa Opsomer 与 Blakney 在 <em>Nature Biomedical Engineering</em> 发表专题评述（<em>News &amp; Views</em>），解读了 MIT 的 Darrell Irvine 团队（Yousefpour 等）同日刊出的可控 saRNA 临床前研究：研究者通过小分子药物<strong>甲氧苄啶（trimethoprim）调控复制相关蛋白的稳定性</strong>，<strong>给药开启并促进复制与蛋白表达，撤药则下调表达</strong>，为需要调节表达幅度的非疫苗应用提供了可逆调控路径。</p>
+<hr />
+<h2>三、魏文胜：从 ADAR 结构设计到三例 DMD 患儿的早期观察</h2>
+<p>齊藤与 Blakney 的工作集中在「表达外源蛋白」。北京大学与昌平实验室的<strong>魏文胜</strong>团队，则持续推进另一条路线：不向细胞递送外源编辑蛋白，只靠工程化引导 RNA 招募人体细胞天然表达的 <strong>ADAR 脱氨酶</strong>，在 RNA 层面执行腺苷到肌苷（A→I）的定点化学修改。</p>
+<p>因为 <code>I</code> 在翻译时会被核糖体读作 <code>G</code>，这条路线的可编辑碱基变化类型天然受限，但优势在于不改动基因组 DNA，也避开了递送外源细菌源编辑酶的免疫负担。2019 年，Qu、Yi、Zhu 与魏文胜在 <em>Nature Biotechnology</em> 提出 <strong>LEAPER</strong>，用线性引导 RNA（arRNA）验证了内源 ADAR 招募的可行性。</p>
+<p>2022 年，团队在两个不同功能方向上分别推进了环状 RNA：5 月在 <em>Cell</em> 发表编码新冠抗原的环状 RNA 疫苗；6 月在 <em>Nature Biotechnology</em> 推出 <strong>LEAPER 2.0</strong>（Yi 等），把招募 ADAR 的引导 RNA 闭合成环状 <strong>circ-arRNA</strong>。共价闭环抵御了外切酶降解，所测优化环状引导的平均编辑效率达到对应线性对照的约 <strong>3.1 倍</strong>；而邻近腺苷的旁位误编辑下降，则源于团队另行优化了引导 RNA 与靶标的配对结构。产业方面，围绕相关基因与核酸编辑技术路线，国内先后设有<strong>博雅辑因</strong>（成立于 2015 年）与<strong>圆因生物</strong>（成立于 2021 年）。</p>
+<p>2026 年 6 月 10 日在线、7 月 9 日同刊相邻页发表于 <em>Cell</em> 的两篇论文，把这条路线的底层机制与早期人体探索同时推进了一步，但两篇工作的技术底座和适用边界必须分开看。</p>
+<p>第一篇（Song 等）推出 <strong>LEAPER 3.0</strong>。过去设计 arRNA 主要依赖经验筛选，团队结合 <strong>AlphaFold 3</strong> 结构预测、生化实验与细胞测试，系统解析了内源 ADAR1 与 ADAR2 对双链 RNA 的结构偏好差异。通过在引导 RNA 与底物形成的双链中精准引入双凸起等结构特征，研究者在所测位点扩大了可有效编辑的序列范围，并压低了部分邻近腺苷的旁位编辑。</p>
+<p>第二篇（Guo 等，合作方包括<strong>上海儿童医学中心、昆明理工大学与理珀生物</strong>）面向杜氏肌营养不良症（DMD）的临床探索，沿用的是 <strong>LEAPER 2.0</strong> 路线。研究者用腺相关病毒（AAV）递送表达 <code>circ-arRNA</code> 的载体，作用于 DMD 前体 mRNA 的<strong>外显子 51</strong>，通过诱导外显子跳跃恢复阅读框（机制实验发现同时存在 ADAR 依赖与 ADAR 非依赖两种作用）。这里有一个必须写清的分母：<strong>针对外显子 51 的跳跃策略，按突变类型估算潜在适用人群约占 DMD 患者的 13%</strong>（常见引用的「约 80%」指的是把多个不同外显子的跳跃方案加总后的理论覆盖面，并非单个候选药覆盖率，更不是有效率）。</p>
+<p>在临床前与首次人体数据上，论文同样给出了清晰的时间与样本边界。DMD 模型猴单次给药后，抗肌萎缩蛋白恢复与运动改善持续了至少 <strong>1.5 年</strong>，未观察到抗肌萎缩蛋白免疫反应。在人体方面，<strong>3 名适合外显子 51 跳跃的 DMD 患儿接受了候选药 LE051 的同情使用（无同期对照，低剂量 2 人、高剂量 1 人）</strong>。研究者在<strong>第 8 周</strong>肌肉活检中检测到抗肌萎缩蛋白（高剂量患儿达到健康对照的 <strong>2.06%</strong>），并对 3 名患儿随访运动量表 <strong>12 个月</strong>（论文图 7G 的心肺运动试验报告了其中 <strong>1 人</strong>）。观察期内未见治疗相关严重不良事件，出现轻度不良事件。这组无对照个体观察验证了初步可行性与耐受性，尚不足以确认剂量反应关系或总体临床疗效。</p>
+<hr />
+
+<figure class="column-figure"><img src="svg/fig2_rna_bottlenecks.svg" alt="三组工作的证据台阶与不同场景的真实门槛 — 离体分选、肌内疫苗与全身 AAV 疗法考题各异，载体与纯化账本也各不相同。"><figcaption><span>三组工作的证据台阶与不同场景的真实门槛 — 离体分选、肌内疫苗与全身 AAV 疗法考题各异，载体与纯化账本也各不相同。</span><a class="figure-zoom" href="svg/fig2_rna_bottlenecks.svg" target="_blank" rel="noopener noreferrer">放大查看机制图 ↗</a></figcaption></figure>
+<h2>四、回到读者手里的三把尺子</h2>
+<p>三组工作面向不同的应用场景，出口瓶颈也各有侧重。离体细胞分选考纯度、活率与成本；肌内 saRNA 疫苗考长链完整性、密码子复制兼容性与免疫平衡；肌肉遗传病的全身 AAV 递送则考衣壳预存免疫对再次给药的限制、长期随访终点及病毒载体工艺（这与体外合成环状 RNA 制剂的纯化工艺是两套完全不同的 CMC 账本）。</p>
+<p>笔者整理这批 2025–2026 原始论文后，最想留给读者的是三条可直接复用的核对习惯：<strong>看到倍数，先找分母（培养细胞还是动物？开态比关态还是比对照？）；看到持续时间，先找测量对象（报告蛋白信号还是人体免疫应答？）；看到患儿改善，先找人数、随访节点和有无对照组。</strong> 把这三件事核清，前沿核酸药物的真实进展与距离便一目了然。</p>
+<hr />
+<h2 id="references">参考资料</h2>
+<ol>
+<li>Miki, K., Endo, K., Takahashi, S., Funakoshi, S., ... Saito, H., &amp; Yoshida, Y. (2015). Efficient detection and purification of cell populations using synthetic microRNA switches. <em>Cell Stem Cell</em>, 16(6), 699–711. DOI: <a href="https://doi.org/10.1016/j.stem.2015.04.005" target="_blank" rel="noopener noreferrer"><code>10.1016/j.stem.2015.04.005</code></a>.</li>
+<li>Parr, C. J. C., Katayama, S., Miki, K., Kuang, Y., Yoshida, Y., Morizane, A., ... &amp; Saito, H. (2016). MicroRNA-302 switch to identify and eliminate undifferentiated human pluripotent stem cells. <em>Scientific Reports</em>, 6, 32532. DOI: <a href="https://doi.org/10.1038/srep32532" target="_blank" rel="noopener noreferrer"><code>10.1038/srep32532</code></a>.</li>
+<li>Abe, I., Ohno, H., Mochizuki, M., ... &amp; Saito, H. (2025). Split RNA switch orchestrates pre- and post-translational control to enable cell type-specific gene expression. <em>Nature Communications</em>, 16, 5362. DOI: <a href="https://doi.org/10.1038/s41467-025-60392-2" target="_blank" rel="noopener noreferrer"><code>10.1038/s41467-025-60392-2</code></a>.</li>
+<li>Masaki, K., Fujita, Y., &amp; Saito, H. (2025). MicroRNA-responsive ON-OFF hybrid mRNA switch for precise protein expression control. <em>Molecular Therapy Nucleic Acids</em>, 36, 102609. DOI: <a href="https://doi.org/10.1016/j.omtn.2025.102609" target="_blank" rel="noopener noreferrer"><code>10.1016/j.omtn.2025.102609</code></a>.</li>
+<li>Blakney, A. K., Zhu, Y., McKay, P. F., Bouton, C. R., ... &amp; Stevens, M. M. (2020). Big is beautiful: Enhanced saRNA delivery and immunogenicity by a higher molecular weight, bioreducible, cationic polymer. <em>ACS Nano</em>, 14(5), 5711–5727. DOI: <a href="https://doi.org/10.1021/acsnano.0c00326" target="_blank" rel="noopener noreferrer"><code>10.1021/acsnano.0c00326</code></a>.</li>
+<li>Blakney, A. K., McKay, P. F., Hu, K., ... &amp; Shattock, R. J. (2021). Polymeric and lipid nanoparticles for delivery of self-amplifying RNA vaccines. <em>Journal of Controlled Release</em>, 338, 201–210. DOI: <a href="https://doi.org/10.1016/j.jconrel.2021.08.029" target="_blank" rel="noopener noreferrer"><code>10.1016/j.jconrel.2021.08.029</code></a>.</li>
+<li>Oda, Y., Kumagai, Y., Kanai, M., ... &amp; Walson, J. L. (2024). Immunogenicity and safety of a booster dose of a self-amplifying RNA COVID-19 vaccine (ARCT-154) versus BNT162b2 mRNA COVID-19 vaccine. <em>The Lancet Infectious Diseases</em>, 24(4), 351–360. DOI: <a href="https://doi.org/10.1016/S1473-3099(23)00650-3" target="_blank" rel="noopener noreferrer"><code>10.1016/S1473-3099(23)00650-3</code></a>.</li>
+<li>Opsomer, L., Jana, S., Mertens, I., ... &amp; Sanders, N. N. (2024). Efficient in vitro and in vivo transfection of self-amplifying mRNA with linear poly(propylenimine) and poly(ethylenimine-propylenimine) random copolymers as non-viral carriers. <em>Journal of Materials Chemistry B</em>, 12, 3927–3946. DOI: <a href="https://doi.org/10.1039/D3TB03003B" target="_blank" rel="noopener noreferrer"><code>10.1039/D3TB03003B</code></a>.</li>
+<li>McGee, J. E., Kirsch, J. R., Kenney, D., ... &amp; Grinstaff, M. W. (2025; online 2024-07-08). Complete substitution with modified nucleotides in self-amplifying RNA suppresses the interferon response and increases potency. <em>Nature Biotechnology</em>, 43(5), 720–726. DOI: <a href="https://doi.org/10.1038/s41587-024-02306-z" target="_blank" rel="noopener noreferrer"><code>10.1038/s41587-024-02306-z</code></a>.</li>
+<li>Yousefpour, P., Gregory, J. R., Si, K., ... &amp; Irvine, D. J. (2026). Engineering drug-responsive replication machinery for precise control of self-amplifying RNA. <em>Nature Biomedical Engineering</em> (2026-06-23). DOI: <a href="https://doi.org/10.1038/s41551-026-01723-6" target="_blank" rel="noopener noreferrer"><code>10.1038/s41551-026-01723-6</code></a>; Opsomer, L., &amp; Blakney, A. K. (2026). Towards controllable self-amplifying RNA (<em>News &amp; Views</em>). <em>Nature Biomedical Engineering</em> (2026-06-23). DOI: <a href="https://doi.org/10.1038/s41551-026-01726-3" target="_blank" rel="noopener noreferrer"><code>10.1038/s41551-026-01726-3</code></a>.</li>
+<li>Bathula, N. V., Soriano, S. K. V., Huang, C., Jan, E., ... &amp; Blakney, A. K. (2026; online 2026-07-08). Transgene sequence codon optimization and composition determines replication competence of self-amplifying RNA. <em>Molecular Therapy</em>, 34(9), 5352–5365. DOI: <a href="https://doi.org/10.1016/j.ymthe.2026.07.004" target="_blank" rel="noopener noreferrer"><code>10.1016/j.ymthe.2026.07.004</code></a>.</li>
+<li>Qu, L., Yi, Z., Zhu, S., ... &amp; Wei, W. (2019). Programmable RNA editing by recruiting endogenous ADAR using engineered RNAs. <em>Nature Biotechnology</em>, 37(9), 1059–1069. DOI: <a href="https://doi.org/10.1038/s41587-019-0178-z" target="_blank" rel="noopener noreferrer"><code>10.1038/s41587-019-0178-z</code></a>.</li>
+<li>Qu, L., Yi, Z., Shen, Y., Lin, L., ... &amp; Wei, W. (2022). Circular RNA vaccines against SARS-CoV-2 and emerging variants. <em>Cell</em>, 185(10), 1728–1744. DOI: <a href="https://doi.org/10.1016/j.cell.2022.03.044" target="_blank" rel="noopener noreferrer"><code>10.1016/j.cell.2022.03.044</code></a>.</li>
+<li>Yi, Z., Qu, L., Tang, H., ... &amp; Wei, W. (2022). Engineered circular ADAR-recruiting RNAs increase the efficiency and fidelity of RNA editing in vitro and in vivo. <em>Nature Biotechnology</em>, 40(6), 946–955. DOI: <a href="https://doi.org/10.1038/s41587-021-01180-3" target="_blank" rel="noopener noreferrer"><code>10.1038/s41587-021-01180-3</code></a>.</li>
+<li>Song, D., Liu, G., Zhang, W., Ren, J., ... &amp; Wei, W. (2026; online 2026-06-10). RNA structure programs endogenous ADAR for precise and efficient editing. <em>Cell</em>, 189(14), 4359–4376.e27. DOI: <a href="https://doi.org/10.1016/j.cell.2026.04.047" target="_blank" rel="noopener noreferrer"><code>10.1016/j.cell.2026.04.047</code></a>.</li>
+<li>Guo, W., Tang, H., Yi, Z., Zhang, T., ... &amp; Wei, W. (2026; online 2026-06-10). Long-term reversal of Duchenne muscular dystrophy via circular arRNA-guided exon skipping in monkeys and humans. <em>Cell</em>, 189(14), 4377–4395.e20. DOI: <a href="https://doi.org/10.1016/j.cell.2026.05.030" target="_blank" rel="noopener noreferrer"><code>10.1016/j.cell.2026.05.030</code></a>.</li>
+</ol>
+
+      </article>
+      <nav class="ep-pager" aria-label="上下期切换"><a href="../ep07/" class="prev"><span>← 上一期 · EP07</span>220 万美元之后：Jennifer Doudna 与张锋的 2026 硬墙</a><a href="../ep09/" class="next"><span>下一期 · EP09 →</span>给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物</a></nav>
+    </main>
+    <footer>
+      <a href="mailto:nh21@tsinghua.org.cn">nh21@tsinghua.org.cn</a>
+      <nav aria-label="公开主页">
+        <a href="https://alexbiotech.github.io/zh/about/">关于</a>
+        <a href="https://scholar.google.com/citations?user=Jzg5EIkAAAAJ" lang="en">Google Scholar</a>
+        <a href="https://orcid.org/0000-0002-6909-4282" lang="en">ORCID</a>
+        <a href="https://x.com/Alex_BioMed" lang="en">X @Alex_BioMed</a>
+        <a href="https://x.com/AI4BioTech" lang="en">X @AI4BioTech</a>
+        <a href="https://xhslink.cn/o/5ass9Ix9ue5" rel="noopener noreferrer" title="小红书号：446535242">小红书</a>
+        <a href="https://alexbiotech.github.io/zh/feed.xml" lang="en">RSS</a>
+      </nav>
+    </footer>
+  </div>
+  <dialog id="card-dialog" aria-label="卡片大图">
+    <div class="dialog-frame">
+      <img src="cards/01.webp" alt="三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接 图卡 1">
+      <div class="dialog-bar">
+        <button type="button" data-dialog-prev aria-label="上一张">← 上一张</button>
+        <span data-dialog-idx>1 / 10</span>
+        <button type="button" data-dialog-next aria-label="下一张">下一张 →</button>
+        <button type="button" data-dialog-close aria-label="关闭">关闭</button>
+      </div>
+    </div>
+  </dialog>
+  <div class="pointer-halo" aria-hidden="true"></div>
+</body>
+</html>

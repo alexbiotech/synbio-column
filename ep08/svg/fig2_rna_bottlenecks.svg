@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <rect x="8" y="8" width="904" height="484" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <text x="30" y="50" font-size="24" font-weight="700" fill="#1D1916">证据台阶与场景门槛：三组实验站在不同起跑线上</text>
+  <text x="30" y="78" font-size="16" fill="#6E6256">按“培养细胞 / 动物模型 / 人体观察”分栏，再对应各自真实工程约束</text>
+
+  <!-- Row 1: Saito -->
+  <rect x="26" y="102" width="868" height="114" rx="9" fill="#FFFFFF" stroke="#B2472E" stroke-width="1.8"/>
+  <rect x="42" y="118" width="166" height="82" rx="6" fill="#FDF2EE"/>
+  <text x="125" y="152" text-anchor="middle" font-size="18.5" font-weight="700" fill="#B2472E">齊藤博英</text>
+  <text x="125" y="180" text-anchor="middle" font-size="14.5" fill="#6E3B2E">RNA 开关门控</text>
+  <text x="228" y="138" font-size="16.5" font-weight="700" fill="#1D1916">证据：培养细胞（Split &gt;25× 含抑漏 RNA）+ 小鼠（混合开关 / 移植）</text>
+  <text x="228" y="168" font-size="15.5" fill="#3A3129">门槛：离体分选看纯度、活率与成本；体内应用需应对不同细胞</text>
+  <text x="228" y="194" font-size="15.5" fill="#3A3129">miRNA 表达重叠，以及叠加调控层带来的分子复杂度与幅度权衡。</text>
+
+  <!-- Row 2: Blakney -->
+  <rect x="26" y="232" width="868" height="114" rx="9" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8"/>
+  <rect x="42" y="248" width="166" height="82" rx="6" fill="#EDF5F5"/>
+  <text x="125" y="282" text-anchor="middle" font-size="18.5" font-weight="700" fill="#1A565E">Anna Blakney</text>
+  <text x="125" y="310" text-anchor="middle" font-size="14.5" fill="#2A5860">自扩增 saRNA</text>
+  <text x="228" y="268" font-size="16.5" font-weight="700" fill="#1D1916">证据：疫苗已获批（Kostaive 5 µg）+ 临床前载体 / 密码子 / 可控研究</text>
+  <text x="228" y="298" font-size="15.5" fill="#3A3129">门槛：肌内疫苗已过审批；非疫苗治疗需同步解决万碱基长链完整性、</text>
+  <text x="228" y="324" font-size="15.5" fill="#3A3129">编码区同义密码子复制兼容性、dsRNA 先天免疫与小分子可控性。</text>
+
+  <!-- Row 3: Wei -->
+  <rect x="26" y="362" width="868" height="114" rx="9" fill="#FFFFFF" stroke="#8C5624" stroke-width="1.8"/>
+  <rect x="42" y="378" width="166" height="82" rx="6" fill="#F8F1E7"/>
+  <text x="125" y="412" text-anchor="middle" font-size="18.5" font-weight="700" fill="#8C5624">魏文胜及合作者</text>
+  <text x="125" y="440" text-anchor="middle" font-size="14.5" fill="#6E4A24">环状引导 RNA</text>
+  <text x="228" y="398" font-size="16.5" font-weight="700" fill="#1D1916">证据：LEAPER 3.0 细胞/生化 + LE051 猴 ≥1.5 年 &amp; 3 例无对照观察</text>
+  <text x="228" y="428" font-size="15.5" fill="#3A3129">门槛：全身 AAV 受衣壳预存免疫与重复给药限制，且待大队列对照</text>
+  <text x="228" y="454" font-size="15.5" fill="#3A3129">验证疗效；AAV 载体工艺与体外合成环状 RNA 纯化分属不同 CMC 账本。</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#7A6B5C"/>
+    </marker>
+    <marker id="arrRed2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="8" y="8" width="904" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+
+  <!-- Layer 1: Standalone & partial-coupled verified modules -->
+  <text x="28" y="38" font-size="16.5" font-weight="700" fill="#1A565E">第一层：单模块与局部共存均已验证（2026 年已有表达 + DNA 复制 + 脂质合成共存）</text>
+
+  <rect x="28" y="50" width="204" height="92" rx="8" fill="#EEF6F7" stroke="#8EB7BC" stroke-width="1.5"/>
+  <text x="130" y="74" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1A565E">1. 无细胞基因表达</text>
+  <text x="130" y="98" text-anchor="middle" font-size="13" fill="#3B3128">PURE 体系（2001 原始</text>
+  <text x="130" y="120" text-anchor="middle" font-size="13" fill="#6E6256">体相批次约 160 µg/mL/h）</text>
+
+  <rect x="248" y="50" width="204" height="92" rx="8" fill="#EEF6F7" stroke="#8EB7BC" stroke-width="1.5"/>
+  <text x="350" y="74" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1A565E">2. 空间定位标尺</text>
+  <text x="350" y="98" text-anchor="middle" font-size="13" fill="#3B3128">MinDE 反应—扩散行波</text>
+  <text x="350" y="120" text-anchor="middle" font-size="13" fill="#6E6256">ATP 驱动定位囊泡赤道</text>
+
+  <rect x="468" y="50" width="204" height="92" rx="8" fill="#EBF4F0" stroke="#85B89A" stroke-width="1.5"/>
+  <text x="570" y="74" text-anchor="middle" font-size="14.5" font-weight="700" fill="#205C3A">3. 收缩与膜颈剪断</text>
+  <text x="570" y="98" text-anchor="middle" font-size="13" fill="#3B3128">FtsZ-366-mts + cytoFtsN</text>
+  <text x="570" y="120" text-anchor="middle" font-size="13" fill="#6E6256">Dynamin A 剪外塑哑铃颈</text>
+
+  <rect x="688" y="50" width="204" height="92" rx="8" fill="#EBF4F0" stroke="#85B89A" stroke-width="1.5"/>
+  <text x="790" y="74" text-anchor="middle" font-size="14.5" font-weight="700" fill="#205C3A">4. DNA 折叠与膜生长</text>
+  <text x="790" y="98" text-anchor="middle" font-size="13" fill="#3B3128">condensin 最高 1,500 bp/s</text>
+  <text x="790" y="120" text-anchor="middle" font-size="13" fill="#6E6256">脂质翻转促对称芽(光照断)</text>
+
+  <!-- Down arrows into coupling gap -->
+  <line x1="130" y1="144" x2="130" y2="174" stroke="#B2472E" stroke-width="2" marker-end="url(#arrRed2)"/>
+  <line x1="350" y1="144" x2="350" y2="174" stroke="#B2472E" stroke-width="2" marker-end="url(#arrRed2)"/>
+  <line x1="570" y1="144" x2="570" y2="174" stroke="#B2472E" stroke-width="2" marker-end="url(#arrRed2)"/>
+  <line x1="790" y1="144" x2="790" y2="174" stroke="#B2472E" stroke-width="2" marker-end="url(#arrRed2)"/>
+
+  <!-- Layer 2: The 4 Hard Coupling Walls (1:1 synced with master article) -->
+  <rect x="28" y="180" width="864" height="150" rx="10" fill="#FDF3EF" stroke="#B2472E" stroke-width="2"/>
+  <text x="46" y="208" font-size="16" font-weight="700" fill="#B2472E">第二层：迈向「可持续自维持细胞周期」的四道动力学硬墙（截至 2026 年 11 月）</text>
+
+  <rect x="44" y="222" width="198" height="94" rx="6" fill="#FFFFFF" stroke="#D59A8B" stroke-width="1.4"/>
+  <text x="143" y="245" text-anchor="middle" font-size="14" font-weight="700" fill="#8F3722">① 能量再生与物质交换</text>
+  <text x="143" y="269" text-anchor="middle" font-size="13" fill="#3B3128">批次受底物/pH/Mg 制约</text>
+  <text x="143" y="291" text-anchor="middle" font-size="13" fill="#3B3128">须可控进料排废防漏大分子</text>
+
+  <rect x="256" y="222" width="198" height="94" rx="6" fill="#FFFFFF" stroke="#D59A8B" stroke-width="1.4"/>
+  <text x="355" y="245" text-anchor="middle" font-size="14" font-weight="700" fill="#8F3722">② 核糖体与翻译自更新</text>
+  <text x="355" y="269" text-anchor="middle" font-size="13" fill="#3B3128">部分组分自合成已有进展</text>
+  <text x="355" y="291" text-anchor="middle" font-size="13" fill="#3B3128">囊泡整套更新防逐代稀释</text>
+
+  <rect x="468" y="222" width="198" height="94" rx="6" fill="#FFFFFF" stroke="#D59A8B" stroke-width="1.4"/>
+  <text x="567" y="245" text-anchor="middle" font-size="14" font-weight="700" fill="#8F3722">③ 生长复制与分裂同步</text>
+  <text x="567" y="269" text-anchor="middle" font-size="13" fill="#3B3128">速率失配易致空泡或丢 DNA</text>
+  <text x="567" y="291" text-anchor="middle" font-size="13" fill="#3B3128">须脱除外塑/光照等外力</text>
+
+  <rect x="680" y="222" width="198" height="94" rx="6" fill="#FFFFFF" stroke="#D59A8B" stroke-width="1.4"/>
+  <text x="779" y="245" text-anchor="middle" font-size="14" font-weight="700" fill="#8F3722">④ 化学与物理窗口兼容</text>
+  <text x="779" y="269" text-anchor="middle" font-size="13" fill="#3B3128">离子强度、大分子拥挤度</text>
+  <text x="779" y="291" text-anchor="middle" font-size="13" fill="#3B3128">与膜张力须跨代稳定耦合</text>
+
+  <!-- Down arrow into strategic paths -->
+  <line x1="460" y1="332" x2="460" y2="358" stroke="#7A6B5C" stroke-width="2.4" marker-end="url(#arrDark)"/>
+
+  <!-- Layer 3: Global parallel approaches -->
+  <rect x="28" y="364" width="864" height="114" rx="10" fill="#FFFDF8" stroke="#C5B090" stroke-width="1.6"/>
+  <text x="46" y="390" font-size="16" font-weight="700" fill="#1D1916">第三层：全球并行推进（在理性设计之上叠加高通量筛选、AI 与实验室进化）</text>
+
+  <rect x="44" y="402" width="268" height="64" rx="6" fill="#EEF6F7" stroke="#8EB7BC" stroke-width="1.3"/>
+  <text x="178" y="426" text-anchor="middle" font-size="14" font-weight="700" fill="#1A565E">德国 PUREdrop（2026.08）</text>
+  <text x="178" y="449" text-anchor="middle" font-size="13" fill="#3B3128">油包水皮升级液滴 + 96 孔板筛涌现</text>
+
+  <rect x="326" y="402" width="268" height="64" rx="6" fill="#F6F1E6" stroke="#C5B090" stroke-width="1.3"/>
+  <text x="460" y="426" text-anchor="middle" font-size="14" font-weight="700" fill="#8C5E2A">荷兰 EVOLF（2024–2034）</text>
+  <text x="460" y="449" text-anchor="middle" font-size="13" fill="#3B3128">近 4,000 万欧 · AI 筛选 + 定向进化</text>
+
+  <rect x="608" y="402" width="268" height="64" rx="6" fill="#EBF4F0" stroke="#85B89A" stroke-width="1.3"/>
+  <text x="742" y="426" text-anchor="middle" font-size="14" font-weight="700" fill="#205C3A">SynCell Asia（未来十年规划）</text>
+  <text x="742" y="449" text-anchor="middle" font-size="13" fill="#3B3128">ProtoCell → AutoCell（≥10 次分裂）</text>
+</svg>

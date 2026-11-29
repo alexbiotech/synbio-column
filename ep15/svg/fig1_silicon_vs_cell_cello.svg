@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#6E6256"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Ideal Abstraction vs Cellular Constraints -->
+  <rect x="8" y="8" width="440" height="504" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="24" y="22" width="196" height="28" rx="5" fill="#B2472E"/>
+  <text x="122" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFDF8">01 · 抽象蓝图遭遇三约束</text>
+  <text x="24" y="76" font-size="19.5" font-weight="700" fill="#1D1916">硅芯片隐喻 vs. 活细胞现实</text>
+
+  <!-- Top box: Endy 2005 4-layer stack -->
+  <rect x="24" y="92" width="408" height="122" rx="8" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.5"/>
+  <text x="38" y="116" font-size="14" font-weight="700" fill="#8C5624">2005 抽象层次（Endy, Nature）</text>
+
+  <rect x="38" y="128" width="84" height="36" rx="5" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.4"/>
+  <text x="80" y="151" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3A3129">DNA 碱基</text>
+  <line x1="124" y1="146" x2="138" y2="146" stroke="#6E6256" stroke-width="2" marker-end="url(#arrDark)"/>
+
+  <rect x="142" y="128" width="84" height="36" rx="5" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.4"/>
+  <text x="184" y="151" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3A3129">标准元件</text>
+  <line x1="228" y1="146" x2="242" y2="146" stroke="#6E6256" stroke-width="2" marker-end="url(#arrDark)"/>
+
+  <rect x="246" y="128" width="80" height="36" rx="5" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.4"/>
+  <text x="286" y="151" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3A3129">功能器件</text>
+  <line x1="328" y1="146" x2="342" y2="146" stroke="#6E6256" stroke-width="2" marker-end="url(#arrDark)"/>
+
+  <rect x="346" y="128" width="74" height="36" rx="5" fill="#FDECE6" stroke="#B2472E" stroke-width="1.5"/>
+  <text x="383" y="151" text-anchor="middle" font-size="13.5" font-weight="700" fill="#B2472E">生物系统</text>
+
+  <text x="38" y="196" font-size="13" fill="#6E6256">设想：标准化与设计制造解耦，上层免管底层细节</text>
+
+  <!-- Arrow down hitting 3 constraints -->
+  <line x1="228" y1="216" x2="228" y2="242" stroke="#B2472E" stroke-width="2.4" marker-end="url(#arrRed)"/>
+  <text x="242" y="235" font-size="13" font-weight="700" fill="#B2472E">受控与开放环境均遇耦合阻力</text>
+
+  <!-- Wall 1 -->
+  <rect x="24" y="248" width="408" height="74" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.6"/>
+  <rect x="36" y="262" width="96" height="24" rx="4" fill="#FDECE6"/>
+  <text x="84" y="279" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">约束 ① 上下文</text>
+  <text x="142" y="279" font-size="14" font-weight="700" fill="#1D1916">无物理导线，元件挤在分子汤中串扰</text>
+  <text x="36" y="307" font-size="13" fill="#5A4E43">换邻位序列、底盘或培养基即漂移（Cardinale 2012）</text>
+
+  <!-- Wall 2 -->
+  <rect x="24" y="335" width="408" height="74" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.6"/>
+  <rect x="36" y="349" width="96" height="24" rx="4" fill="#FDECE6"/>
+  <text x="84" y="366" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">约束 ② 负担</text>
+  <text x="142" y="366" font-size="14" font-weight="700" fill="#1D1916">外源线路抢占宿主聚合酶与核糖体</text>
+  <text x="36" y="394" font-size="13" fill="#5A4E43">耗竭产能拖慢生长并改写动力学（Ceroni 2015）</text>
+
+  <!-- Wall 3 -->
+  <rect x="24" y="422" width="408" height="76" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.6"/>
+  <rect x="36" y="436" width="96" height="24" rx="4" fill="#FDECE6"/>
+  <text x="84" y="453" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">约束 ③ 进化</text>
+  <text x="142" y="453" font-size="14" font-weight="700" fill="#1D1916">传代选择淘汰高表达与重复片段线路</text>
+  <text x="36" y="481" font-size="13" fill="#5A4E43">192 群体证实逃逸突变体适应度更高（Sleight 2013）</text>
+
+  <!-- Right Panel: Voigt's Cello Compiler Stack & 2026 Living Circuit Board -->
+  <rect x="466" y="8" width="446" height="504" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="482" y="22" width="212" height="28" rx="5" fill="#1A565E"/>
+  <text x="588" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF">02 · Voigt 的两步工程解法</text>
+  <text x="482" y="76" font-size="19.5" font-weight="700" fill="#1D1916">Cello 编译栈 → 活体电路板</text>
+
+  <!-- Cello 1.0 stack -->
+  <rect x="482" y="92" width="414" height="244" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.6"/>
+  <text x="498" y="117" font-size="14.5" font-weight="700" fill="#1A565E">A. 胞内绝缘：Cello 编译栈（Science 2016）</text>
+
+  <!-- Step 1 -->
+  <rect x="500" y="130" width="378" height="36" rx="5" fill="#E8F1F1" stroke="#1A565E" stroke-width="1.3"/>
+  <text x="689" y="153" text-anchor="middle" font-size="13.5" font-weight="700" fill="#163E44">① Verilog 文本代码（高层逻辑规则）</text>
+  <line x1="689" y1="167" x2="689" y2="181" stroke="#1A565E" stroke-width="2" marker-end="url(#arrTeal)"/>
+
+  <!-- Step 2 -->
+  <rect x="500" y="185" width="378" height="42" rx="5" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.4"/>
+  <text x="689" y="204" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1A565E">② 核酶绝缘元件隔离 NOT / NOR 阻遏门</text>
+  <text x="689" y="221" text-anchor="middle" font-size="12.5" fill="#4A4037">按实测传递函数自动指派，降低邻位上下文串扰</text>
+  <line x1="689" y1="228" x2="689" y2="242" stroke="#1A565E" stroke-width="2" marker-end="url(#arrTeal)"/>
+
+  <!-- Step 3 -->
+  <rect x="500" y="246" width="378" height="36" rx="5" fill="#1A565E"/>
+  <text x="689" y="269" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">③ 输出 DNA 序列（零手工调参直接合成）</text>
+
+  <!-- Result bar -->
+  <rect x="500" y="292" width="378" height="34" rx="5" fill="#F3EADF"/>
+  <text x="689" y="314" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3A3129">大肠杆菌实测：45/60 全对 · 92% 输出状态命中</text>
+
+  <!-- Arrow from A to B -->
+  <line x1="689" y1="338" x2="689" y2="360" stroke="#1A565E" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+  <text x="702" y="354" font-size="13" font-weight="600" fill="#1A565E">探索多细胞空间计算</text>
+
+  <!-- Box B: 2026 Living Circuit Boards -->
+  <rect x="482" y="364" width="414" height="134" rx="8" fill="#FFFDF8" stroke="#8C5624" stroke-width="1.7"/>
+  <text x="498" y="390" font-size="14.5" font-weight="700" fill="#8C5624">B. 空间布线：活体电路板（Nat Chem Biol 2026）</text>
+
+  <!-- 5 printed bacterial dots diagram -->
+  <circle cx="534" cy="424" r="14" fill="#1A565E"/>
+  <text x="534" y="429" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">N</text>
+  <line x1="550" y1="424" x2="578" y2="424" stroke="#8C5624" stroke-width="2" marker-end="url(#arrDark)"/>
+  <rect x="582" y="411" width="60" height="26" rx="13" fill="#F5ECE0" stroke="#8C5624" stroke-width="1.5"/>
+  <text x="612" y="429" text-anchor="middle" font-size="12.5" font-weight="700" fill="#543414">中继×3</text>
+  <line x1="644" y1="424" x2="672" y2="424" stroke="#8C5624" stroke-width="2" marker-end="url(#arrDark)"/>
+  <circle cx="690" cy="424" r="14" fill="#B2472E"/>
+  <text x="690" y="429" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">P</text>
+  <text x="716" y="421" font-size="13" font-weight="700" fill="#1D1916">预建 5 种工程菌</text>
+  <text x="716" y="439" font-size="12.5" fill="#6E6256">声学打印于固体平板</text>
+
+  <text x="498" y="467" font-size="13" fill="#3A3129">• 重配电路时改排布即可切半/全加器，无需再改基因</text>
+  <text x="498" y="488" font-size="12.5" fill="#6E6256">• 证据边界：目前属受控固体平板验证，非开放农田</text>
+</svg>

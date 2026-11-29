@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrRed2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrTeal2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+    <marker id="arrOchre2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#8C5624"/>
+    </marker>
+  </defs>
+
+  <!-- Shared Origin Header Banner -->
+  <rect x="110" y="10" width="700" height="58" rx="10" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.8"/>
+  <text x="460" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1916">同源起点（2000–2005）：细菌线路 × BioBricks × 工程三支柱</text>
+  <text x="460" y="56" text-anchor="middle" font-size="13" fill="#5A4E43">三位宗师把工程抽象带入农田、肿瘤临床与生物安全监测（2011 → 2026）</text>
+
+  <!-- Three Trident Branches -->
+  <path d="M 460 68 L 460 88 L 154 88 L 154 106" fill="none" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal2)"/>
+  <line x1="460" y1="68" x2="460" y2="106" stroke="#B2472E" stroke-width="2.4" marker-end="url(#arrRed2)"/>
+  <path d="M 460 68 L 460 88 L 766 88 L 766 106" fill="none" stroke="#8C5624" stroke-width="2.4" marker-end="url(#arrOchre2)"/>
+
+  <!-- Column 1: Christopher A. Voigt -->
+  <rect x="8" y="112" width="294" height="398" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="22" y="126" width="164" height="28" rx="5" fill="#1A565E"/>
+  <text x="104" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">分支 01 · 农田与电路</text>
+  <text x="22" y="180" font-size="19.5" font-weight="700" fill="#1D1916">Christopher Voigt</text>
+  <text x="22" y="202" font-size="13.5" fill="#5A4E43">MIT · Cello / Pivot Bio / Asimov</text>
+
+  <rect x="22" y="218" width="266" height="84" rx="8" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.5"/>
+  <text x="34" y="241" font-size="13.5" font-weight="700" fill="#1A565E">核心工程抓手</text>
+  <text x="34" y="265" font-size="13" fill="#3A3129">• Cello 45/60 全对；5 菌空间布线</text>
+  <text x="34" y="288" font-size="13" fill="#3A3129">• 改造根际菌调控以增强田间固氮</text>
+
+  <rect x="22" y="314" width="266" height="84" rx="8" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.5"/>
+  <text x="34" y="337" font-size="13.5" font-weight="700" fill="#163E44">已达商业规模（公司口径）</text>
+  <text x="34" y="361" font-size="13" fill="#3A3129">• Pivot Bio 2023 营收破 1 亿美元</text>
+  <text x="34" y="384" font-size="13" fill="#3A3129">• 北美多季累计应用近 2,000 万英亩</text>
+
+  <rect x="22" y="410" width="266" height="88" rx="8" fill="#E9F0EF"/>
+  <text x="34" y="433" font-size="13.5" font-weight="700" fill="#163E44">独立验证与现实边界</text>
+  <text x="34" y="457" font-size="12.5" fill="#26343C">• SF2080：27 项玉米试验仅 1 显著增产</text>
+  <text x="34" y="480" font-size="12.5" fill="#26343C">• 未测 G3 · 效果受土温湿与菌群影响</text>
+
+  <!-- Column 2: Ron Weiss -->
+  <rect x="313" y="112" width="294" height="398" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="327" y="126" width="164" height="28" rx="5" fill="#B2472E"/>
+  <text x="409" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">分支 02 · 临床 RNA</text>
+  <text x="327" y="180" font-size="19.5" font-weight="700" fill="#1D1916">Ron Weiss</text>
+  <text x="327" y="202" font-size="13.5" fill="#5A4E43">MIT · Strand Therapeutics</text>
+
+  <rect x="327" y="218" width="266" height="84" rx="8" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.5"/>
+  <text x="339" y="241" font-size="13.5" font-weight="700" fill="#B2472E">核心工程抓手</text>
+  <text x="339" y="265" font-size="13" fill="#3A3129">• 纯 RNA 线路规避潜在 DNA 整合</text>
+  <text x="339" y="288" font-size="13" fill="#3A3129">• 001 瘤内；003 静脉带 miRNA 门</text>
+
+  <rect x="327" y="314" width="266" height="84" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.5"/>
+  <text x="339" y="337" font-size="13.5" font-weight="700" fill="#8C2F1B">融资与 SITC 2026 读数</text>
+  <text x="339" y="361" font-size="13" fill="#3A3129">• 2025.08 获 1.53 亿美元 B 轮融资</text>
+  <text x="339" y="384" font-size="13" fill="#3A3129">• 100 µg 黑色素瘤 5/15 缓解（33%）</text>
+
+  <rect x="327" y="410" width="266" height="88" rx="8" fill="#FDECE6"/>
+  <text x="339" y="433" font-size="13.5" font-weight="700" fill="#8C2F1B">安全性与对照边界（全剂量 n=39）</text>
+  <text x="339" y="457" font-size="12.5" fill="#4A2E25">• ≥3 级相关不良事件 38.5% · CRS 35.9%</text>
+  <text x="339" y="480" font-size="12.5" fill="#4A2E25">• ≥3 级 CRS 1 例 · 无对照 · 003 无读数</text>
+
+  <!-- Column 3: Drew Endy -->
+  <rect x="618" y="112" width="294" height="398" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="632" y="126" width="164" height="28" rx="5" fill="#8C5624"/>
+  <text x="714" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">分支 03 · 生物情报</text>
+  <text x="632" y="180" font-size="19.5" font-weight="700" fill="#1D1916">Drew Endy</text>
+  <text x="632" y="202" font-size="13.5" fill="#5A4E43">Stanford · 胡佛研究所 BSL</text>
+
+  <rect x="632" y="218" width="266" height="84" rx="8" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.5"/>
+  <text x="644" y="241" font-size="13.5" font-weight="700" fill="#8C5624">核心治理抓手</text>
+  <text x="644" y="265" font-size="13" fill="#3A3129">• 2024.12 Science：38 人镜像预警</text>
+  <text x="644" y="288" font-size="13" fill="#3A3129">• 2025.10 蓝图：无靶向宏基因组监测</text>
+
+  <rect x="632" y="314" width="266" height="84" rx="8" fill="#FFFDF8" stroke="#8C5624" stroke-width="1.5"/>
+  <text x="644" y="337" font-size="13.5" font-weight="700" fill="#543414">政策推进与单点展示</text>
+  <text x="644" y="361" font-size="13" fill="#3A3129">• 承接 Knight 2024 生物情报（BIOINT）</text>
+  <text x="644" y="384" font-size="13" fill="#3A3129">• 2026.04 BLISS 展示空气采样设备</text>
+
+  <rect x="632" y="410" width="266" height="88" rx="8" fill="#F3EAE0"/>
+  <text x="644" y="433" font-size="13.5" font-weight="700" fill="#543414">尚未验证的治理账本</text>
+  <text x="644" y="457" font-size="12.5" fill="#4A3824">• 未见全美/跨国常设预算与运行评估</text>
+  <text x="644" y="480" font-size="12.5" fill="#4A3824">• 核酸隐私、误报处置与跨境互信待解</text>
+</svg>

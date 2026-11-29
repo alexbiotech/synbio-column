@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+    <marker id="arrGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#7A6B5C"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: George Church / eGenesis -->
+  <rect x="8" y="8" width="442" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="26" y="42" font-size="21" font-weight="700" fill="#1D1916">向外改写基因组 · Church / eGenesis</text>
+  <text x="26" y="65" font-size="13.5" fill="#6E6256">Nature 2023 · NEJM 2025 · The Lancet 2026</text>
+
+  <!-- 69 Edits Stack -->
+  <rect x="24" y="80" width="410" height="142" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="2"/>
+  <text x="40" y="106" font-size="15.5" font-weight="700" fill="#B2472E">69 处基因组编辑（3KO.7TG.RI / EGEN-2784）</text>
+
+  <rect x="38" y="118" width="120" height="90" rx="6" fill="#FDF3EF" stroke="#D59A8B" stroke-width="1.4"/>
+  <text x="98" y="145" text-anchor="middle" font-size="22" font-weight="700" fill="#B2472E">3 KO</text>
+  <text x="98" y="168" text-anchor="middle" font-size="14" font-weight="600" fill="#3B3128">聚糖抗原敲除</text>
+  <text x="98" y="191" text-anchor="middle" font-size="13.5" fill="#6E6256">降超急性排斥</text>
+
+  <rect x="169" y="118" width="120" height="90" rx="6" fill="#EEF6F7" stroke="#8EB7BC" stroke-width="1.4"/>
+  <text x="229" y="145" text-anchor="middle" font-size="22" font-weight="700" fill="#1A565E">7 TG</text>
+  <text x="229" y="168" text-anchor="middle" font-size="14" font-weight="600" fill="#3B3128">人源转基因</text>
+  <text x="229" y="191" text-anchor="middle" font-size="13.5" fill="#6E6256">调补体/凝血/炎</text>
+
+  <rect x="300" y="118" width="120" height="90" rx="6" fill="#F6F1E6" stroke="#C5B090" stroke-width="1.4"/>
+  <text x="360" y="145" text-anchor="middle" font-size="22" font-weight="700" fill="#8C5E2A">59 RI</text>
+  <text x="360" y="168" text-anchor="middle" font-size="14" font-weight="600" fill="#3B3128">PERV 失活</text>
+  <text x="360" y="191" text-anchor="middle" font-size="13.5" fill="#6E6256">降低传播风险</text>
+
+  <line x1="229" y1="224" x2="229" y2="246" stroke="#B2472E" stroke-width="2.4" marker-end="url(#arrRed)"/>
+
+  <!-- Animal + Human data strictly separated -->
+  <rect x="24" y="252" width="410" height="134" rx="8" fill="#FFFFFF" stroke="#E2D9C9" stroke-width="1.5"/>
+  <text x="40" y="277" font-size="15" font-weight="700" fill="#1D1916">动物分组与前四例公开人体受者</text>
+  <text x="40" y="303" font-size="14" fill="#3B3128">• 猴合并(n=15)中位 176 天 vs 对照(n=6) 24 天</text>
+  <text x="40" y="325" font-size="13.5" fill="#6E6256">  （最长 758 天属未失活 PERV 的 3KO.7TG 组）</text>
+  <text x="40" y="350" font-size="14" fill="#3B3128">• 论文：Slayman 52天；Andrews 271天→透析82天桥接</text>
+  <text x="40" y="374" font-size="14" fill="#B2472E" font-weight="600">• 公告：Falco 满 1 年（累计 6 例 · RESTORE 获准）</text>
+
+  <!-- Boundary box -->
+  <rect x="24" y="398" width="410" height="78" rx="8" fill="#F5E9DC" stroke="#D7B89C" stroke-width="1.4"/>
+  <text x="40" y="423" font-size="14.5" font-weight="700" fill="#8F3722">限定边界（The Lancet 2026 病理提示）</text>
+  <text x="40" y="446" font-size="13.5" fill="#3B3128">仍需强效免疫抑制；晚期微血管损伤伴巨噬/NK</text>
+  <text x="40" y="466" font-size="13.5" fill="#3B3128">浸润提示先天免疫参与，失功机制仍可能涉多因素。</text>
+
+  <!-- Right panel: Yamanaka OSKM vs Deng CiPS (cleanly separated chains) -->
+  <rect x="470" y="8" width="442" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="488" y="42" font-size="21" font-weight="700" fill="#1D1916">向内重编程细胞 · 邓宏魁 vs 山中伸弥</text>
+  <text x="488" y="65" font-size="13.5" fill="#6E6256">Yamanaka 2006/09 · Deng 2024 / 2025 / 2026</text>
+
+  <!-- Track A: OSKM clean main chain + 2009 side note -->
+  <rect x="486" y="80" width="410" height="100" rx="8" fill="#FFFFFF" stroke="#C9B9A6" stroke-width="1.5"/>
+  <text x="502" y="104" font-size="15" font-weight="700" fill="#6E5A49">转录因子路线：OSKM（山中伸弥 · 2006/2007）</text>
+  <rect x="502" y="114" width="128" height="34" rx="6" fill="#F5EFE6" stroke="#B7A38E" stroke-width="1.4"/>
+  <text x="566" y="136" text-anchor="middle" font-size="14" font-weight="600" fill="#4A4037">体细胞 + OSKM</text>
+  <line x1="634" y1="131" x2="674" y2="131" stroke="#7A6B5C" stroke-width="2" marker-end="url(#arrGray)"/>
+  <rect x="680" y="114" width="200" height="34" rx="6" fill="#F5EFE6" stroke="#B7A38E" stroke-width="1.4"/>
+  <text x="780" y="136" text-anchor="middle" font-size="14" font-weight="600" fill="#4A4037">iPSC（2026 附条件获批）</text>
+  <text x="502" y="169" font-size="13.5" fill="#8F3722">2009 机制旁注：p53 限制效率；敲除易放行 DNA 损伤</text>
+
+  <!-- Track B: Clinical main chain (2024 ADSC) -->
+  <rect x="486" y="192" width="410" height="110" rx="8" fill="#FFFDF8" stroke="#1A565E" stroke-width="2"/>
+  <text x="502" y="217" font-size="15.5" font-weight="700" fill="#1A565E">临床主链：化学重编程自体胰岛（Cell 2024 · n=1）</text>
+
+  <rect x="502" y="230" width="116" height="56" rx="6" fill="#EEF6F7" stroke="#1A565E" stroke-width="1.5"/>
+  <text x="560" y="254" text-anchor="middle" font-size="14" font-weight="700" fill="#1A565E">脂肪基质细胞</text>
+  <text x="560" y="274" text-anchor="middle" font-size="13.5" fill="#4A4037">患者 ADSC</text>
+
+  <line x1="620" y1="258" x2="646" y2="258" stroke="#1A565E" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+
+  <rect x="650" y="230" width="102" height="56" rx="6" fill="#E9F3EC" stroke="#2F7D4E" stroke-width="1.5"/>
+  <text x="701" y="254" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7D4E">CiPSC</text>
+  <text x="701" y="274" text-anchor="middle" font-size="13.5" fill="#3B3128">化学小分子</text>
+
+  <line x1="754" y1="258" x2="780" y2="258" stroke="#1A565E" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+
+  <rect x="784" y="230" width="98" height="56" rx="6" fill="#EEF6F7" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="833" y="254" text-anchor="middle" font-size="14" font-weight="700" fill="#1A565E">自体胰岛</text>
+  <text x="833" y="274" text-anchor="middle" font-size="13.5" fill="#3B3128">腹直肌前鞘</text>
+
+  <!-- Two independent follow-up breakthroughs (NOT spliced into 2024 clinical chain) -->
+  <rect x="486" y="312" width="410" height="74" rx="8" fill="#EBF4F0" stroke="#85B89A" stroke-width="1.4"/>
+  <text x="502" y="336" font-size="14.5" font-weight="700" fill="#205C3A">两项独立后续进展（非 2024 首例材料来源）</text>
+  <text x="502" y="357" font-size="13.5" fill="#2E3D34">• 2025 CSC：单滴指尖血化学重编程建系（逾百克隆）</text>
+  <text x="502" y="377" font-size="13.5" fill="#2E3D34">• 2026 Cell：p53 遏制过度 EMT、借 BTG2 护航基因组稳定</text>
+
+  <!-- Clinical boundary box -->
+  <rect x="486" y="398" width="410" height="78" rx="8" fill="#E9F2F3" stroke="#9EC2C7" stroke-width="1.4"/>
+  <text x="502" y="423" font-size="14.5" font-weight="700" fill="#1A565E">证据分层与关键前提（n=1）</text>
+  <text x="502" y="446" font-size="13.5" fill="#2E3A3C">2024 论文报 1 年；2026.07 团队更新停外源胰岛素近 3 年</text>
+  <text x="502" y="466" font-size="13.5" fill="#8F3722" font-weight="600">前提：患者原服肝移植免疫抑制剂，无药抗自身免疫待验。</text>
+</svg>

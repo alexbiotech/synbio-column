@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <rect x="8" y="8" width="904" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="28" y="42" font-size="22" font-weight="700" fill="#1D1916">第一季二十六年（2000 → 2026）：四个工程层面及其验证难题</text>
+  <text x="28" y="66" font-size="14" fill="#6E6256">按工程对象分列四个层面（非单调物理尺寸）：每进入一个新层面，系统验证门槛都显著抬升</text>
+
+  <!-- Band 1: Bacterial Circuits & Recoded Genome -->
+  <rect x="28" y="84" width="566" height="78" rx="8" fill="#FFFDF8" stroke="#6E6256" stroke-width="1.8"/>
+  <rect x="40" y="96" width="112" height="54" rx="6" fill="#6E6256"/>
+  <text x="96" y="120" text-anchor="middle" font-size="15" font-weight="700" fill="#FAF5EB">细菌与密码</text>
+  <text x="96" y="140" text-anchor="middle" font-size="13" fill="#EAE4DC">2000 → 2013</text>
+  <text x="168" y="114" font-size="16" font-weight="700" fill="#1D1916">EP01 / EP05 / EP12：基因开关与全基因组重编码</text>
+  <text x="168" y="139" font-size="14" fill="#3B3128">细菌开关振荡器 → MAGE 并行编辑 → C321.ΔA 改 321 处 UAG</text>
+
+  <rect x="608" y="84" width="284" height="78" rx="8" fill="#F3EFEA" stroke="#C5B9A6" stroke-width="1.5"/>
+  <text x="624" y="112" font-size="15" font-weight="700" fill="#4A4037">验证难题：噪声与隐性约束</text>
+  <text x="624" y="137" font-size="14" fill="#3B3128">单细胞随机失步；42 必需基因</text>
+  <text x="624" y="155" font-size="14" fill="#3B3128">改写即暴露未知存活限制。</text>
+
+  <!-- Band 2: Molecular Design & Delivery -->
+  <rect x="28" y="174" width="566" height="78" rx="8" fill="#FFFDF8" stroke="#8C5E2A" stroke-width="1.8"/>
+  <rect x="40" y="186" width="112" height="54" rx="6" fill="#8C5E2A"/>
+  <text x="96" y="210" text-anchor="middle" font-size="15" font-weight="700" fill="#FAF5EB">分子与递送</text>
+  <text x="96" y="230" text-anchor="middle" font-size="13" fill="#F3E5D3">2014 → 2026</text>
+  <text x="168" y="204" font-size="16" font-weight="700" fill="#1D1916">EP02–EP11：蛋白设计 × 精准编辑 × RNA × 衣壳</text>
+  <text x="168" y="229" font-size="14" fill="#3B3128">RFD4 / 碱基先导编辑 / Evo 2 / saRNA / Dyno AI 衣壳</text>
+
+  <rect x="608" y="174" width="284" height="78" rx="8" fill="#F6F1E6" stroke="#C5B090" stroke-width="1.5"/>
+  <text x="624" y="202" font-size="15" font-weight="700" fill="#6E491F">验证难题：肝外递送与载荷</text>
+  <text x="624" y="227" font-size="14" fill="#3B3128">AAV 仅约 4.7 kb 且易滞肝；</text>
+  <text x="624" y="245" font-size="14" fill="#3B3128">AI 预测仍需湿实验与支付检验。</text>
+
+  <!-- Band 3: Cell Fate Reprogramming -->
+  <rect x="28" y="264" width="566" height="78" rx="8" fill="#FFFDF8" stroke="#1A565E" stroke-width="2"/>
+  <rect x="40" y="276" width="112" height="54" rx="6" fill="#1A565E"/>
+  <text x="96" y="300" text-anchor="middle" font-size="15" font-weight="700" fill="#FAF5EB">细胞命运层</text>
+  <text x="96" y="320" text-anchor="middle" font-size="13" fill="#D4ECEF">2006 → 2026</text>
+  <text x="168" y="294" font-size="16" font-weight="700" fill="#1D1916">EP09 / EP12：CiPS × 同种异体 iPSC × 活细胞药</text>
+  <text x="168" y="319" font-size="14" fill="#3B3128">脂肪源 CiPS 胰岛(1年论文/近3年更新)·日本首批 iPS 附条件获批</text>
+
+  <rect x="608" y="264" width="284" height="78" rx="8" fill="#EEF6F7" stroke="#8EB7BC" stroke-width="1.5"/>
+  <text x="624" y="292" font-size="15" font-weight="700" fill="#1A565E">验证难题：自身免疫与量产</text>
+  <text x="624" y="317" font-size="14" fill="#3B3128">无药抗自身免疫待验；功能细胞</text>
+  <text x="624" y="335" font-size="14" fill="#3B3128">制备一致性与上市后 7 年验证。</text>
+
+  <!-- Band 4: Xenotransplantation & Morphogenesis -->
+  <rect x="28" y="354" width="566" height="78" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="2"/>
+  <rect x="40" y="366" width="112" height="54" rx="6" fill="#B2472E"/>
+  <text x="96" y="390" text-anchor="middle" font-size="15" font-weight="700" fill="#FAF5EB">器官与组织</text>
+  <text x="96" y="410" text-anchor="middle" font-size="13" fill="#F8E2DC">2015 → 2026</text>
+  <text x="168" y="384" font-size="16" font-weight="700" fill="#1D1916">EP12：异种猪肾 × 生物电集体塑形</text>
+  <text x="168" y="409" font-size="14" fill="#3B3128">EGEN-2784（271 天论文 / 满 1 年公告）· Levin「认知胶水」</text>
+
+  <rect x="608" y="354" width="284" height="78" rx="8" fill="#FDF3EF" stroke="#D59A8B" stroke-width="1.5"/>
+  <text x="624" y="382" font-size="15" font-weight="700" fill="#8F3722">验证难题：先天免疫与微血管</text>
+  <text x="624" y="407" font-size="14" fill="#3B3128">强免疫抑制下仍有晚期微血管</text>
+  <text x="624" y="425" font-size="14" fill="#3B3128">损伤；器官级形态仍难编程。</text>
+
+  <!-- Bottom takeaway strip -->
+  <rect x="28" y="444" width="864" height="36" rx="6" fill="#EFE4D1"/>
+  <text x="460" y="467" text-anchor="middle" font-size="14.5" font-weight="700" fill="#3B2E22">第一季收官判断：从分子工具走向细胞和器官，免疫相容性、制备一致性与长期随访决定临床落地。</text>
+</svg>

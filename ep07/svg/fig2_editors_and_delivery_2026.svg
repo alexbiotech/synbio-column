@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <!-- Left Panel: Payload Shrinking -->
+  <rect x="8" y="8" width="442" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="26" y="44" font-size="22" font-weight="700" fill="#1D1916">载荷瘦身 · 蛋白编码长度对比</text>
+  <text x="26" y="68" font-size="13" fill="#6E6256">张锋团队挖掘自然界 RNA 引导核酸酶（单位：氨基酸 aa）</text>
+
+  <!-- AAV reference dashed line -->
+  <line x1="416" y1="84" x2="416" y2="386" stroke="#B2472E" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="410" y="98" text-anchor="end" font-size="13" font-weight="700" fill="#B2472E">AAV ~4.7 kb 编码负担参考*</text>
+
+  <!-- Bar 1: SpCas9 (1368 aa) -->
+  <text x="26" y="122" font-size="14" font-weight="700" fill="#1D1916">SpCas9（2012/2013）</text>
+  <rect x="26" y="130" width="358" height="25" rx="5" fill="#B2472E"/>
+  <text x="374" y="147" text-anchor="end" font-size="13" font-weight="700" fill="#FFFFFF">1,368 aa（约 4.1 kb · 需 PAM）</text>
+
+  <!-- Bar 2: Large Cas12 (e.g. Cas12a) -->
+  <text x="26" y="178" font-size="14" font-weight="700" fill="#1D1916">常见大型 Cas12（如 Cas12a，2015）</text>
+  <rect x="26" y="186" width="310" height="25" rx="5" fill="#8C5E2A"/>
+  <text x="326" y="203" text-anchor="end" font-size="13" font-weight="700" fill="#FFFFFF">1,000–1,500 aa（Cas12a 富 T PAM）</text>
+
+  <!-- Bar 3: Fanzor (400-700 aa) -->
+  <text x="26" y="234" font-size="14" font-weight="700" fill="#1D1916">Fanzor（2023 Nature · 真核）</text>
+  <rect x="26" y="242" width="160" height="25" rx="5" fill="#1A565E"/>
+  <text x="196" y="259" font-size="13" font-weight="700" fill="#1A565E">400–700 aa（利于 AAV 装载）</text>
+
+  <!-- Bar 4: OMEGA IscB / TnpB -->
+  <text x="26" y="290" font-size="14" font-weight="700" fill="#1D1916">OMEGA：IscB / TnpB（2021 Science）</text>
+  <rect x="26" y="298" width="122" height="25" rx="5" fill="#2A727B"/>
+  <text x="158" y="315" font-size="13" font-weight="700" fill="#1A565E">~400–500 aa（推定原核祖先）</text>
+
+  <!-- Bar 5: TIGR-Tas / TasR (331 aa) -->
+  <text x="26" y="346" font-size="14" font-weight="700" fill="#1D1916">TIGR-Tas：TasR（2025 Science）</text>
+  <rect x="26" y="354" width="88" height="25" rx="5" fill="#2F7D4E"/>
+  <text x="124" y="371" font-size="13" font-weight="700" fill="#2F7D4E">331 aa（约 1/4 · 无 PAM）</text>
+
+  <!-- Honesty Box Left -->
+  <rect x="26" y="396" width="406" height="80" rx="8" fill="#FFFFFF" stroke="#E2D9C9" stroke-width="1.5"/>
+  <text x="40" y="420" font-size="13.5" font-weight="700" fill="#B2472E">边界：编码变短 ≠ 临床即用</text>
+  <text x="40" y="442" font-size="13" fill="#4A4037">天然 TasR 人类细胞峰值 0.8%–3.6%（CXCR4），待优化</text>
+  <text x="40" y="464" font-size="13" fill="#6E6256">*注：条长仅计蛋白编码负担，完整 AAV 盒另含调控元件</text>
+
+  <!-- Right Panel: Extrahepatic Delivery Toolbox -->
+  <rect x="470" y="8" width="442" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="486" y="44" font-size="22" font-weight="700" fill="#1D1916">肝外体内递送 · 2024–2026 工具箱</text>
+  <text x="486" y="68" font-size="13" fill="#6E6256">按验证阶段拆分四类非病毒递送的实测进展与边界</text>
+
+  <!-- Lane 1: tLNP & RNP-LNP (separated maturities!) -->
+  <rect x="486" y="86" width="410" height="80" rx="8" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.8"/>
+  <rect x="498" y="96" width="136" height="23" rx="5" fill="#1A565E"/>
+  <text x="566" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">tLNP / RNP-LNP</text>
+  <text x="644" y="112" font-size="13" font-weight="700" fill="#1A565E">临床前候选 / 小鼠验证</text>
+  <text x="498" y="136" font-size="13" fill="#1D1916">• Aera AERA-109：CAR mRNA（猴用抗 CD20 替代）</text>
+  <text x="498" y="156" font-size="13" fill="#6E6256">• Doudna 组 iGeoCas9：野生型鼠肺 SFTPC indel 19%</text>
+
+  <!-- Lane 2: EDV / miniEDV -->
+  <rect x="486" y="174" width="410" height="80" rx="8" fill="#FFFDF8" stroke="#8C5E2A" stroke-width="1.8"/>
+  <rect x="498" y="184" width="136" height="23" rx="5" fill="#8C5E2A"/>
+  <text x="566" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">EDV → miniEDV</text>
+  <text x="644" y="200" font-size="13" font-weight="700" fill="#8C5E2A">Doudna 组 · 抗体定向包膜</text>
+  <text x="498" y="224" font-size="13" fill="#1D1916">• Cas9-EDV：人源化鼠造 CAR-T（清 B 效果不一）</text>
+  <text x="498" y="244" font-size="13" fill="#6E6256">• miniEDV（2025 PNAS）：去 80% 病毒残基，直径缩 25%</text>
+
+  <!-- Lane 3: eCIS / SPEAR -->
+  <rect x="486" y="262" width="410" height="80" rx="8" fill="#FFFDF8" stroke="#2F7D4E" stroke-width="1.8"/>
+  <rect x="498" y="272" width="136" height="23" rx="5" fill="#2F7D4E"/>
+  <text x="566" y="288" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">eCIS → SPEAR</text>
+  <text x="644" y="288" font-size="13" font-weight="700" fill="#2F7D4E">张锋组 · 细菌纳米注射器</text>
+  <text x="498" y="312" font-size="13" fill="#1D1916">• 2023 Nature：体外递 Cas9，鼠脑局部注射递 Cre</text>
+  <text x="498" y="332" font-size="13" fill="#6E6256">• 2026 Nat Biotechnol：SPEAR 体外装 RNP 与 ssDNA</text>
+
+  <!-- Lane 4: dArc1 preprint -->
+  <rect x="486" y="350" width="410" height="80" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.8"/>
+  <rect x="498" y="360" width="136" height="23" rx="5" fill="#B2472E"/>
+  <text x="566" y="376" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">dArc1（预印本）</text>
+  <text x="644" y="376" font-size="13" font-weight="700" fill="#B2472E">张锋组 · 2026.05 无细胞衣壳</text>
+  <text x="498" y="400" font-size="13" fill="#1D1916">• 经 SORCS2，两次肌注 mdx 鼠最高约 18% 切除</text>
+  <text x="498" y="420" font-size="13" fill="#B2472E">• 血清失稳（静脉肝低表达），暂限局部（未评议）</text>
+
+  <!-- Bottom Shared Bottleneck -->
+  <rect x="486" y="438" width="410" height="38" rx="7" fill="#1D1916"/>
+  <text x="691" y="462" text-anchor="middle" font-size="13" font-weight="700" fill="#FAF7F0">待跨关口：血清稳定性 · 靶向效率 · CMC 放大与免疫原性</text>
+</svg>

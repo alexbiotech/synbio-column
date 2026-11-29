@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+    <marker id="arrOchre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#8C5624"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Three Hard Engineering Walls -->
+  <rect x="8" y="8" width="438" height="504" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="24" y="22" width="214" height="28" rx="5" fill="#B2472E"/>
+  <text x="131" y="42" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">01 · 活细胞疗法的三道硬墙</text>
+  <text x="24" y="76" font-size="19" font-weight="700" fill="#1D1916">走出培养皿后的工程现实</text>
+
+  <!-- Context analogy strip -->
+  <rect x="24" y="92" width="406" height="58" rx="8" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.4"/>
+  <text x="38" y="116" font-size="13.5" font-weight="700" fill="#543414">传统工程细胞 = 隔着毛玻璃的密室药房</text>
+  <text x="38" y="138" font-size="12.5" fill="#5A4E43">下单慢、门缝漏药，植入久了屋外还糊满纤维瘢痕</text>
+
+  <!-- Wall 1: Slow -->
+  <rect x="24" y="166" width="406" height="98" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.6"/>
+  <rect x="36" y="180" width="94" height="24" rx="4" fill="#FDECE6"/>
+  <text x="83" y="197" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">硬墙 ① 慢</text>
+  <text x="142" y="197" font-size="14.5" font-weight="700" fill="#1D1916">转录–翻译流水线耗时数小时</text>
+  <text x="36" y="225" font-size="13" fill="#3A3129">• 激活启动子 → mRNA → 翻译折叠 → 胞外分泌</text>
+  <text x="36" y="249" font-size="12.5" fill="#6E6256">• 难追餐后半小时血糖飙升、急性血栓或突发剧痛</text>
+
+  <!-- Wall 2: Leaky -->
+  <rect x="24" y="280" width="406" height="98" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.6"/>
+  <rect x="36" y="294" width="94" height="24" rx="4" fill="#FDECE6"/>
+  <text x="83" y="311" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">硬墙 ② 漏</text>
+  <text x="142" y="311" font-size="14.5" font-weight="700" fill="#1D1916">启动子关态存在本底泄漏</text>
+  <text x="36" y="339" font-size="13" fill="#3A3129">• 换作溶瘤病毒 E1A、溶栓酶或镇痛肽即变全身毒性</text>
+  <text x="36" y="363" font-size="12.5" fill="#6E6256">• 单层启动子漏水易被病毒复制指数级放大</text>
+
+  <!-- Wall 3: Hard to Deliver -->
+  <rect x="24" y="394" width="406" height="104" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.6"/>
+  <rect x="36" y="408" width="110" height="24" rx="4" fill="#FDECE6"/>
+  <text x="91" y="425" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">硬墙 ③ 难递送</text>
+  <text x="158" y="425" font-size="14.5" font-weight="700" fill="#1D1916">微囊纤维化与病毒载体瓶颈</text>
+  <text x="36" y="453" font-size="13" fill="#3A3129">• 藻酸盐微囊易引巨噬细胞纤维包被（Vegas 2016）</text>
+  <text x="36" y="478" font-size="12.5" fill="#6E6256">• 病毒面临包装上限、人群预存中和抗体与重复给药限制</text>
+
+  <!-- Right Panel: Mechanism Shift from Transcription to ERAD -->
+  <rect x="462" y="8" width="450" height="504" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="478" y="22" width="248" height="28" rx="5" fill="#1A565E"/>
+  <text x="602" y="42" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">02 · 调控层级下沉：速度与代价对照</text>
+  <text x="478" y="76" font-size="19" font-weight="700" fill="#1D1916">转录级 → 囊泡胞吐 → ERAD 拯救</text>
+
+  <!-- Tier A: Transcriptional -->
+  <rect x="478" y="92" width="418" height="104" rx="8" fill="#FFFFFF" stroke="#CBBCA6" stroke-width="1.5"/>
+  <rect x="492" y="104" width="128" height="24" rx="4" fill="#EFE6D6"/>
+  <text x="556" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#543414">A. 转录级开关</text>
+  <text x="630" y="121" font-size="13" font-weight="700" fill="#8C5624">数小时级：2016 仿 β / DART</text>
+  <text x="492" y="152" font-size="13" fill="#3A3129">信号 → 细胞核转录 → 核糖体翻译 → 折叠分泌</text>
+  <text x="492" y="178" font-size="12.5" fill="#6E6256">边界：响应慢、难压零泄漏，植入体多依赖微囊封装</text>
+
+  <!-- Down Arrow -->
+  <line x1="687" y1="196" x2="687" y2="214" stroke="#8C5624" stroke-width="2" marker-end="url(#arrOchre)"/>
+
+  <!-- Tier B: Vesicular Exocytosis -->
+  <rect x="478" y="218" width="418" height="114" rx="8" fill="#FFFDF8" stroke="#8C5624" stroke-width="1.6"/>
+  <rect x="492" y="230" width="128" height="24" rx="4" fill="#F5E9D6"/>
+  <text x="556" y="247" text-anchor="middle" font-size="13" font-weight="700" fill="#8C5624">B. 囊泡胞吐级</text>
+  <text x="630" y="247" font-size="13" font-weight="700" fill="#8C5624">分钟级（Electroβ / StimExo）</text>
+  <text x="492" y="276" font-size="12.6" fill="#3A3129">细胞：StimExo 2–3 min 拉升 Ca²⁺ · 15 min 释放 β-endorphin</text>
+  <text x="492" y="298" font-size="12.5" fill="#5A4E43">小鼠：微囊 StimExoINS + 1 mg/kg grazoprevir 控 T1D 糖</text>
+  <text x="492" y="320" font-size="12.5" fill="#B2472E">边界：KCl 刺激 ElectroBeta 约 2 h 衰减；仍依赖微囊</text>
+
+  <!-- Down Arrow -->
+  <line x1="687" y1="332" x2="687" y2="350" stroke="#1A565E" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+
+  <!-- Tier C: ERAD-level Secretion Switch -->
+  <rect x="478" y="354" width="418" height="144" rx="8" fill="#E9F2F2" stroke="#1A565E" stroke-width="1.8"/>
+  <rect x="492" y="366" width="140" height="24" rx="4" fill="#1A565E"/>
+  <text x="562" y="383" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">C. ERAD 分泌级</text>
+  <text x="644" y="383" font-size="13" font-weight="700" fill="#163E44">单 AAV · 2026（分层实测）</text>
+  <text x="492" y="411" font-size="12.6" fill="#1D1916">• 细胞：无药经 ERAD 销毁；TMP 15 min 约 2× · &gt;1,000×</text>
+  <text x="492" y="434" font-size="12.6" fill="#1D1916">• 小鼠：30 min 内测得溶栓蛋白 ssTNK；Type-N 防 C 端失活</text>
+  <text x="492" y="457" font-size="12.6" font-weight="700" fill="#1A565E">• 雄鼠肝单 AAV：口服 TMP 可逆稳控表达超过 1 年</text>
+  <text x="492" y="483" font-size="12.5" fill="#8C2F1B">代价：HEK-293 报告约 10% 抢救率 · 细菌标签免疫原性待检</text>
+</svg>

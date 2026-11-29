@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#7A6B5C"/>
+    </marker>
+    <marker id="arrRust" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+  </defs>
+
+  <!-- Column 1: EP13 Intracellular PROTAC -->
+  <rect x="8" y="8" width="286" height="432" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <rect x="24" y="22" width="188" height="28" rx="5" fill="#7A6B5C"/>
+  <text x="118" y="41" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFDF8">EP13 参照 · 胞内降解</text>
+  <text x="24" y="76" font-size="20.5" font-weight="700" fill="#1D1916">小分子 PROTAC</text>
+  <text x="24" y="99" font-size="13.5" fill="#6E6256">胞质 E3 连接酶 → 蛋白酶体</text>
+
+  <rect x="24" y="114" width="254" height="150" rx="8" fill="#FFFFFF" stroke="#D7CBB8" stroke-width="1.4"/>
+  <line x1="34" y1="142" x2="268" y2="142" stroke="#C5B59F" stroke-width="2.2" stroke-dasharray="5 3"/>
+  <text x="266" y="135" text-anchor="end" font-size="12.5" fill="#8A7B6B">细胞膜（跨膜入胞）</text>
+  <rect x="34" y="160" width="76" height="44" rx="8" fill="#F2EBE0" stroke="#7A6B5C" stroke-width="1.6"/>
+  <text x="72" y="187" text-anchor="middle" font-size="13" font-weight="700" fill="#2A241E">胞内靶蛋白</text>
+  <line x1="110" y1="182" x2="140" y2="182" stroke="#7A6B5C" stroke-width="3"/>
+  <circle cx="125" cy="182" r="8" fill="#8C5E2A"/>
+  <rect x="140" y="160" width="128" height="44" rx="8" fill="#EFE6D8" stroke="#7A6B5C" stroke-width="1.6"/>
+  <text x="204" y="179" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2A241E">E3 (CRBN / VHL)</text>
+  <text x="204" y="197" text-anchor="middle" font-size="12.5" fill="#6E6256">泛素化 → 蛋白酶体</text>
+  <text x="151" y="232" text-anchor="middle" font-size="13" font-weight="600" fill="#7A4C2A">vepdegestrant（723.9 Da）</text>
+  <text x="151" y="252" text-anchor="middle" font-size="12.5" fill="#6E6256">2026.05 获 FDA 批（限 ESR1 突变）</text>
+
+  <rect x="24" y="278" width="254" height="146" rx="8" fill="#F4EDE0" stroke="#D7CBB8" stroke-width="1.4"/>
+  <text x="36" y="304" font-size="14" font-weight="700" fill="#5A4E43">射程边界</text>
+  <text x="36" y="330" font-size="12.5" fill="#4A4037">• 仅覆盖含胞质域/胞内靶标</text>
+  <text x="36" y="356" font-size="12.5" fill="#4A4037">• 化学合成标准化，可每日口服</text>
+  <text x="36" y="382" font-size="12.5" fill="#4A4037">• 分泌/膜蛋白约占编码基因 40%</text>
+  <text x="36" y="408" font-size="12.5" fill="#8C3320">• 缺胞质域者难由 PROTAC 处理</text>
+
+  <!-- Column 2: Extracellular LYTAC / cataLYTAC -->
+  <rect x="317" y="8" width="286" height="432" rx="12" fill="#FDF8F4" stroke="#DEC2B5" stroke-width="1.8"/>
+  <rect x="333" y="22" width="248" height="28" rx="5" fill="#B2472E"/>
+  <text x="457" y="41" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF8">胞外降解 · LYTAC / cataLYTAC</text>
+  <text x="333" y="76" font-size="20.5" font-weight="700" fill="#1D1916">溶酶体靶向嵌合体</text>
+  <text x="333" y="99" font-size="13.5" fill="#8C3D28">CI-M6PR / 肝 ASGPR → 溶酶体</text>
+
+  <rect x="333" y="114" width="254" height="150" rx="8" fill="#FFFFFF" stroke="#E0C0B3" stroke-width="1.4"/>
+  <rect x="344" y="126" width="84" height="36" rx="8" fill="#FBE8E1" stroke="#B2472E" stroke-width="1.6"/>
+  <text x="386" y="149" text-anchor="middle" font-size="13" font-weight="700" fill="#8C2F1B">分泌/膜蛋白</text>
+  <line x1="428" y1="144" x2="460" y2="144" stroke="#B2472E" stroke-width="2.8"/>
+  <rect x="460" y="126" width="114" height="36" rx="8" fill="#B2472E"/>
+  <text x="517" y="149" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF8">抗体 + 糖/配体</text>
+  <line x1="343" y1="184" x2="577" y2="184" stroke="#B2472E" stroke-width="2.2" stroke-dasharray="5 3"/>
+  <rect x="442" y="170" width="132" height="28" rx="6" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.6"/>
+  <text x="508" y="189" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8C2F1B">穿梭受体内吞</text>
+  <line x1="460" y1="200" x2="460" y2="218" stroke="#B2472E" stroke-width="2" marker-end="url(#arrRust)"/>
+  <rect x="342" y="222" width="236" height="30" rx="15" fill="#F7E5DC" stroke="#B2472E" stroke-width="1.4"/>
+  <text x="460" y="242" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8C2F1B">溶酶体降解（cataLYTAC 可循环）</text>
+
+  <rect x="333" y="278" width="254" height="146" rx="8" fill="#FBEFE9" stroke="#E0C0B3" stroke-width="1.4"/>
+  <text x="345" y="304" font-size="14" font-weight="700" fill="#8C2F1B">2020 → 2026 临床前与 1 期</text>
+  <text x="345" y="330" font-size="12.5" fill="#4A4037">• 2020 细胞：EGFR&gt;70% CD71&gt;80%</text>
+  <text x="345" y="356" font-size="12.5" fill="#4A4037">• 2023 Science：retromer 回收拖累</text>
+  <text x="345" y="382" font-size="12.5" fill="#4A4037">• LCA-0061 健康 6:2 组均降 96%</text>
+  <text x="345" y="408" font-size="12.5" fill="#8C2F1B">• 推全生物药双抗 LCA-0062 降 CMC</text>
+
+  <!-- Column 3: Glyco-Immune Checkpoint AbLecs (widened inner boxes for >=8px padding) -->
+  <rect x="626" y="8" width="286" height="432" rx="12" fill="#F3F8F8" stroke="#AFCACD" stroke-width="1.8"/>
+  <rect x="642" y="22" width="228" height="28" rx="5" fill="#1A565E"/>
+  <text x="756" y="41" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">糖免疫阻断 · 2025/26 AbLecs</text>
+  <text x="642" y="76" font-size="20.5" font-weight="700" fill="#142327">抗体-凝集素嵌合体</text>
+  <text x="642" y="99" font-size="13.5" fill="#1A565E">全重组 IgG1 · 排斥 Siglec 出突触</text>
+
+  <rect x="642" y="114" width="254" height="150" rx="8" fill="#FFFFFF" stroke="#9EC0C4" stroke-width="1.4"/>
+  <!-- Left box: x=648, w=92 (center 694) -->
+  <rect x="648" y="128" width="92" height="74" rx="8" fill="#E3F2F3" stroke="#1A565E" stroke-width="1.6"/>
+  <text x="694" y="152" text-anchor="middle" font-size="12.5" font-weight="700" fill="#142327">肿瘤表面</text>
+  <text x="694" y="172" text-anchor="middle" font-size="12.5" fill="#1A565E">HER2 抗原</text>
+  <text x="694" y="192" text-anchor="middle" font-size="12.5" fill="#1A565E">+ 唾液酸糖</text>
+  <!-- Middle bridge: x=746, w=54 (center 773) -->
+  <rect x="746" y="128" width="54" height="32" rx="6" fill="#1A565E"/>
+  <text x="773" y="149" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">Fab 臂</text>
+  <rect x="746" y="168" width="54" height="34" rx="6" fill="#B2472E"/>
+  <text x="773" y="189" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFDF8">诱饵臂</text>
+  <!-- Right box: x=806, w=84 (center 848) -->
+  <rect x="806" y="128" width="84" height="74" rx="8" fill="#F2F7F7" stroke="#52656D" stroke-width="1.6"/>
+  <text x="848" y="152" text-anchor="middle" font-size="12.5" font-weight="700" fill="#142327">免疫细胞</text>
+  <text x="848" y="172" text-anchor="middle" font-size="12.5" fill="#1A565E">激活 FcγR</text>
+  <text x="848" y="192" text-anchor="middle" font-size="12.5" fill="#B2472E">排斥 Siglec</text>
+  <text x="769" y="232" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1A565E">低 nM 富集克服 μM–mM 弱结合</text>
+  <text x="769" y="252" text-anchor="middle" font-size="12.5" fill="#465760">T7/T9 · R7 · C7 · NG9/PG9 · A7</text>
+
+  <rect x="642" y="278" width="254" height="146" rx="8" fill="#E7F2F3" stroke="#AFCACD" stroke-width="1.4"/>
+  <text x="654" y="304" font-size="14" font-weight="700" fill="#14454B">临床前验证与诚实边界</text>
+  <text x="654" y="330" font-size="12.5" fill="#2A3C40">• 原代巨噬/NK/PMN 杀伤优于单抗</text>
+  <text x="654" y="356" font-size="12.5" fill="#2A3C40">• 人源化鼠肺转移：T9 显著降负荷</text>
+  <text x="654" y="382" font-size="12.5" fill="#2A3C40">• 同模型 T7 下降但未达统计显著</text>
+  <text x="654" y="408" font-size="12.5" fill="#8C3320">• 尚无临床，另推 CD206 TICTAC</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="8" y="452" width="904" height="40" rx="8" fill="#231E1A"/>
+  <text x="460" y="477" text-anchor="middle" font-size="13" font-weight="600" fill="#FAF5EB">大分子五道成药关：注射与渗透受限 · 受体汇池短半衰期 · 偶联异质 CMC · 免疫原性与安全窗 · 标志物≠硬终点</text>
+</svg>

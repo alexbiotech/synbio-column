@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#7A6B5C"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+  </defs>
+
+  <!-- Column 1: Physics / Rosetta -->
+  <rect x="8" y="8" width="286" height="430" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <rect x="24" y="22" width="182" height="30" rx="5" fill="#7A6B5C"/>
+  <text x="115" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFDF8">第一代 · 2003–2019</text>
+  <text x="24" y="78" font-size="22" font-weight="700" fill="#1D1916">物理能量函数</text>
+  <text x="24" y="101" font-size="14" fill="#6E6256">Rosetta · Top7 · Kemp 酶</text>
+
+  <rect x="24" y="118" width="254" height="58" rx="7" fill="#FFFFFF" stroke="#CFC2AE" stroke-width="1.5"/>
+  <text x="151" y="142" text-anchor="middle" font-size="15" font-weight="600" fill="#2A241E">预设骨架 + 序列迭代</text>
+  <text x="151" y="164" text-anchor="middle" font-size="13.5" fill="#6E6256">物理力场搜索最低能量谷</text>
+
+  <line x1="151" y1="178" x2="151" y2="201" stroke="#7A6B5C" stroke-width="2" marker-end="url(#arrD)"/>
+
+  <rect x="24" y="206" width="254" height="78" rx="7" fill="#FFFFFF" stroke="#CFC2AE" stroke-width="1.5"/>
+  <text x="151" y="230" text-anchor="middle" font-size="15" font-weight="700" fill="#1D1916">代表指标</text>
+  <text x="151" y="253" text-anchor="middle" font-size="13.5" fill="#4A4037">Top7 主链原子 RMSD 1.17 Å</text>
+  <text x="151" y="274" text-anchor="middle" font-size="13.5" fill="#4A4037">序列恢复 32.9%（2022 基准）</text>
+
+  <rect x="24" y="300" width="254" height="122" rx="7" fill="#F4EDE0" stroke="#D7CBB8" stroke-width="1.4"/>
+  <text x="38" y="326" font-size="15" font-weight="700" fill="#7A4C2A">暴露的硬墙</text>
+  <text x="38" y="352" font-size="13.5" fill="#4A4037">• 结合剂常须筛数万候选</text>
+  <text x="38" y="377" font-size="13.5" fill="#4A4037">• Kemp 酶天然骨架 59 测出 8</text>
+  <text x="38" y="402" font-size="13.5" fill="#4A4037">• KE07 接进化方提效逾 200 倍</text>
+
+  <!-- Connector 1->2 -->
+  <line x1="296" y1="224" x2="314" y2="224" stroke="#B2472E" stroke-width="2.6" marker-end="url(#arrR)"/>
+
+  <!-- Column 2: Deep Learning / RFdiffusion + MPNN -->
+  <rect x="317" y="8" width="286" height="430" rx="12" fill="#FDF8F4" stroke="#DEC5B8" stroke-width="1.8"/>
+  <rect x="333" y="22" width="182" height="30" rx="5" fill="#B2472E"/>
+  <text x="424" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFDF8">第二代 · 2020–2023</text>
+  <text x="333" y="78" font-size="22" font-weight="700" fill="#1D1916">扩散 + 逆向折叠</text>
+  <text x="333" y="101" font-size="14" fill="#8C3D28">RFdiffusion · ProteinMPNN</text>
+
+  <rect x="333" y="118" width="254" height="58" rx="7" fill="#FFFFFF" stroke="#D9A798" stroke-width="1.5"/>
+  <text x="460" y="142" text-anchor="middle" font-size="15" font-weight="600" fill="#2A241E">去噪画骨架 → 填序列 → 筛</text>
+  <text x="460" y="164" text-anchor="middle" font-size="13.5" fill="#6E6256">由 RoseTTAFold 微调成生成器</text>
+
+  <line x1="460" y1="178" x2="460" y2="201" stroke="#B2472E" stroke-width="2" marker-end="url(#arrR)"/>
+
+  <rect x="333" y="206" width="254" height="78" rx="7" fill="#FFFFFF" stroke="#D9A798" stroke-width="1.5"/>
+  <text x="460" y="230" text-anchor="middle" font-size="15" font-weight="700" fill="#B2472E">计算与实测分开看</text>
+  <text x="460" y="253" text-anchor="middle" font-size="13.5" fill="#3B3128">计算：MPNN 恢复率 52.4%</text>
+  <text x="460" y="274" text-anchor="middle" font-size="13.5" fill="#3B3128">实测：AF2 筛后 95/靶点中 19%</text>
+
+  <rect x="333" y="300" width="254" height="122" rx="7" fill="#FBEFE9" stroke="#E0C0B3" stroke-width="1.4"/>
+  <text x="347" y="326" font-size="15" font-weight="700" fill="#8C2F1B">边界与局限</text>
+  <text x="347" y="352" font-size="13.5" fill="#4A4037">• 4 靶点提效百倍（AF2 占一阶）</text>
+  <text x="347" y="377" font-size="13.5" fill="#4A4037">• 仅见标准氨基酸，难建模配体</text>
+  <text x="347" y="402" font-size="13.5" fill="#4A4037">• 静态骨架难覆盖多步催化态</text>
+
+  <!-- Connector 2->3 -->
+  <line x1="605" y1="224" x2="623" y2="224" stroke="#1A565E" stroke-width="2.6" marker-end="url(#arrT)"/>
+
+  <!-- Column 3: All-Atom & Latent Reasoning -->
+  <rect x="626" y="8" width="286" height="430" rx="12" fill="#F3F8F8" stroke="#AFCACD" stroke-width="2"/>
+  <rect x="642" y="22" width="182" height="30" rx="5" fill="#1A565E"/>
+  <text x="733" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF">第三代 · 2024–2026</text>
+  <text x="642" y="78" font-size="22" font-weight="700" fill="#142327">全原子与潜在推理</text>
+  <text x="642" y="101" font-size="14" fill="#1A565E">RFAA · RFD2/3 · RFD4</text>
+
+  <rect x="642" y="118" width="254" height="58" rx="7" fill="#FFFFFF" stroke="#9EC0C4" stroke-width="1.5"/>
+  <text x="769" y="142" text-anchor="middle" font-size="14.5" font-weight="600" fill="#142327">蛋白、小分子、糖与核酸同框</text>
+  <text x="769" y="164" text-anchor="middle" font-size="13.5" fill="#465760">自由原子扩散 / 动态精修搜索</text>
+
+  <line x1="769" y1="178" x2="769" y2="201" stroke="#1A565E" stroke-width="2" marker-end="url(#arrT)"/>
+
+  <rect x="642" y="206" width="254" height="78" rx="7" fill="#1A565E"/>
+  <text x="769" y="230" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">2025–2026 同行评议突破</text>
+  <text x="769" y="253" text-anchor="middle" font-size="13.5" fill="#E3F2F3">丝氨酸酶（4MU-PhAc）2.2×10⁵</text>
+  <text x="769" y="274" text-anchor="middle" font-size="13.5" fill="#E3F2F3">RFD3 零样本 96 构体出活性酶</text>
+
+  <rect x="642" y="300" width="254" height="122" rx="7" fill="#E7F2F3" stroke="#AFCACD" stroke-width="1.4"/>
+  <text x="656" y="326" font-size="14.5" font-weight="700" fill="#14454B">RFD4-Proteina（预印本）</text>
+  <text x="656" y="352" font-size="13.5" fill="#2A3C40">• IPD × NVIDIA（BSD-3 开源）</text>
+  <text x="656" y="377" font-size="13.5" fill="#2A3C40">• hTrkA 158/188（KD&lt;1μM）</text>
+  <text x="656" y="402" font-size="13.5" fill="#2A3C40">• paraoxon 酶最高提效约千倍</text>
+
+  <!-- Bottom reality bar -->
+  <rect x="8" y="452" width="904" height="40" rx="8" fill="#231E1A"/>
+  <text x="460" y="477" text-anchor="middle" font-size="14.5" font-weight="600" fill="#FAF5EB">核心边界：模型显著压缩早期分子生成耗时，但半衰期、免疫原性与三期临床仍由活体试验裁决</text>
+</svg>

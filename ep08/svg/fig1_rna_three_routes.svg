@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+  </defs>
+
+  <!-- Column 1: Saito (FIXED: poly(A)-tail-after ON-switch sites + 3rd leak-canceller RNA!) -->
+  <rect x="6" y="6" width="296" height="528" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="20" y="20" width="136" height="28" rx="5" fill="#B2472E"/>
+  <text x="88" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFDF8">01 · 细胞选择性</text>
+  <text x="20" y="78" font-size="21" font-weight="700" fill="#1D1916">齊藤博英 · RNA 开关</text>
+  <text x="20" y="102" font-size="14.5" fill="#6E6256">控制：在哪些细胞表达</text>
+
+  <!-- Split RNA switch diagram -->
+  <rect x="20" y="118" width="268" height="206" rx="8" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.5"/>
+  <text x="32" y="142" font-size="14" font-weight="700" fill="#B2472E">Split RNA switch (2025)</text>
+
+  <!-- Strand 1: CDS + poly(A) + miR ON site at 3' after poly(A) -->
+  <line x1="30" y1="170" x2="278" y2="170" stroke="#B2472E" stroke-width="3.2"/>
+  <rect x="34" y="156" width="128" height="26" rx="4" fill="#FFFDF8" stroke="#4A4037" stroke-width="1.4"/>
+  <text x="98" y="174" text-anchor="middle" font-size="12.5" fill="#1D1916">N端+内含肽N</text>
+  <rect x="166" y="158" width="38" height="22" rx="3" fill="#F3EADF"/>
+  <text x="185" y="173" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5A4E43">A尾</text>
+  <rect x="208" y="156" width="66" height="26" rx="4" fill="#FDECE6" stroke="#B2472E" stroke-width="1.4"/>
+  <text x="241" y="174" text-anchor="middle" font-size="12" font-weight="700" fill="#B2472E">miR位点</text>
+
+  <!-- Strand 2: CDS + poly(A) + miR ON site at 3' after poly(A) -->
+  <line x1="30" y1="208" x2="278" y2="208" stroke="#B2472E" stroke-width="3.2"/>
+  <rect x="34" y="194" width="128" height="26" rx="4" fill="#FFFDF8" stroke="#4A4037" stroke-width="1.4"/>
+  <text x="98" y="212" text-anchor="middle" font-size="12.5" fill="#1D1916">内含肽C+C端</text>
+  <rect x="166" y="196" width="38" height="22" rx="3" fill="#F3EADF"/>
+  <text x="185" y="211" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5A4E43">A尾</text>
+  <rect x="208" y="194" width="66" height="26" rx="4" fill="#FDECE6" stroke="#B2472E" stroke-width="1.4"/>
+  <text x="241" y="212" text-anchor="middle" font-size="12" font-weight="700" fill="#B2472E">miR位点</text>
+
+  <!-- 3rd RNA: leak-canceller -->
+  <rect x="34" y="232" width="240" height="28" rx="5" fill="#FDF2EE" stroke="#B2472E" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="154" y="251" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8C2F1B">+ 第三条 leak-canceller 抑漏 RNA</text>
+
+  <line x1="154" y1="264" x2="154" y2="286" stroke="#B2472E" stroke-width="2.2" marker-end="url(#arrRed)"/>
+  <text x="220" y="281" font-size="12.5" font-weight="600" fill="#B2472E">反式剪接拼装</text>
+  <text x="154" y="311" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1916">完整活性蛋白（开/关 &gt;25×）</text>
+
+  <!-- Hybrid switch box -->
+  <rect x="20" y="336" width="268" height="84" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.6"/>
+  <text x="34" y="362" font-size="14.5" font-weight="700" fill="#B2472E">单分子 ON-OFF 混合 (2025)</text>
+  <text x="34" y="386" font-size="13.5" fill="#3A3129">5'-UTR OFF + poly(A) 尾后 ON</text>
+  <text x="34" y="408" font-size="13" fill="#6E6256">小鼠：较单独 ON 开关降肝表达</text>
+
+  <rect x="20" y="432" width="268" height="88" rx="8" fill="#F3EADF"/>
+  <text x="34" y="458" font-size="14" font-weight="700" fill="#3B3128">证据边界标注</text>
+  <text x="34" y="482" font-size="13" fill="#4A4037">• 25×：HEK293FT 细胞(含抑漏RNA)</text>
+  <text x="34" y="505" font-size="13" fill="#4A4037">• 2015 心肌：高 miRNA 致低荧光</text>
+
+  <!-- Column 2: Blakney -->
+  <rect x="312" y="6" width="296" height="528" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="326" y="20" width="140" height="28" rx="5" fill="#1A565E"/>
+  <text x="396" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">02 · 复制与可控</text>
+  <text x="326" y="78" font-size="21" font-weight="700" fill="#1D1916">Blakney · saRNA 工程</text>
+  <text x="326" y="102" font-size="14.5" fill="#6E6256">控制：复制能力、载体与开启</text>
+
+  <rect x="326" y="118" width="268" height="206" rx="8" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.5"/>
+  <text x="338" y="144" font-size="14.5" font-weight="700" fill="#1A565E">甲病毒 saRNA 骨架 + 编码区</text>
+  <rect x="338" y="164" width="116" height="36" rx="5" fill="#1A565E"/>
+  <text x="396" y="187" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">nsP1–4 复制酶</text>
+  <rect x="460" y="164" width="122" height="36" rx="5" fill="#E8F1F1" stroke="#1A565E" stroke-width="1.6"/>
+  <text x="521" y="187" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1A565E">转基因编码区</text>
+
+  <path d="M 396 204 C 396 244, 521 244, 521 208" fill="none" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal)"/>
+  <text x="460" y="262" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1A565E">全长复制 + 亚基因组转录</text>
+  <text x="460" y="288" text-anchor="middle" font-size="13" fill="#4A4037">2026 Mol Ther (Blakney 组)：</text>
+  <text x="460" y="310" text-anchor="middle" font-size="13.5" font-weight="700" fill="#163E44">同义密码子组成决定能否复制</text>
+
+  <rect x="326" y="336" width="268" height="84" rx="8" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.6"/>
+  <text x="340" y="362" font-size="14.5" font-weight="700" fill="#1A565E">小分子调控复制蛋白稳定性</text>
+  <text x="340" y="386" font-size="13.5" fill="#26343C">加甲氧苄啶 → 开启/促进表达</text>
+  <text x="340" y="408" font-size="12.5" fill="#50686C">Yousefpour 原作 · Blakney 评述</text>
+
+  <rect x="326" y="432" width="268" height="88" rx="8" fill="#E9F0EF"/>
+  <text x="340" y="458" font-size="14" font-weight="700" fill="#163E44">证据边界标注</text>
+  <text x="340" y="482" font-size="13" fill="#26343C">• 人体：5 µg vs 30 µg 非劣效</text>
+  <text x="340" y="505" font-size="13" fill="#26343C">• 小鼠：35天信号；pABOL vs LNP</text>
+
+  <!-- Column 3: Wei (FIXED: complete denominator for 2.06%!) -->
+  <rect x="618" y="6" width="296" height="528" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="632" y="20" width="144" height="28" rx="5" fill="#8C5624"/>
+  <text x="704" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">03 · 内源酶编辑</text>
+  <text x="632" y="78" font-size="21" font-weight="700" fill="#1D1916">魏文胜 · 两条独立线</text>
+  <text x="632" y="102" font-size="14.5" fill="#6E6256">控制：转录本碱基与外显子剪接</text>
+
+  <!-- Box A: LEAPER 3.0 -->
+  <rect x="632" y="118" width="268" height="206" rx="8" fill="#FFFFFF" stroke="#8C5624" stroke-width="1.6"/>
+  <text x="644" y="144" font-size="14" font-weight="700" fill="#8C5624">A. LEAPER 3.0 (Song 等, 2026)</text>
+  <ellipse cx="766" cy="186" rx="70" ry="22" fill="none" stroke="#8C5624" stroke-width="2.8"/>
+  <text x="766" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#8C5624">双凸起结构引导 RNA</text>
+  <line x1="648" y1="224" x2="884" y2="224" stroke="#4A4037" stroke-width="3.2"/>
+  <circle cx="766" cy="215" r="18" fill="#FDECE6" stroke="#B2472E" stroke-width="2"/>
+  <text x="766" y="220" text-anchor="middle" font-size="12" font-weight="700" fill="#B2472E">ADAR</text>
+  <text x="766" y="260" text-anchor="middle" font-size="13.5" font-weight="600" fill="#3A3129">AF3 + 生化与细胞实验</text>
+  <text x="766" y="284" text-anchor="middle" font-size="13" fill="#6E6256">解析 ADAR1/2 偏好 · 扩大范围</text>
+  <text x="766" y="306" text-anchor="middle" font-size="13" fill="#6E6256">减少部分邻近腺苷旁位编辑</text>
+
+  <!-- Box B: LE051 (LEAPER 2.0!) -->
+  <rect x="632" y="336" width="268" height="84" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.6"/>
+  <text x="644" y="362" font-size="14" font-weight="700" fill="#B2472E">B. LE051 · LEAPER 2.0 (Guo 等)</text>
+  <text x="644" y="386" font-size="13.5" fill="#3A3129">AAV 表达 circ-arRNA 跳外显子 51</text>
+  <text x="644" y="408" font-size="13" fill="#6E6256">潜在适用 ~13% DMD（非有效率）</text>
+
+  <rect x="632" y="432" width="268" height="88" rx="8" fill="#F3EAE0"/>
+  <text x="644" y="458" font-size="14" font-weight="700" fill="#543414">证据边界（两篇独立 Cell）</text>
+  <text x="644" y="482" font-size="12.5" fill="#4A3824">• LE051：猴 ≥1.5年；3 患儿无对照</text>
+  <text x="644" y="505" font-size="12.5" fill="#4A3824">• 高剂量1例第8周蛋白为健康对照2.06%</text>
+</svg>

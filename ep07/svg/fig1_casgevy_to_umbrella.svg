@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Ex vivo Casgevy -->
+  <rect x="8" y="8" width="442" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="26" y="44" font-size="22" font-weight="700" fill="#1D1916">体外自体路径 · Casgevy 模式</text>
+  <text x="26" y="70" font-size="13.5" fill="#6E6256">Vertex × CRISPR Tx · 2023 获批 / 2026.07 扩至 ≥2 岁</text>
+
+  <!-- Step 1 -->
+  <rect x="26" y="92" width="406" height="54" rx="8" fill="#FFFDF8" stroke="#D7CBB8" stroke-width="1.5"/>
+  <rect x="36" y="104" width="32" height="30" rx="6" fill="#B2472E"/>
+  <text x="52" y="124" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">01</text>
+  <text x="80" y="116" font-size="15" font-weight="700" fill="#1D1916">动员并单采自体 CD34+ 造血干/祖细胞</text>
+  <text x="80" y="136" font-size="13" fill="#6E6256">在认证授权治疗中心完成首次细胞采集并送中心工厂</text>
+  <line x1="229" y1="146" x2="229" y2="164" stroke="#B2472E" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <!-- Step 2 -->
+  <rect x="26" y="168" width="406" height="54" rx="8" fill="#FFFDF8" stroke="#D7CBB8" stroke-width="1.5"/>
+  <rect x="36" y="180" width="32" height="30" rx="6" fill="#B2472E"/>
+  <text x="52" y="200" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">02</text>
+  <text x="80" y="192" font-size="15" font-weight="700" fill="#1D1916">中心实验室体外编辑 BCL11A 增强子</text>
+  <text x="80" y="212" font-size="13" fill="#6E6256">破坏红系调控元件，解除对胎儿血红蛋白表达的抑制</text>
+  <line x1="229" y1="222" x2="229" y2="240" stroke="#B2472E" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <!-- Step 3 -->
+  <rect x="26" y="244" width="406" height="54" rx="8" fill="#FFF5F2" stroke="#B2472E" stroke-width="1.8"/>
+  <rect x="36" y="256" width="32" height="30" rx="6" fill="#B2472E"/>
+  <text x="52" y="276" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">03</text>
+  <text x="80" y="268" font-size="15" font-weight="700" fill="#B2472E">住院接受白消安清髓预处理 + 回输</text>
+  <text x="80" y="288" font-size="13" fill="#5A4E43">清髓化疗增加住院与毒性负担，约束中心接诊通量</text>
+
+  <!-- Bottom Reality Box Left -->
+  <rect x="26" y="316" width="406" height="158" rx="9" fill="#FFFFFF" stroke="#E2D9C9" stroke-width="1.5"/>
+  <text x="42" y="344" font-size="15" font-weight="700" fill="#3B3128">2025–2026 商业实测与疾病背景</text>
+  <line x1="42" y1="356" x2="416" y2="356" stroke="#EAE2D3" stroke-width="1.2"/>
+  <text x="42" y="382" font-size="13.5" fill="#1D1916">• 药品目录价：<tspan font-weight="700" fill="#B2472E">220 万美元</tspan>（不含清髓住院费）</text>
+  <text x="42" y="408" font-size="13.5" fill="#1D1916">• 2025（SCD+TDT）：<tspan font-weight="700" fill="#B2472E">64 例回输</tspan> / 147 采集 / 301 启动</text>
+  <text x="42" y="434" font-size="13.5" fill="#1D1916">• 2026 Q3：单季 9,920 万美元，累计启动 &gt;750 例</text>
+  <text x="42" y="460" font-size="13" fill="#6E6256">背景：2021 全球各型 SCD 约 774 万（非同口径分母）</text>
+
+  <!-- Right Panel: Umbrella / IFS Draft Framework -->
+  <rect x="470" y="8" width="442" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="488" y="44" font-size="22" font-weight="700" fill="#1D1916">2026 伞式监管草案 · 单一 BLA 构想</text>
+  <text x="488" y="70" font-size="13" fill="#6E6256">FDA 2 月合理机制草案 + 10 月单一 BLA/IFS 草案（非约束性）</text>
+
+  <!-- Fixed Backbone -->
+  <rect x="488" y="92" width="232" height="78" rx="8" fill="#EBF4F4" stroke="#1A565E" stroke-width="2"/>
+  <text x="604" y="119" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1A565E">预定共享平台骨架</text>
+  <text x="604" y="142" text-anchor="middle" font-size="13" fill="#3B4E50">临床证据支持的递送与工艺</text>
+  <text x="604" y="160" text-anchor="middle" font-size="13" fill="#5A6C6E">拟减少同基因多突变重复开发</text>
+
+  <!-- Plus sign -->
+  <text x="735" y="138" text-anchor="middle" font-size="22" font-weight="700" fill="#8C5E2A">+</text>
+
+  <!-- Swappable IFS slot -->
+  <rect x="750" y="92" width="144" height="78" rx="8" fill="#FDF5E7" stroke="#8C5E2A" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="822" y="119" text-anchor="middle" font-size="15" font-weight="700" fill="#8C5E2A">预定空间 IFS</text>
+  <text x="822" y="141" text-anchor="middle" font-size="13" fill="#5A4E43">向导 RNA 与</text>
+  <text x="822" y="159" text-anchor="middle" font-size="13" fill="#5A4E43">预定编辑组件选项</text>
+
+  <!-- Branching arrows to 3 variants -->
+  <line x1="691" y1="170" x2="691" y2="192" stroke="#1A565E" stroke-width="2"/>
+  <line x1="554" y1="192" x2="828" y2="192" stroke="#1A565E" stroke-width="2"/>
+  <line x1="554" y1="192" x2="554" y2="208" stroke="#1A565E" stroke-width="2" marker-end="url(#arrTeal)"/>
+  <line x1="691" y1="192" x2="691" y2="208" stroke="#1A565E" stroke-width="2" marker-end="url(#arrTeal)"/>
+  <line x1="828" y1="192" x2="828" y2="208" stroke="#1A565E" stroke-width="2" marker-end="url(#arrTeal)"/>
+
+  <rect x="488" y="212" width="128" height="44" rx="7" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.6"/>
+  <text x="552" y="239" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1916">突变变体 A</text>
+
+  <rect x="627" y="212" width="128" height="44" rx="7" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.6"/>
+  <text x="691" y="239" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1916">突变变体 B</text>
+
+  <rect x="766" y="212" width="128" height="44" rx="7" fill="#FFFDF8" stroke="#8C5E2A" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="830" y="239" text-anchor="middle" font-size="14" font-weight="700" fill="#8C5E2A">补充申请增补 C</text>
+
+  <!-- Umbrella Bar -->
+  <rect x="488" y="268" width="406" height="36" rx="7" fill="#1A565E"/>
+  <text x="691" y="291" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">草案拟议：IFS 内达体外安全活性标准可补申，超界仍需临床</text>
+
+  <!-- Bottom Reality Box Right -->
+  <rect x="488" y="316" width="406" height="158" rx="9" fill="#FFFFFF" stroke="#E2D9C9" stroke-width="1.5"/>
+  <text x="504" y="344" font-size="15" font-weight="700" fill="#3B3128">监管草案 ≠ 已生效，落地仍看生态</text>
+  <line x1="504" y1="356" x2="878" y2="356" stroke="#EAE2D3" stroke-width="1.2"/>
+  <text x="504" y="382" font-size="13.5" fill="#1D1916">• 范例：Baby KJ（2025）6 个月定制、7 周早期随访</text>
+  <text x="504" y="408" font-size="13.5" fill="#1D1916">• 公益：CZI-IGI 2,000 万美元儿科中心（初期 8 例）</text>
+  <text x="504" y="434" font-size="13.5" fill="#B2472E" font-weight="700">• 竞争：Aurora 约七个月后（8 月）放弃 PKU 管线</text>
+  <text x="504" y="460" font-size="13" fill="#6E6256">注：Aurora 收缩早于 10 月草案；两份草案均未正式实施</text>
+</svg>

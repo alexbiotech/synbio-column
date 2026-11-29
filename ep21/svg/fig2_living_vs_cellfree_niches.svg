@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520">
+  <defs>
+    <style>
+      .bg { fill: #FBF7F0; }
+      .title { font-family: "Noto Serif SC", "Songti SC", "PingFang SC", serif; font-size: 20px; font-weight: 700; fill: #1E1B18; }
+      .sub { font-family: "PingFang SC", "Noto Sans SC", sans-serif; font-size: 13.5px; fill: #5B534A; }
+      .card-l { fill: #EEF4F2; stroke: #2C5F5D; stroke-width: 1.6; }
+      .card-r { fill: #FBF0EC; stroke: #A63D2F; stroke-width: 1.6; }
+      .niche-box { fill: #F3ECE0; stroke: #D2C6B5; stroke-width: 1.4; }
+      .item-b { font-family: "PingFang SC", "Noto Sans SC", sans-serif; font-size: 14px; font-weight: 700; fill: #1E1B18; }
+      .item-t { font-family: "PingFang SC", "Noto Sans SC", sans-serif; font-size: 13.5px; fill: #3E3831; }
+      .sec-t { font-family: "Noto Serif SC", "PingFang SC", serif; font-size: 15.5px; font-weight: 700; fill: #1E1B18; }
+      .badge { font-family: "Helvetica Neue", "PingFang SC", sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="920" height="520" rx="12"/>
+
+  <!-- Header -->
+  <text class="title" x="34" y="40">活细胞大罐 vs. 无细胞体系：硬工程边界与四大真实生态位</text>
+  <text class="sub" x="34" y="64">结构类比：活细胞大罐像重型钢厂（拼连续满产规模），无细胞体系像 3D 打印机与野战急救包（拼敏捷与降冷链）</text>
+
+  <!-- Left panel: Living cells -->
+  <rect class="card-l" x="34" y="84" width="414" height="236" rx="10"/>
+  <rect x="34" y="84" width="414" height="38" fill="#2C5F5D" rx="10"/>
+  <rect x="34" y="110" width="414" height="12" fill="#2C5F5D"/>
+  <text x="52" y="109" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">活细胞发酵平台（按微生物与哺乳动物区分）</text>
+
+  <text class="item-b" x="52" y="148">核心优势：自我复制红利与成熟体系</text>
+  <text class="item-t" x="52" y="171">• 细菌/酵母：吃廉价糖增殖，大宗规模摊薄成本</text>
+  <text class="item-t" x="52" y="194">• CHO 等哺乳动物细胞：凭内质网/高尔基体完成人源糖基化</text>
+  <text class="item-t" x="52" y="217">• 中心化 cGMP 产线与审批体系高度成熟</text>
+
+  <line x1="52" y1="234" x2="430" y2="234" stroke="#B7CECA" stroke-width="1.2"/>
+  <text class="item-b" x="52" y="256">工程短板：必须先缴「生存税」</text>
+  <text class="item-t" x="52" y="279">• 建株慢（数周至数月），难做毒蛋白或改核心核糖体</text>
+  <text class="item-t" x="52" y="302">• 依赖中心化无菌重资产与冷链，传代易丢负担</text>
+
+  <!-- Right panel: Cell-free -->
+  <rect class="card-r" x="472" y="84" width="414" height="236" rx="10"/>
+  <rect x="472" y="84" width="414" height="38" fill="#A63D2F" rx="10"/>
+  <rect x="472" y="110" width="414" height="12" fill="#A63D2F"/>
+  <text x="490" y="109" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">无细胞开放体系（粗裂解液 / PURE / 冻干颗粒）</text>
+
+  <text class="item-b" x="490" y="148">核心优势：免维生、数小时换图纸、可冻干</text>
+  <text class="item-t" x="490" y="171">• 打破细胞直接投 DNA，数小时出蛋白，极适配 AI 闭环</text>
+  <text class="item-t" x="490" y="194">• 部分冻干颗粒室温可存超 1 年，大幅降低冷链依赖</text>
+  <text class="item-t" x="490" y="217">• 允许合成毒蛋白、非天然氨基酸与共价核糖体（Ribo-T）</text>
+
+  <line x1="490" y1="234" x2="868" y2="234" stroke="#DFB9B0" stroke-width="1.2"/>
+  <text class="item-b" x="490" y="256">工程短板：规模、变异与糖基化边界</text>
+  <text class="item-t" x="490" y="279">• 跨三实验室总 CV 达 40.3%（试剂/场地/操作员主导）</text>
+  <text class="item-t" x="490" y="302">• 细菌裂解液缺人源复杂糖基化；原型仍须逐产品过审</text>
+
+  <!-- Bottom section: 4 Niches -->
+  <text class="sec-t" x="34" y="354">不与大罐硬碰硬：已验证或推进中的四大真实生态位</text>
+
+  <!-- Niche 1 -->
+  <rect class="niche-box" x="34" y="368" width="204" height="132" rx="8"/>
+  <rect x="48" y="382" width="24" height="22" fill="#2C5F5D" rx="4"/>
+  <text class="badge" x="60" y="398" text-anchor="middle">01</text>
+  <text class="item-b" x="80" y="398">AI 高通量原型筛选</text>
+  <text class="item-t" x="48" y="426">快速筛酶与通路通量，</text>
+  <text class="item-t" x="48" y="449">加速活菌优化与模型：</text>
+  <text class="item-t" x="48" y="472">LanzaTech 废气中试、</text>
+  <text class="item-t" x="48" y="492">NSF DREAM 云实验室</text>
+
+  <!-- Niche 2 -->
+  <rect class="niche-box" x="250" y="368" width="204" height="132" rx="8"/>
+  <rect x="264" y="382" width="24" height="22" fill="#A63D2F" rx="4"/>
+  <text class="badge" x="276" y="398" text-anchor="middle">02</text>
+  <text class="item-b" x="296" y="398">毒蛋白与翻译改造</text>
+  <text class="item-t" x="264" y="426">绕开活细胞致死红线，</text>
+  <text class="item-t" x="264" y="449">做难表达与定点偶联：</text>
+  <text class="item-t" x="264" y="472">iSAT / Ribo-T 核糖体、</text>
+  <text class="item-t" x="264" y="492">Sutro 4,500 L 级 ADC</text>
+
+  <!-- Niche 3 -->
+  <rect class="niche-box" x="466" y="368" width="204" height="132" rx="8"/>
+  <rect x="480" y="382" width="24" height="22" fill="#B67B2E" rx="4"/>
+  <text class="badge" x="492" y="398" text-anchor="middle">03</text>
+  <text class="item-b" x="512" y="398">降冷链现场诊断</text>
+  <text class="item-t" x="480" y="426">纸基传感配便携读数，</text>
+  <text class="item-t" x="480" y="449">推进多国现场验证：</text>
+  <text class="item-t" x="480" y="472">4 国 116 例 90%–100%、</text>
+  <text class="item-t" x="480" y="492">Wang 等 ~5.7 ppb 测铅</text>
+
+  <!-- Niche 4 -->
+  <rect class="niche-box" x="682" y="368" width="204" height="132" rx="8"/>
+  <rect x="696" y="382" width="24" height="22" fill="#6E5A4F" rx="4"/>
+  <text class="badge" x="708" y="398" text-anchor="middle">04</text>
+  <text class="item-b" x="728" y="398">分布式应急小批制造</text>
+  <text class="item-t" x="696" y="426">本地按需造酶与原型：</text>
+  <text class="item-t" x="696" y="449">6 国 10 站点 + 3D-fuge</text>
+  <text class="item-t" x="696" y="472">（英 MHRA 2025 生效，</text>
+  <text class="item-t" x="696" y="492">单品仍须过质控放行）</text>
+</svg>

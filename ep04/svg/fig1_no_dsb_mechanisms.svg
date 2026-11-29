@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+  </defs>
+
+  <!-- Column 1: CRISPR-Cas9 DSB -->
+  <rect x="8" y="8" width="290" height="484" rx="12" fill="#FDF7F4" stroke="#DEC2B5" stroke-width="1.8"/>
+  <rect x="24" y="22" width="128" height="28" rx="5" fill="#8C3320"/>
+  <text x="88" y="41" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">一代 · 分子剪刀</text>
+  <text x="24" y="76" font-size="21" font-weight="700" fill="#1D1916">CRISPR-Cas9 核酸酶</text>
+  <text x="24" y="99" font-size="13.5" fill="#6E6256">切断双链 DNA（DSB）</text>
+
+  <!-- DNA DSB Schematic -->
+  <rect x="24" y="116" width="258" height="148" rx="8" fill="#FFFFFF" stroke="#E5D5CB" stroke-width="1.4"/>
+  <text x="36" y="156" font-size="13" font-weight="600" fill="#7A6B5C">5'</text>
+  <text x="260" y="156" font-size="13" font-weight="600" fill="#7A6B5C">3'</text>
+  <text x="36" y="218" font-size="13" font-weight="600" fill="#7A6B5C">3'</text>
+  <text x="260" y="218" font-size="13" font-weight="600" fill="#7A6B5C">5'</text>
+  <line x1="50" y1="164" x2="132" y2="164" stroke="#4A4037" stroke-width="3.2"/>
+  <line x1="174" y1="164" x2="256" y2="164" stroke="#4A4037" stroke-width="3.2"/>
+  <line x1="50" y1="202" x2="132" y2="202" stroke="#4A4037" stroke-width="3.2"/>
+  <line x1="174" y1="202" x2="256" y2="202" stroke="#4A4037" stroke-width="3.2"/>
+  <rect x="218" y="156" width="32" height="16" rx="3" fill="#F2E2D9"/>
+  <text x="234" y="168" text-anchor="middle" font-size="13" font-weight="700" fill="#8C3320">PAM</text>
+  <rect x="136" y="148" width="34" height="68" rx="4" fill="#B2472E" fill-opacity="0.14" stroke="#B2472E" stroke-dasharray="4 3" stroke-width="1.6"/>
+  <text x="153" y="187" text-anchor="middle" font-size="14" font-weight="700" fill="#B2472E">双断</text>
+  <text x="153" y="248" text-anchor="middle" font-size="13.5" font-weight="600" fill="#8C3320">触发细胞 NHEJ 应急修补</text>
+
+  <!-- Pros / Cons Box 1 -->
+  <rect x="24" y="280" width="258" height="194" rx="8" fill="#FFFDF8" stroke="#E5D5CB" stroke-width="1.4"/>
+  <text x="38" y="308" font-size="14.5" font-weight="700" fill="#1D1916">擅长场景</text>
+  <text x="38" y="332" font-size="13.5" fill="#4A4037">• 高效敲除基因功能</text>
+  <line x1="38" y1="348" x2="268" y2="348" stroke="#EAE0D2" stroke-width="1.2"/>
+  <text x="38" y="374" font-size="14.5" font-weight="700" fill="#B2472E">核心工程代价</text>
+  <text x="38" y="398" font-size="13.5" fill="#4A4037">• 伴随大量随机插删（indel）</text>
+  <text x="38" y="422" font-size="13.5" fill="#4A4037">• 可诱发数 kb 缺失与重排</text>
+  <text x="49" y="442" font-size="13" fill="#6E6256">（Kosicki et al. 2018）</text>
+  <text x="38" y="464" font-size="13" fill="#7A6B5C">• 精准修正点突变效率偏低</text>
+
+  <!-- Column 2: Base Editing -->
+  <rect x="315" y="8" width="290" height="484" rx="12" fill="#FBF7EE" stroke="#D9C5A3" stroke-width="1.8"/>
+  <rect x="331" y="22" width="144" height="28" rx="5" fill="#8C5E2A"/>
+  <text x="403" y="41" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">二代 · 单碱基化学</text>
+  <text x="331" y="76" font-size="21" font-weight="700" fill="#1D1916">碱基编辑 CBE / ABE</text>
+  <text x="331" y="99" font-size="13.5" fill="#6E6256">2016–2017 · 不依赖预设 DSB</text>
+
+  <!-- Base Editing Schematic -->
+  <rect x="331" y="116" width="258" height="148" rx="8" fill="#FFFFFF" stroke="#E4D6BC" stroke-width="1.4"/>
+  <text x="341" y="160" font-size="13" font-weight="600" fill="#7A6B5C">5'</text>
+  <text x="568" y="160" font-size="13" font-weight="600" fill="#7A6B5C">3'</text>
+  <text x="341" y="218" font-size="13" font-weight="600" fill="#7A6B5C">3'</text>
+  <text x="568" y="218" font-size="13" font-weight="600" fill="#7A6B5C">5'</text>
+  <path d="M 356 168 L 402 168 Q 460 134 518 168 L 564 168" fill="none" stroke="#4A4037" stroke-width="3.2"/>
+  <path d="M 356 204 L 402 204 Q 460 220 518 204 L 564 204" fill="none" stroke="#4A4037" stroke-width="3.2"/>
+  <!-- sgRNA paired with bottom strand -->
+  <path d="M 404 198 Q 460 212 514 198" fill="none" stroke="#1A565E" stroke-width="2.2" stroke-dasharray="4 3"/>
+  <ellipse cx="460" cy="144" rx="44" ry="17" fill="#F6E6CF" stroke="#8C5E2A" stroke-width="2"/>
+  <text x="460" y="149" text-anchor="middle" font-size="13.5" font-weight="700" fill="#8C5E2A">脱氨酶域</text>
+  <rect x="526" y="158" width="32" height="16" rx="3" fill="#F6E6CF"/>
+  <text x="542" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#8C5E2A">PAM</text>
+  <!-- Nick on bottom (non-edited) strand by D10A -->
+  <line x1="484" y1="201" x2="494" y2="215" stroke="#B2472E" stroke-width="2.4"/>
+  <text x="530" y="226" text-anchor="middle" font-size="13" font-weight="600" fill="#B2472E">D10A 切口</text>
+  <text x="450" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#8C5E2A">C→U(修成T) · A→I(读作G)</text>
+  <text x="460" y="248" text-anchor="middle" font-size="13" font-weight="600" fill="#6E491F">sgRNA 配对互补链 · 脱氨单链泡</text>
+
+  <!-- Pros / Cons Box 2 -->
+  <rect x="331" y="280" width="258" height="194" rx="8" fill="#FFFDF8" stroke="#E4D6BC" stroke-width="1.4"/>
+  <text x="345" y="308" font-size="14.5" font-weight="700" fill="#1D1916">核心优势</text>
+  <text x="345" y="330" font-size="13.5" fill="#4A4037">• 效率高（细胞约 15%–75%）</text>
+  <text x="345" y="352" font-size="13.5" fill="#4A4037">• indel 低（通常 ≤ 0.1%–1%）</text>
+  <line x1="345" y1="366" x2="575" y2="366" stroke="#EAE0D2" stroke-width="1.2"/>
+  <text x="345" y="392" font-size="14.5" font-weight="700" fill="#8C5E2A">明确边界</text>
+  <text x="345" y="416" font-size="13.5" fill="#4A4037">• 仅覆 12 种替换中的 4 种转换</text>
+  <text x="345" y="440" font-size="13.5" fill="#4A4037">• 约 5 nt 窗口存在旁位编辑</text>
+  <text x="345" y="464" font-size="13" fill="#7A6B5C">• 受 PAM 限制；不适用插删</text>
+
+  <!-- Column 3: Prime Editing -->
+  <rect x="622" y="8" width="290" height="484" rx="12" fill="#F3F8F8" stroke="#B6CFD2" stroke-width="1.8"/>
+  <rect x="638" y="22" width="144" height="28" rx="5" fill="#1A565E"/>
+  <text x="710" y="41" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">三代 · 搜索替换</text>
+  <text x="638" y="76" font-size="21" font-weight="700" fill="#141E26">先导编辑 PE</text>
+  <text x="638" y="99" font-size="13.5" fill="#52656D">2019 → 2026 PE8 · 不依赖预设 DSB</text>
+
+  <!-- Prime Editing Schematic -->
+  <rect x="638" y="116" width="258" height="148" rx="8" fill="#FFFFFF" stroke="#C5DBDD" stroke-width="1.4"/>
+  <text x="646" y="156" font-size="13" font-weight="600" fill="#52656D">3'</text>
+  <text x="876" y="156" font-size="13" font-weight="600" fill="#52656D">5'</text>
+  <text x="646" y="218" font-size="13" font-weight="600" fill="#52656D">5'</text>
+  <text x="876" y="218" font-size="13" font-weight="600" fill="#52656D">3'</text>
+  <!-- Top strand continuous -->
+  <line x1="660" y1="164" x2="872" y2="164" stroke="#4A4037" stroke-width="3.2"/>
+  <!-- Bottom PAM-containing strand nicked by H840A -->
+  <line x1="660" y1="204" x2="736" y2="204" stroke="#4A4037" stroke-width="3.2"/>
+  <line x1="786" y1="204" x2="872" y2="204" stroke="#4A4037" stroke-width="3.2"/>
+  <rect x="826" y="196" width="32" height="16" rx="3" fill="#E3F2F3"/>
+  <text x="842" y="208" text-anchor="middle" font-size="13" font-weight="700" fill="#1A565E">PAM</text>
+  <!-- Newly synthesized 3' DNA flap -->
+  <path d="M 736 204 L 774 184" fill="none" stroke="#1A565E" stroke-width="3.2" marker-end="url(#arrTeal)"/>
+  <!-- pegRNA template -->
+  <path d="M 692 146 L 786 146 Q 804 146 804 176 L 748 176" fill="none" stroke="#B2472E" stroke-width="2.4" stroke-dasharray="5 3"/>
+  <rect x="812" y="130" width="72" height="34" rx="6" fill="#E3F2F3" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="848" y="152" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1A565E">RT 酶</text>
+  <text x="720" y="139" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">pegRNA 模板</text>
+  <text x="767" y="248" text-anchor="middle" font-size="13" font-weight="600" fill="#1A565E">H840A 切 PAM 链 · 逆转录直写 3' 瓣</text>
+
+  <!-- Pros / Cons Box 3 -->
+  <rect x="638" y="280" width="258" height="194" rx="8" fill="#FFFDF8" stroke="#C5DBDD" stroke-width="1.4"/>
+  <text x="652" y="308" font-size="14.5" font-weight="700" fill="#141E26">核心优势</text>
+  <text x="652" y="330" font-size="13.5" fill="#3B4D54">• 全 12 种互换 + 定向小插删</text>
+  <text x="652" y="352" font-size="13.5" fill="#3B4D54">• 理论覆盖 ClinVar 约 89%</text>
+  <line x1="652" y1="366" x2="882" y2="366" stroke="#DCE8E9" stroke-width="1.2"/>
+  <text x="652" y="392" font-size="14.5" font-weight="700" fill="#1A565E">工程账单</text>
+  <text x="652" y="416" font-size="13.5" fill="#3B4D54">• 编码超单 AAV 约 4.7 kb 上限</text>
+  <text x="652" y="440" font-size="13.5" fill="#3B4D54">• 受 3' 降解与细胞 MMR 拮抗</text>
+  <text x="652" y="464" font-size="13" fill="#52656D">• PE3 双切口仍可能伴生 indel</text>
+</svg>

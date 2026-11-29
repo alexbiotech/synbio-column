@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <!-- Outer warm paper frame -->
+  <rect x="8" y="8" width="904" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="28" y="42" font-size="22" font-weight="700" fill="#1D1916">HBV / HDV 入侵肝细胞机制与两类进入抑制剂对照</text>
+  <text x="28" y="66" font-size="14" fill="#6E6256">Yan et al. (eLife 2012) · Li et al. (eLife 2017 &amp; Cell 2026) · Ni et al. (Gastroenterology 2014) · 非头对头对照</text>
+
+  <!-- LEFT PANEL: Normal Viral Entry (x=28..304, w=276) -->
+  <rect x="28" y="82" width="276" height="360" rx="8" fill="#FFFDF8" stroke="#8C5E2A" stroke-width="1.6"/>
+  <rect x="28" y="82" width="276" height="34" rx="8" fill="#8C5E2A"/>
+  <text x="166" y="105" text-anchor="middle" font-size="15" font-weight="700" fill="#FAF7F0">自然入侵与胞内分叉路径</text>
+
+  <!-- Virus pill -->
+  <rect x="108" y="128" width="116" height="44" rx="22" fill="#F3E5D3" stroke="#8C5E2A" stroke-width="2"/>
+  <text x="166" y="147" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">HBV / HDV</text>
+  <text x="166" y="165" text-anchor="middle" font-size="12.5" font-weight="700" fill="#B2472E">包膜 PreS1</text>
+
+  <!-- Arrow down to membrane -->
+  <line x1="166" y1="174" x2="166" y2="198" stroke="#8C5E2A" stroke-width="2"/>
+  <polygon points="160,196 172,196 166,204" fill="#8C5E2A"/>
+
+  <!-- Hepatocyte Membrane -->
+  <rect x="42" y="210" width="248" height="16" rx="4" fill="#E8DFD0" stroke="#C4B39A" stroke-width="1.2"/>
+  <text x="46" y="203" font-size="12.5" fill="#6E6256">肝细胞膜</text>
+
+  <!-- NTCP Channel on membrane -->
+  <rect x="118" y="202" width="96" height="32" rx="6" fill="#1A565E"/>
+  <text x="166" y="223" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FAF7F0">NTCP 受体</text>
+
+  <!-- Bile acid arrow cleanly right of NTCP -->
+  <line x1="226" y1="188" x2="226" y2="244" stroke="#1A565E" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <polygon points="222,242 230,242 226,249" fill="#1A565E"/>
+  <text x="234" y="204" font-size="12.5" font-weight="700" fill="#1A565E">胆汁酸</text>
+  <text x="234" y="242" font-size="12.5" fill="#1A565E">入肝</text>
+
+  <!-- Explicit bifurcation label after NTCP -->
+  <line x1="166" y1="236" x2="166" y2="254" stroke="#8C5E2A" stroke-width="2"/>
+  <rect x="48" y="256" width="236" height="24" rx="4" fill="#EFE4D1"/>
+  <text x="166" y="272" text-anchor="middle" font-size="12.5" font-weight="700" fill="#6E491F">以下为 HBV 路径（2026 Cell）</text>
+
+  <!-- Step 2: SCARF2 intracellular (HBV only) -->
+  <line x1="166" y1="281" x2="166" y2="296" stroke="#8C5E2A" stroke-width="2"/>
+  <polygon points="160,294 172,294 166,302" fill="#8C5E2A"/>
+
+  <rect x="48" y="304" width="236" height="52" rx="6" fill="#F6F1E6" stroke="#8C5E2A" stroke-width="1.4"/>
+  <text x="166" y="325" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6E491F">胞内受体：SCARF2</text>
+  <text x="166" y="346" text-anchor="middle" font-size="12.5" fill="#1D1916">内体护送 HBV 至核孔边缘</text>
+
+  <line x1="166" y1="357" x2="166" y2="375" stroke="#8C5E2A" stroke-width="2"/>
+  <polygon points="160,373 172,373 166,381" fill="#8C5E2A"/>
+
+  <!-- Nucleus / cccDNA -->
+  <rect x="52" y="383" width="228" height="46" rx="8" fill="#FDF3EF" stroke="#B2472E" stroke-width="1.5"/>
+  <text x="166" y="403" text-anchor="middle" font-size="13.5" font-weight="700" fill="#9E3B24">细胞核：HBV cccDNA</text>
+  <text x="166" y="422" text-anchor="middle" font-size="12.5" fill="#3B3128">单靠挡门难直接清空核库</text>
+
+  <!-- MIDDLE PANEL: Libevitug (HH-003) (x=316..598, w=282) -->
+  <rect x="316" y="82" width="282" height="360" rx="8" fill="#EEF6F7" stroke="#1A565E" stroke-width="1.8"/>
+  <rect x="316" y="82" width="282" height="34" rx="8" fill="#1A565E"/>
+  <text x="457" y="105" text-anchor="middle" font-size="15" font-weight="700" fill="#FAF7F0">立贝韦塔单抗：包住「病毒钥匙」</text>
+
+  <!-- Virus pill -->
+  <rect x="399" y="128" width="116" height="44" rx="22" fill="#FFFDF8" stroke="#1A565E" stroke-width="2"/>
+  <text x="457" y="147" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">HBV / HDV</text>
+  <text x="457" y="165" text-anchor="middle" font-size="12.5" font-weight="700" fill="#B2472E">包膜 PreS1</text>
+
+  <!-- Antibody shield badge -->
+  <rect x="346" y="186" width="222" height="34" rx="6" fill="#1A565E"/>
+  <text x="457" y="208" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FAF7F0">全人源 IgG1 精准封锁 PreS1</text>
+
+  <!-- Membrane + Open NTCP -->
+  <rect x="330" y="244" width="254" height="14" rx="4" fill="#D5E4E6" stroke="#1A565E" stroke-width="1"/>
+  <rect x="409" y="236" width="96" height="30" rx="6" fill="#FFFDF8" stroke="#1A565E" stroke-width="2"/>
+  <text x="457" y="256" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1A565E">NTCP 畅通</text>
+
+  <!-- Key mechanism facts box (pure mechanism/safety/boundary - zero uncontextualized cross-trial efficacy!) -->
+  <rect x="330" y="282" width="254" height="146" rx="6" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.3"/>
+  <text x="340" y="307" font-size="13" font-weight="700" fill="#1A565E">• 不占通道：胆汁酸稳态扰动极微</text>
+  <text x="340" y="333" font-size="13" fill="#1D1916">• Fc 抑毒：小鼠验证，人体待确认</text>
+  <text x="340" y="359" font-size="13" fill="#1D1916">• 给药：10 mg/kg 每 2 周赴院静滴</text>
+  <text x="340" y="385" font-size="13" fill="#1D1916">• 监管：2026.01 NMPA 附条件批准</text>
+  <text x="340" y="411" font-size="13" font-weight="700" fill="#9E3B24">• 边界：限慢性 HDV，停药防复发</text>
+
+  <!-- RIGHT PANEL: Bulevirtide (Hepcludex) (x=610..892, w=282) -->
+  <rect x="610" y="82" width="282" height="360" rx="8" fill="#FDF3EF" stroke="#B2472E" stroke-width="1.8"/>
+  <rect x="610" y="82" width="282" height="34" rx="8" fill="#B2472E"/>
+  <text x="751" y="105" text-anchor="middle" font-size="15" font-weight="700" fill="#FAF7F0">bulevirtide：堵住「宿主锁孔」</text>
+
+  <!-- Blocked Virus pill -->
+  <rect x="693" y="128" width="116" height="44" rx="22" fill="#FFFDF8" stroke="#8C5E2A" stroke-width="2"/>
+  <text x="751" y="147" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">HBV / HDV</text>
+  <text x="751" y="165" text-anchor="middle" font-size="12.5" fill="#6E6256">被拒门外</text>
+
+  <!-- Lipopeptide badge -->
+  <rect x="640" y="186" width="222" height="34" rx="6" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.8"/>
+  <text x="751" y="208" text-anchor="middle" font-size="13.5" font-weight="700" fill="#9E3B24">PreS1 合成脂肽直接占位</text>
+
+  <!-- Membrane + Plugged NTCP -->
+  <rect x="624" y="244" width="254" height="14" rx="4" fill="#EFDCD5" stroke="#B2472E" stroke-width="1"/>
+  <rect x="697" y="236" width="108" height="30" rx="6" fill="#B2472E"/>
+  <text x="751" y="256" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FAF7F0">NTCP 被占据</text>
+
+  <!-- Key mechanism facts box -->
+  <rect x="624" y="282" width="254" height="146" rx="6" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.3"/>
+  <text x="634" y="307" font-size="13" font-weight="700" fill="#9E3B24">• 阻断转运：剂量依赖升总胆汁酸</text>
+  <text x="634" y="333" font-size="13" fill="#1D1916">• 给药：每日 1 次皮下（可居家）</text>
+  <text x="634" y="359" font-size="13" fill="#1D1916">• 欧盟：2023 标准许可（2 mg）</text>
+  <text x="634" y="385" font-size="13" fill="#1D1916">• 美国：2026.05 加速批（8.5 mg）</text>
+  <text x="634" y="411" font-size="13" font-weight="700" fill="#9E3B24">• 边界：黑框警示停药后急性复发</text>
+
+  <!-- Bottom strip -->
+  <rect x="28" y="454" width="864" height="30" rx="6" fill="#EFE4D1"/>
+  <text x="460" y="475" text-anchor="middle" font-size="14" font-weight="700" fill="#3B2E22">说明：本图仅对照作用机制与监管标签差异（非头对头研究，不比较疗效高低）；临床细项见第 08 页。</text>
+</svg>

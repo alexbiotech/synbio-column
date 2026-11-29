@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <!-- Outer warm paper frame -->
+  <rect x="8" y="8" width="904" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="28" y="42" font-size="21.5" font-weight="700" fill="#1D1916">AI 制药三极账本：已披露合同首付 vs. 里程碑上限与临床坐标</text>
+  <text x="28" y="65" font-size="14" fill="#6E6256">核验基准日：2026-11-28 · 严格拆分「合同首付款 / 股权融资」与「或有里程碑上限（biobucks）」</text>
+
+  <!-- TOP PANEL: Contracted Upfront vs Milestone Cap (0 to $2,000M -> 340px, x=292 to x=632, 0.17 px/$M) -->
+  <rect x="28" y="78" width="864" height="202" rx="8" fill="#FFFDF8" stroke="#D7CBB8" stroke-width="1.5"/>
+  <text x="44" y="102" font-size="15.5" font-weight="700" fill="#1D1916">已披露药企合作拆分：这些示例中的合同首付款（深青）仅占里程碑上限（浅棕）的几个百分点</text>
+
+  <!-- Scale grid lines (x=292 is $0, x=377 is $500M, x=462 is $1.0B, x=547 is $1.5B, x=632 is $2.0B) -->
+  <line x1="292" y1="114" x2="292" y2="254" stroke="#8C7E6E" stroke-width="1.2"/>
+  <line x1="377" y1="114" x2="377" y2="254" stroke="#E8DFD0" stroke-width="1"/>
+  <line x1="462" y1="114" x2="462" y2="254" stroke="#E8DFD0" stroke-width="1"/>
+  <line x1="547" y1="114" x2="547" y2="254" stroke="#E8DFD0" stroke-width="1"/>
+  <line x1="632" y1="114" x2="632" y2="254" stroke="#E8DFD0" stroke-width="1"/>
+
+  <!-- Row 1: Isomorphic x Lilly ($45M=7.65px / up to $1.7B=289px -> 581) -->
+  <text x="40" y="131" font-size="13" font-weight="600" fill="#1D1916">Isomorphic × Eli Lilly (2024.01)</text>
+  <rect x="292" y="117" width="289" height="17" rx="3" fill="#EADBC7" stroke="#C8B69E" stroke-width="1"/>
+  <rect x="292" y="117" width="7.65" height="17" rx="2" fill="#1A565E"/>
+  <text x="589" y="130" font-size="13.5" font-weight="600" fill="#4A4037">$45M / 最高$1.7B</text>
+
+  <!-- Row 2: Isomorphic x Novartis ($37.5M=6.38px / up to $1.2B=204px -> 496) -->
+  <text x="40" y="154" font-size="13" font-weight="600" fill="#1D1916">Isomorphic × Novartis (2024.01)</text>
+  <rect x="292" y="140" width="204" height="17" rx="3" fill="#EADBC7" stroke="#C8B69E" stroke-width="1"/>
+  <rect x="292" y="140" width="6.38" height="17" rx="2" fill="#1A565E"/>
+  <text x="504" y="153" font-size="13.5" font-weight="600" fill="#4A4037">$37.5M / 最高$1.2B</text>
+
+  <!-- Row 3: insitro x BMS ($50M=8.5px / >$2B=340px + open arrow tip -> 646) -->
+  <text x="40" y="177" font-size="13" font-weight="600" fill="#1D1916">insitro × BMS (2020.10)</text>
+  <rect x="292" y="163" width="336" height="17" rx="2" fill="#EADBC7" stroke="#C8B69E" stroke-width="1"/>
+  <polygon points="628,161 644,171.5 628,182" fill="#D4BEA0" stroke="#A69072" stroke-width="1"/>
+  <rect x="292" y="163" width="8.5" height="17" rx="2" fill="#1A565E"/>
+  <text x="652" y="176" font-size="13.5" font-weight="600" fill="#4A4037">$50M / &gt;$2B（&lt;2.5%）</text>
+
+  <!-- Row 4: insitro x AstraZeneca ($40M=6.8px / ~$1.46B=248.2px -> 540.2) -->
+  <text x="40" y="200" font-size="13" font-weight="600" fill="#1D1916">insitro × AstraZeneca (2026.10)</text>
+  <rect x="292" y="186" width="248.2" height="17" rx="3" fill="#EADBC7" stroke="#C8B69E" stroke-width="1"/>
+  <rect x="292" y="186" width="6.8" height="17" rx="2" fill="#1A565E"/>
+  <text x="548" y="199" font-size="13.5" font-weight="600" fill="#4A4037">$40M / 约$1.46B</text>
+
+  <!-- Row 5: Generate x Novartis ($50M=8.5px / $1.0B=170px -> 462) -->
+  <text x="40" y="223" font-size="13" font-weight="600" fill="#1D1916">Generate × Novartis (2024.09)</text>
+  <rect x="292" y="209" width="170" height="17" rx="3" fill="#EADBC7" stroke="#C8B69E" stroke-width="1"/>
+  <rect x="292" y="209" width="8.5" height="17" rx="2" fill="#1A565E"/>
+  <text x="470" y="222" font-size="13.5" font-weight="600" fill="#4A4037">$50M已收(+$15M股) / $1.0B</text>
+
+  <!-- Row 6: Generate x Zealand ($30M=5.1px / nearly $1.2B=204px -> 496 dashed approx cap) -->
+  <text x="40" y="246" font-size="13" font-weight="600" fill="#1D1916">Generate × Zealand (2026.10)</text>
+  <rect x="292" y="232" width="196" height="17" rx="2" fill="#EADBC7" stroke="#C8B69E" stroke-width="1"/>
+  <rect x="488" y="232" width="12" height="17" fill="#F2E7D6" stroke="#A69072" stroke-width="1" stroke-dasharray="3,2"/>
+  <rect x="292" y="232" width="5.1" height="17" rx="2" fill="#1A565E"/>
+  <text x="508" y="245" font-size="13.5" font-weight="600" fill="#4A4037">$30M已收 / 近$1.2B</text>
+
+  <!-- Axis ticks -->
+  <text x="292" y="271" text-anchor="middle" font-size="13.5" fill="#6E6256">$0</text>
+  <text x="377" y="271" text-anchor="middle" font-size="13.5" fill="#6E6256">$500M</text>
+  <text x="462" y="271" text-anchor="middle" font-size="13.5" fill="#6E6256">$1.0B</text>
+  <text x="547" y="271" text-anchor="middle" font-size="13.5" fill="#6E6256">$1.5B</text>
+  <text x="632" y="271" text-anchor="middle" font-size="13.5" fill="#6E6256">$2.0B</text>
+
+  <!-- BOTTOM PANEL: Three-Pole Capital vs Clinical Status (2026-11-28) -->
+  <rect x="28" y="292" width="276" height="152" rx="8" fill="#EEF6F7" stroke="#1A565E" stroke-width="1.6"/>
+  <rect x="28" y="292" width="276" height="32" rx="8" fill="#1A565E"/>
+  <text x="42" y="313" font-size="15" font-weight="700" fill="#FAF7F0">Isomorphic Labs（私有）</text>
+  <text x="42" y="346" font-size="14" font-weight="700" fill="#1A565E">外部融资：$7.7B（20 个月三轮）</text>
+  <text x="42" y="370" font-size="13.5" fill="#2A241E">• 2025.03 $600M → 2026.11 $5B</text>
+  <text x="42" y="394" font-size="13.5" fill="#2A241E">• 该次 CT.gov 检索：0 项登记</text>
+  <text x="42" y="418" font-size="13.5" font-weight="600" fill="#9E3B24">• 未见公开确认首例人体给药</text>
+
+  <rect x="322" y="292" width="276" height="152" rx="8" fill="#FAF4E8" stroke="#8C6D46" stroke-width="1.6"/>
+  <rect x="322" y="292" width="276" height="32" rx="8" fill="#8C6D46"/>
+  <text x="336" y="313" font-size="15" font-weight="700" fill="#FAF7F0">insitro（私有 · 创立 8 年）</text>
+  <text x="336" y="346" font-size="14" font-weight="700" fill="#6E512E">股权小计 ~$643M · 25.05 裁 22%</text>
+  <text x="336" y="370" font-size="13.5" fill="#2A241E">• 2026.10 签 AZ $40M 合同首付</text>
+  <text x="336" y="394" font-size="13.5" fill="#2A241E">• 该次 CT.gov 检索：0 项登记</text>
+  <text x="336" y="418" font-size="13.5" font-weight="600" fill="#9E3B24">• MASH siRNA 拟 2027 初入临床</text>
+
+  <rect x="616" y="292" width="276" height="152" rx="8" fill="#FDF3EF" stroke="#B2472E" stroke-width="1.6"/>
+  <rect x="616" y="292" width="276" height="32" rx="8" fill="#B2472E"/>
+  <text x="630" y="313" font-size="15" font-weight="700" fill="#FAF7F0">Generate（Nasdaq: GENB）</text>
+  <text x="630" y="346" font-size="14" font-weight="700" fill="#B2472E">IPO 净募 $369M · 累亏 $893M</text>
+  <text x="630" y="370" font-size="13.5" fill="#2A241E">• 26.11.27 收盘 $11.53（发 $16）</text>
+  <text x="630" y="394" font-size="13.5" fill="#2A241E">• GB-0895 入两项 1,572 人三期</text>
+  <text x="630" y="418" font-size="13.5" font-weight="600" fill="#9E3B24">• 按计划现金至 2028 上半年</text>
+
+  <!-- Bottom strip -->
+  <rect x="28" y="454" width="864" height="28" rx="6" fill="#EFE4D1"/>
+  <text x="460" y="473" text-anchor="middle" font-size="14" font-weight="700" fill="#3B2E22">作者观察：一级市场愿为闭源模拟开 77 亿美元支票，公开上市样本则呈现对首付、跑道与读出的严格定价。</text>
+</svg>

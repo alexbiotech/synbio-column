@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+  </defs>
+
+  <!-- Top Section: Collins -->
+  <rect x="8" y="8" width="904" height="222" rx="12" fill="#FDF8F4" stroke="#DEC5B8" stroke-width="1.6"/>
+  <rect x="24" y="22" width="166" height="30" rx="5" fill="#B2472E"/>
+  <text x="107" y="43" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFDF8">Collins 工程转化线</text>
+  <text x="206" y="43" font-size="16" font-weight="600" fill="#6E3B2E">从双稳态开关出发，走向诊断、活体药临床与 AI 抗菌药</text>
+
+  <rect x="24" y="68" width="194" height="142" rx="8" fill="#FFFFFF" stroke="#B2472E" stroke-width="1.8"/>
+  <text x="121" y="98" text-anchor="middle" font-size="16" font-weight="700" fill="#B2472E">2014 / 2016 · Cell</text>
+  <text x="121" y="124" text-anchor="middle" font-size="15" font-weight="600" fill="#1D1916">纸基无细胞网络</text>
+  <text x="121" y="150" text-anchor="middle" font-size="13.5" fill="#5A4E43">合成埃博拉 RNA 原型</text>
+  <text x="121" y="170" text-anchor="middle" font-size="13.5" fill="#5A4E43">猕猴血浆寨卡病毒检测</text>
+  <text x="121" y="196" text-anchor="middle" font-size="13" font-weight="600" fill="#8C3D28">Sherlock → 2024.12 被收购</text>
+
+  <line x1="220" y1="139" x2="246" y2="139" stroke="#B2472E" stroke-width="2.4" marker-end="url(#arrR)"/>
+
+  <rect x="252" y="68" width="194" height="142" rx="8" fill="#FFF7F4" stroke="#B2472E" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="349" y="98" text-anchor="middle" font-size="16" font-weight="700" fill="#8C2F1B">2024.02 · 三期停试</text>
+  <text x="349" y="124" text-anchor="middle" font-size="15" font-weight="600" fill="#1D1916">Synlogic (PKU)</text>
+  <text x="349" y="150" text-anchor="middle" font-size="13.5" fill="#5A4E43">初步审阅预计难达</text>
+  <text x="349" y="170" text-anchor="middle" font-size="13.5" fill="#5A4E43">主要终点（非安全问题）</text>
+  <text x="349" y="196" text-anchor="middle" font-size="13" font-weight="600" fill="#8C2F1B">随后停运并大幅裁员</text>
+
+  <line x1="448" y1="139" x2="474" y2="139" stroke="#B2472E" stroke-width="2.4" marker-end="url(#arrR)"/>
+
+  <rect x="480" y="68" width="416" height="142" rx="8" fill="#B2472E"/>
+  <text x="688" y="98" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFDF8">2020 → 2026 · AI 抗菌药三步走</text>
+  <text x="688" y="126" text-anchor="middle" font-size="14.5" fill="#FDECE6">2020 筛出 halicin · 2024 可解释筛 MRSA 新类</text>
+  <text x="688" y="152" text-anchor="middle" font-size="14.5" fill="#FDECE6">2025 Cell 生成 NG1/DN1（合成 24 中 7 有效 · 小鼠降菌）</text>
+  <text x="688" y="178" text-anchor="middle" font-size="14" fill="#F9D5C7">Phare Bio 获 ARPA-H 最高 2700 万美元资助</text>
+  <text x="688" y="200" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">2026.10 公布获普利兹克 AI 科学奖（与 Barzilay）</text>
+
+  <!-- Center Origin Connector -->
+  <rect x="234" y="238" width="452" height="32" rx="16" fill="#231E1A"/>
+  <text x="460" y="259" text-anchor="middle" font-size="14" font-weight="700" fill="#FAF5EB">共同起点：2000.01.20 Nature Vol.403 (pp.335–342)</text>
+
+  <!-- Bottom Section: Elowitz -->
+  <rect x="8" y="278" width="904" height="214" rx="12" fill="#F4F8F8" stroke="#BED3D5" stroke-width="1.6"/>
+  <rect x="24" y="292" width="166" height="30" rx="5" fill="#1A565E"/>
+  <text x="107" y="313" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">Elowitz 原理深潜线</text>
+  <text x="206" y="313" font-size="16" font-weight="600" fill="#1E4B52">从不准的振荡出发，走向基因噪声、蛋白计算与活体旁分泌</text>
+
+  <rect x="24" y="336" width="194" height="140" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="121" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#1A565E">2002 · Science</text>
+  <text x="121" y="392" text-anchor="middle" font-size="15" font-weight="600" fill="#141E26">单细胞基因噪声</text>
+  <text x="121" y="418" text-anchor="middle" font-size="13.5" fill="#465760">青黄双色报告蛋白</text>
+  <text x="121" y="438" text-anchor="middle" font-size="13.5" fill="#465760">统计估算内在/外在噪声</text>
+  <text x="121" y="462" text-anchor="middle" font-size="13" fill="#1A565E">延伸至 BMP 组合信号</text>
+
+  <line x1="220" y1="406" x2="246" y2="406" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrT)"/>
+
+  <rect x="252" y="336" width="194" height="140" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="349" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#1A565E">2018 · Science</text>
+  <text x="349" y="392" text-anchor="middle" font-size="15" font-weight="600" fill="#141E26">CHOMP 蛋白酶回路</text>
+  <text x="349" y="418" text-anchor="middle" font-size="13.5" fill="#465760">信号计算移至蛋白切割层</text>
+  <text x="349" y="438" text-anchor="middle" font-size="13.5" fill="#465760">演示逻辑与脉冲响应</text>
+  <text x="349" y="462" text-anchor="middle" font-size="13" font-weight="600" fill="#1A565E">高小井 → 斯坦福建组</text>
+
+  <line x1="448" y1="406" x2="474" y2="406" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrT)"/>
+
+  <rect x="480" y="336" width="218" height="140" rx="8" fill="#1A565E"/>
+  <text x="589" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">2024.12 · Science</text>
+  <text x="589" y="392" text-anchor="middle" font-size="15" font-weight="700" fill="#E3F2F3">Perceptein 蛋白网络</text>
+  <text x="589" y="418" text-anchor="middle" font-size="13.5" fill="#D5ECEE">蛋白配对 + 蛋白酶回路</text>
+  <text x="589" y="438" text-anchor="middle" font-size="13.5" fill="#D5ECEE">培养细胞分类并接凋亡</text>
+  <text x="589" y="462" text-anchor="middle" font-size="13.5" font-weight="600" fill="#B5E0E4">陈子博(西湖) × Elowitz(Caltech)</text>
+
+  <line x1="700" y1="406" x2="722" y2="406" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrT)"/>
+
+  <rect x="728" y="336" width="168" height="140" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8" stroke-dasharray="6 3"/>
+  <text x="812" y="366" text-anchor="middle" font-size="15" font-weight="700" fill="#1A565E">2026.08 · 预印本</text>
+  <text x="812" y="392" text-anchor="middle" font-size="14.5" font-weight="600" fill="#141E26">合成旁分泌信号</text>
+  <text x="812" y="418" text-anchor="middle" font-size="13" fill="#465760">植物生长素作正交信号</text>
+  <text x="812" y="438" text-anchor="middle" font-size="13" fill="#465760">小鼠模型空间协同</text>
+  <text x="812" y="462" text-anchor="middle" font-size="12.5" fill="#63747D">bioRxiv（待同行评议）</text>
+</svg>

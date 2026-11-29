@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrStep" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#8C5E2A"/>
+    </marker>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="6" y="6" width="908" height="488" rx="14" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="26" y="44" font-size="22.5" font-weight="700" fill="#1D1916">N=1 个体化疫苗单人批次链路与 2025–2026 临床对照</text>
+
+  <!-- Top Section: 5-step N=1 Pipeline -->
+  <rect x="22" y="62" width="876" height="174" rx="10" fill="#FFFFFF" stroke="#E2D9C9" stroke-width="1.5"/>
+  <text x="38" y="90" font-size="16" font-weight="700" fill="#8C5E2A">一、每名患者独立制备一个定制批次（可供多次给药）与三组独立计时口径</text>
+
+  <!-- 5 step boxes -->
+  <rect x="36" y="106" width="150" height="64" rx="8" fill="#FAF5EC" stroke="#C9B79C" stroke-width="1.6"/>
+  <text x="111" y="132" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1D1916">① 手术/活检</text>
+  <text x="111" y="156" text-anchor="middle" font-size="13.5" fill="#5A4E43">切取肿瘤与正常组织</text>
+
+  <line x1="188" y1="138" x2="205" y2="138" stroke="#8C5E2A" stroke-width="2.2" marker-end="url(#arrStep)"/>
+
+  <rect x="211" y="106" width="150" height="64" rx="8" fill="#FAF5EC" stroke="#C9B79C" stroke-width="1.6"/>
+  <text x="286" y="132" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1D1916">② 测序选靶</text>
+  <text x="286" y="156" text-anchor="middle" font-size="13.5" fill="#5A4E43">选 ≤20 或 ≤34 抗原</text>
+
+  <line x1="363" y1="138" x2="380" y2="138" stroke="#8C5E2A" stroke-width="2.2" marker-end="url(#arrStep)"/>
+
+  <rect x="386" y="106" width="150" height="64" rx="8" fill="#FAF5EC" stroke="#C9B79C" stroke-width="1.6"/>
+  <text x="461" y="132" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1D1916">③ 单人批次</text>
+  <text x="461" y="156" text-anchor="middle" font-size="13.5" fill="#5A4E43">独立 IVT 与脂质包封</text>
+
+  <line x1="538" y1="138" x2="555" y2="138" stroke="#8C5E2A" stroke-width="2.2" marker-end="url(#arrStep)"/>
+
+  <rect x="561" y="106" width="150" height="64" rx="8" fill="#FAF5EC" stroke="#C9B79C" stroke-width="1.6"/>
+  <text x="636" y="132" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1D1916">④ 逐批放行</text>
+  <text x="636" y="156" text-anchor="middle" font-size="13.5" fill="#5A4E43">GMP 无菌/效价检验</text>
+
+  <line x1="713" y1="138" x2="730" y2="138" stroke="#8C5E2A" stroke-width="2.2" marker-end="url(#arrStep)"/>
+
+  <rect x="736" y="106" width="148" height="64" rx="8" fill="#EBF4F2" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="810" y="132" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1A565E">⑤ 术后给药</text>
+  <text x="810" y="156" text-anchor="middle" font-size="13.5" fill="#1A565E">单批次多次注射</text>
+
+  <!-- 3 Independent Turnaround Benchmarks (explicitly distinct metrics) -->
+  <rect x="36" y="184" width="272" height="38" rx="6" fill="#F7EFE2"/>
+  <text x="172" y="208" text-anchor="middle" font-size="13.5" font-weight="600" fill="#4A4037">2017 首试：选靶至放行中位 103 天</text>
+
+  <rect x="324" y="184" width="272" height="38" rx="6" fill="#F7EFE2"/>
+  <text x="460" y="208" text-anchor="middle" font-size="13.5" font-weight="600" fill="#4A4037">2023 胰腺癌：手术至首剂中位 9.4 周</text>
+
+  <rect x="612" y="184" width="272" height="38" rx="6" fill="#E6F1F0"/>
+  <text x="748" y="208" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1A565E">Moderna 海报：提交至收货 6–8 周</text>
+
+  <!-- Bottom Section: 3 Clinical Reality Cards -->
+  <text x="26" y="264" font-size="16" font-weight="700" fill="#1D1916">二、2025–2026 三组不同适应症与设计的临床结果（标明分母与对照）</text>
+
+  <!-- Card 1: PDAC Phase 1 -->
+  <rect x="22" y="278" width="280" height="202" rx="10" fill="#FFFDF8" stroke="#8C5E2A" stroke-width="2"/>
+  <rect x="22" y="278" width="280" height="36" rx="10" fill="#8C5E2A"/>
+  <text x="162" y="302" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">胰腺癌 I 期 · 联用长信号</text>
+  <text x="38" y="338" font-size="14" font-weight="700" fill="#1D1916">BNT122 + PD-L1 + 化疗（单臂）</text>
+  <text x="38" y="364" font-size="14" fill="#3B3128">漏斗：34 入组 → 16 人接种</text>
+  <text x="38" y="388" font-size="14" font-weight="700" fill="#8C5E2A">8 免疫应答者 RFS 未达</text>
+  <text x="38" y="412" font-size="14" fill="#3B3128">vs 8 无应答者 13.4 月（3.2年）</text>
+  <text x="38" y="436" font-size="13.5" fill="#5A4E43">克隆寿命中位 7.7 年；2 人复发</text>
+  <text x="38" y="464" font-size="13.5" font-weight="600" fill="#6E6256">无随机对照 · 二期预计完成 2031</text>
+
+  <!-- Card 2: CRC Phase 2 Terminated -->
+  <rect x="320" y="278" width="280" height="202" rx="10" fill="#FDF3EF" stroke="#B2472E" stroke-width="2"/>
+  <rect x="320" y="278" width="280" height="36" rx="10" fill="#B2472E"/>
+  <text x="460" y="302" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">结直肠癌 II 期 · 单药终止</text>
+  <text x="336" y="338" font-size="14" font-weight="700" fill="#1D1916">BNT122-01 辅助单药 vs 观察</text>
+  <text x="336" y="364" font-size="14" fill="#3B3128">人群：ctDNA+ 术后 II/III 期</text>
+  <text x="336" y="388" font-size="14" fill="#3B3128">2025.10 已越过无效边界</text>
+  <text x="336" y="412" font-size="14" font-weight="700" fill="#B2472E">2026.08.28 官方公告终止</text>
+  <text x="336" y="436" font-size="13.5" fill="#5A4E43">DSMB 见 OS 数值失衡且难改结论</text>
+  <text x="336" y="464" font-size="13.5" font-weight="600" fill="#6E6256">无新安全信号 · 未联用 PD-1/L1</text>
+
+  <!-- Card 3: Melanoma Phase 3 Positive -->
+  <rect x="618" y="278" width="280" height="202" rx="10" fill="#F2F7F6" stroke="#1A565E" stroke-width="2"/>
+  <rect x="618" y="278" width="280" height="36" rx="10" fill="#1A565E"/>
+  <text x="758" y="302" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">黑色素瘤 III 期 · 首个阳性</text>
+  <text x="634" y="338" font-size="14" font-weight="700" fill="#1D1916">intismeran + PD-1（双盲对照）</text>
+  <text x="634" y="364" font-size="14" fill="#3B3128">INTerpath-001 · 入组 1,137 人</text>
+  <text x="634" y="388" font-size="14" font-weight="700" fill="#1A565E">24月 RFS 82.2% vs 70.0%</text>
+  <text x="634" y="412" font-size="14" font-weight="700" fill="#1A565E">复发或死亡降 42%（HR 0.58）</text>
+  <text x="634" y="436" font-size="13.5" fill="#3B3128">绝对差 12.2%；DMFS 降风险 38%</text>
+  <text x="634" y="464" font-size="13.5" font-weight="600" fill="#4A4037">2026.10 ESMO · OS 尚不成熟</text>
+</svg>

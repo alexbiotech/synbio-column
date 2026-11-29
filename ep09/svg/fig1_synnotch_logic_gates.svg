@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#8C5E2A"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+  </defs>
+
+  <!-- Column 1: Single-target CAR-T -->
+  <rect x="8" y="8" width="290" height="484" rx="12" fill="#FDF7F4" stroke="#DEC2B5" stroke-width="1.8"/>
+  <rect x="24" y="22" width="144" height="28" rx="5" fill="#8C3320"/>
+  <text x="96" y="41" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">策略一 · 单靶识别</text>
+  <text x="24" y="76" font-size="20.5" font-weight="700" fill="#1D1916">常规组成型 CAR-T</text>
+  <text x="24" y="99" font-size="13.5" fill="#6E6256">持续表达 CAR · 单一靶点直接激活</text>
+
+  <!-- Schematic 1 -->
+  <rect x="24" y="116" width="258" height="164" rx="8" fill="#FFFFFF" stroke="#E5D5CB" stroke-width="1.4"/>
+  <rect x="44" y="128" width="218" height="28" rx="6" fill="#F6E5DE" stroke="#B2472E" stroke-width="1.4"/>
+  <text x="153" y="147" text-anchor="middle" font-size="13.5" font-weight="700" fill="#8C3320">癌细胞 或 低表达正常组织</text>
+  <circle cx="153" cy="167" r="10.5" fill="#B2472E"/>
+  <text x="153" y="172" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">A</text>
+  <path d="M 141 184 L 153 196 L 165 184" fill="none" stroke="#8C3320" stroke-width="3"/>
+  <line x1="153" y1="196" x2="153" y2="234" stroke="#8C3320" stroke-width="3"/>
+  <line x1="36" y1="214" x2="270" y2="214" stroke="#9B8D7E" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="42" y="208" font-size="13" fill="#7A6B5C">细胞膜</text>
+  <rect x="84" y="238" width="138" height="30" rx="6" fill="#B2472E"/>
+  <text x="153" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">直接激活杀伤</text>
+
+  <!-- Pros/Cons 1 -->
+  <rect x="24" y="294" width="258" height="180" rx="8" fill="#FFFDF8" stroke="#E5D5CB" stroke-width="1.4"/>
+  <text x="38" y="322" font-size="14.5" font-weight="700" fill="#1D1916">血液瘤适用前提</text>
+  <text x="38" y="346" font-size="13.5" fill="#4A4037">• 正常 B 细胞缺失可替代管理</text>
+  <line x1="38" y1="362" x2="268" y2="362" stroke="#EAE0D2" stroke-width="1.2"/>
+  <text x="38" y="388" font-size="14.5" font-weight="700" fill="#B2472E">实体瘤主要风险</text>
+  <text x="38" y="414" font-size="13.5" fill="#4A4037">• 在靶脱瘤（如肺 ERBB2 病例）</text>
+  <text x="38" y="440" font-size="13.5" fill="#4A4037">• 组成型本底信号加速耗竭</text>
+  <text x="38" y="464" font-size="13" fill="#6E6256">• 单靶易出现抗原阴性逃逸</text>
+
+  <!-- Column 2: Antigen-gated synNotch -->
+  <rect x="315" y="8" width="290" height="484" rx="12" fill="#FBF7EE" stroke="#D9C5A3" stroke-width="1.8"/>
+  <rect x="331" y="22" width="144" height="28" rx="5" fill="#8C5E2A"/>
+  <text x="403" y="41" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">策略二 · 抗原门控</text>
+  <text x="331" y="76" font-size="20.5" font-weight="700" fill="#1D1916">synNotch → CAR</text>
+  <text x="331" y="99" font-size="13.5" fill="#6E6256">先启动再杀伤（AND 门 · 小鼠/I 期）</text>
+
+  <!-- Schematic 2 -->
+  <rect x="331" y="116" width="258" height="164" rx="8" fill="#FFFFFF" stroke="#E4D6BC" stroke-width="1.4"/>
+  <!-- Left: A -> ADAM (extracellular) + gamma-secretase (intramembrane) -->
+  <circle cx="388" cy="136" r="10.5" fill="#8C5E2A"/>
+  <text x="388" y="141" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">A</text>
+  <text x="388" y="160" text-anchor="middle" font-size="13" font-weight="600" fill="#8C5E2A">启动抗原</text>
+  <line x1="388" y1="166" x2="388" y2="210" stroke="#8C5E2A" stroke-width="3"/>
+  <line x1="342" y1="188" x2="578" y2="188" stroke="#9B8D7E" stroke-width="2" stroke-dasharray="4 3"/>
+  <!-- Two-step cleavage label -->
+  <rect x="337" y="193" width="126" height="22" rx="4" fill="#F6E6CF"/>
+  <text x="400" y="209" text-anchor="middle" font-size="13" font-weight="700" fill="#8C5E2A">胞外ADAM/膜内γ切</text>
+  <line x1="388" y1="216" x2="388" y2="232" stroke="#8C5E2A" stroke-width="2.2" marker-end="url(#arrGold)"/>
+  <rect x="342" y="238" width="116" height="26" rx="5" fill="#8C5E2A"/>
+  <text x="400" y="256" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF8">入核诱导 CAR</text>
+  <path d="M 460 250 L 530 250 L 530 214" fill="none" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal)"/>
+  <!-- Right: B killing antigen -->
+  <circle cx="530" cy="136" r="10.5" fill="#1A565E"/>
+  <text x="530" y="141" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">B</text>
+  <text x="530" y="160" text-anchor="middle" font-size="13" font-weight="600" fill="#1A565E">杀伤抗原</text>
+  <path d="M 518 174 L 530 186 L 542 174" fill="none" stroke="#1A565E" stroke-width="3"/>
+  <line x1="530" y1="186" x2="530" y2="206" stroke="#1A565E" stroke-width="3"/>
+  <text x="530" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#1A565E">离场约10h衰减</text>
+
+  <!-- Pros/Cons 2 -->
+  <rect x="331" y="294" width="258" height="180" rx="8" fill="#FFFDF8" stroke="#E4D6BC" stroke-width="1.4"/>
+  <text x="345" y="320" font-size="14.5" font-weight="700" fill="#1D1916">代表配对与红利</text>
+  <text x="345" y="344" font-size="13" fill="#4A4037">• A=EGFRvIII/BCAN</text>
+  <text x="345" y="366" font-size="13" fill="#4A4037">• B=EphA2/IL-13Rα2 · 减耗竭</text>
+  <line x1="345" y1="380" x2="575" y2="380" stroke="#EAE0D2" stroke-width="1.2"/>
+  <text x="345" y="404" font-size="14.5" font-weight="700" fill="#8C5E2A">SNIPR 工程化（2022 Cell）</text>
+  <text x="345" y="428" font-size="13" fill="#4A4037">• Gal4 受体 2.45→1.65 kb(-33%)</text>
+  <text x="345" y="452" font-size="13" fill="#6E6256">• 另组人源域降预测免疫原性</text>
+
+  <!-- Column 3: Independent Local Payload Circuits (3 distinct mouse studies) -->
+  <rect x="622" y="8" width="290" height="484" rx="12" fill="#F3F8F8" stroke="#B6CFD2" stroke-width="1.8"/>
+  <rect x="638" y="22" width="144" height="28" rx="5" fill="#1A565E"/>
+  <text x="710" y="41" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">策略三 · 局部载荷</text>
+  <text x="638" y="76" font-size="20.5" font-weight="700" fill="#141E26">三组独立小鼠回路</text>
+  <text x="638" y="99" font-size="13.5" fill="#52656D">2022–2026 · 各自验证，非单条线路</text>
+
+  <!-- 3 Separate Circuit Rows -->
+  <rect x="638" y="116" width="258" height="164" rx="8" fill="#FFFFFF" stroke="#C5DBDD" stroke-width="1.4"/>
+  <!-- Row 1: Allen 2022 -->
+  <rect x="648" y="126" width="238" height="42" rx="6" fill="#1A565E"/>
+  <text x="767" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">CD19 → 局部 IL-2（Allen 2022）</text>
+  <text x="767" y="162" text-anchor="middle" font-size="13" fill="#DDF0F2">胰腺癌 CAR / 黑色素瘤 OT-1 TCR</text>
+  <!-- Row 2: Simic 2024 -->
+  <rect x="648" y="176" width="238" height="42" rx="6" fill="#E9F4F5" stroke="#1A565E" stroke-width="1.3"/>
+  <text x="767" y="194" text-anchor="middle" font-size="13" font-weight="700" fill="#1A565E">BCAN → 脑内 IL-10（Simic 2024）</text>
+  <text x="767" y="212" text-anchor="middle" font-size="13" fill="#3B4D54">缓解小鼠 EAE 神经炎症</text>
+  <!-- Row 3: Reddy 2024 -->
+  <rect x="648" y="226" width="238" height="44" rx="6" fill="#E9F4F5" stroke="#1A565E" stroke-width="1.3"/>
+  <text x="767" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#1A565E">CD19 → TGF-β1+CD25 (Reddy)</text>
+  <text x="767" y="262" text-anchor="middle" font-size="13" fill="#3B4D54">护 K562 代理瘤与 6/8 胰岛</text>
+
+  <!-- Boundary Warning Box 3 -->
+  <rect x="638" y="294" width="258" height="180" rx="8" fill="#FFF7F4" stroke="#B2472E" stroke-width="1.8"/>
+  <text x="652" y="320" font-size="14.5" font-weight="700" fill="#B2472E">临床前验证暴露的硬边界</text>
+  <text x="652" y="346" font-size="13" fill="#4A4037">• 2026.10 STM：B-SYNC-B/I</text>
+  <text x="664" y="368" font-size="13" fill="#4A4037">（B7-H3/IL-13Rα2）ICV 致死</text>
+  <text x="652" y="396" font-size="13" fill="#4A4037">• 慢病毒载体基因组增大降滴度</text>
+  <text x="652" y="422" font-size="13" fill="#4A4037">• 上述新回路均停留在小鼠阶段</text>
+  <text x="652" y="454" font-size="13" font-weight="700" fill="#8C3320">• 邮编锁脑外，锁不住脑内低表达靶</text>
+</svg>

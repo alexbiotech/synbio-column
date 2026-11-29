@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <!-- Column 1: Zibo Chen -->
+  <rect x="6" y="6" width="296" height="508" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="20" y="18" width="144" height="28" rx="5" fill="#B2472E"/>
+  <text x="92" y="38" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFDF8">01 · 蛋白层计算</text>
+  <text x="20" y="74" font-size="20" font-weight="700" fill="#1D1916">陈子博 · 西湖大学</text>
+  <text x="20" y="96" font-size="13.5" fill="#6E6256">Baker/DiMaio → Elowitz 脉络</text>
+
+  <!-- Parallel / modular boxes (no misleading linear arrows) -->
+  <rect x="20" y="110" width="268" height="206" rx="8" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.5"/>
+  <text x="32" y="134" font-size="14" font-weight="700" fill="#B2472E">三条代表工作（并行演进）</text>
+
+  <rect x="32" y="146" width="244" height="48" rx="6" fill="#FDECE6" stroke="#B2472E" stroke-width="1.2"/>
+  <text x="44" y="166" font-size="13.5" font-weight="700" fill="#8C2F1B">2019–24 DHD → Perceptein</text>
+  <text x="44" y="185" font-size="13" fill="#4A4037">最多 8 种蛋白 · HEK293 分类</text>
+
+  <rect x="32" y="202" width="244" height="48" rx="6" fill="#FFFDF8" stroke="#D8CBB8" stroke-width="1.2"/>
+  <text x="44" y="222" font-size="13.5" font-weight="700" fill="#1D1916">2025 MASS（VHH / DARPin）</text>
+  <text x="44" y="241" font-size="13" fill="#4A4037">单蛋白多价感知 · 压低载荷</text>
+
+  <rect x="32" y="258" width="244" height="48" rx="6" fill="#FFFDF8" stroke="#D8CBB8" stroke-width="1.2"/>
+  <text x="44" y="278" font-size="13.5" font-weight="700" fill="#1D1916">2026 Cell Syst · 多分子精校</text>
+  <text x="44" y="297" font-size="13" fill="#4A4037">计算与理论 · 破活性–保真权衡</text>
+
+  <!-- Validation summary -->
+  <rect x="20" y="328" width="268" height="172" rx="8" fill="#F3EADF"/>
+  <text x="34" y="354" font-size="14" font-weight="700" fill="#3B3128">实证体系与边界</text>
+  <text x="34" y="382" font-size="13.5" fill="#4A4037">• 2020 逻辑门：含原代人 T 细胞</text>
+  <text x="34" y="408" font-size="13.5" fill="#4A4037">• Perceptein：HEK293 培养细胞</text>
+  <text x="34" y="434" font-size="13.5" fill="#4A4037">• MASS：体外与培养细胞系</text>
+  <text x="34" y="460" font-size="13.5" fill="#4A4037">• 2026 精校：计算模拟与理论</text>
+  <text x="34" y="486" font-size="13.5" font-weight="600" fill="#8C2F1B">• 动物与人体临床：尚无报告</text>
+
+  <!-- Column 2: Xiaojing Gao -->
+  <rect x="312" y="6" width="296" height="508" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="326" y="18" width="154" height="28" rx="5" fill="#1A565E"/>
+  <text x="403" y="38" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF">02 · 人源酶与载体</text>
+  <text x="326" y="74" font-size="20" font-weight="700" fill="#1D1916">高小井 · 斯坦福大学</text>
+  <text x="326" y="96" font-size="13.5" fill="#6E6256">骆利群 → Elowitz 脉络</text>
+
+  <rect x="326" y="110" width="268" height="206" rx="8" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.5"/>
+  <text x="338" y="134" font-size="14" font-weight="700" fill="#1A565E">三条并行技术分支</text>
+
+  <rect x="338" y="146" width="244" height="48" rx="6" fill="#E8F1F1" stroke="#1A565E" stroke-width="1.2"/>
+  <text x="350" y="166" font-size="13.5" font-weight="700" fill="#163E44">2022 RADAR / 2025 LIDAR</text>
+  <text x="350" y="185" font-size="13" fill="#26343C">ADAR 翻译开关 · 兼容 mRNA</text>
+
+  <rect x="338" y="202" width="244" height="48" rx="6" fill="#FFFDF8" stroke="#C6D6D6" stroke-width="1.2"/>
+  <text x="350" y="222" font-size="13.5" font-weight="700" fill="#1D1916">2025 hDIRECT &amp; 去免疫化</text>
+  <text x="350" y="241" font-size="13" fill="#26343C">微调人肾素+阿利吉仑 / ML预测</text>
+
+  <rect x="338" y="258" width="244" height="48" rx="6" fill="#FFFDF8" stroke="#C6D6D6" stroke-width="1.2"/>
+  <text x="350" y="278" font-size="13.5" font-weight="700" fill="#1D1916">2026 可控载体 &amp; Germinal</text>
+  <text x="350" y="297" font-size="13" fill="#26343C">ASV 控复制 / 43–101 纳米抗体</text>
+
+  <rect x="326" y="328" width="268" height="172" rx="8" fill="#E9F0EF"/>
+  <text x="340" y="354" font-size="14" font-weight="700" fill="#163E44">实证体系与边界</text>
+  <text x="340" y="382" font-size="13.5" fill="#26343C">• hDIRECT：小鼠功能抑活(n=4)</text>
+  <text x="340" y="408" font-size="13.5" fill="#26343C">• 去免疫：模型预测+细胞功能</text>
+  <text x="340" y="434" font-size="13.5" fill="#26343C">• 病毒载体：细胞与大鼠神经元</text>
+  <text x="340" y="460" font-size="13.5" fill="#26343C">• Radar Tx：2024.05 种子轮亮相</text>
+  <text x="340" y="486" font-size="13.5" font-weight="600" fill="#1A565E">• 人体免疫安全：尚未实证</text>
+
+  <!-- Column 3: Kaiyi Jiang -->
+  <rect x="618" y="6" width="296" height="508" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="632" y="18" width="166" height="28" rx="5" fill="#8C5624"/>
+  <text x="715" y="38" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF">03 · 感知与 AI 进化</text>
+  <text x="632" y="74" font-size="20" font-weight="700" fill="#1D1916">姜凯议 · 普林斯顿</text>
+  <text x="632" y="96" font-size="13.5" fill="#6E6256">Abudayyeh / Gootenberg → 安进</text>
+
+  <rect x="632" y="110" width="268" height="206" rx="8" fill="#FFFFFF" stroke="#DFD1BE" stroke-width="1.5"/>
+  <text x="644" y="134" font-size="14" font-weight="700" fill="#8C5624">三条并行工具线</text>
+
+  <rect x="644" y="146" width="244" height="48" rx="6" fill="#F9EFE3" stroke="#8C5624" stroke-width="1.2"/>
+  <text x="656" y="166" font-size="13.5" font-weight="700" fill="#543414">2022 RADARS（第一作者）</text>
+  <text x="656" y="185" font-size="13" fill="#4A3824">优化激活 277× · 低至 13 TPM</text>
+
+  <rect x="644" y="202" width="244" height="48" rx="6" fill="#FFFDF8" stroke="#DFD1BE" stroke-width="1.2"/>
+  <text x="656" y="222" font-size="13.5" font-weight="700" fill="#1D1916">2023 Fanzor / 参与大片段插入</text>
+  <text x="656" y="241" font-size="13" fill="#4A3824">真核酶 620aa · PASTE / STITCHR</text>
+
+  <rect x="644" y="258" width="244" height="48" rx="6" fill="#FFFDF8" stroke="#DFD1BE" stroke-width="1.2"/>
+  <text x="656" y="278" font-size="13.5" font-weight="700" fill="#1D1916">2024/25 EVOLVEpro（首作）</text>
+  <text x="656" y="297" font-size="13" fill="#4A3824">少样本优化 6 种蛋白 · 分项提效</text>
+
+  <rect x="632" y="328" width="268" height="172" rx="8" fill="#F3EAE0"/>
+  <text x="646" y="354" font-size="14" font-weight="700" fill="#543414">实证边界与 2026 动态</text>
+  <text x="646" y="382" font-size="13.5" fill="#4A3824">• Fanzor：7 位点 0.5%–15%</text>
+  <text x="646" y="408" font-size="13.5" fill="#4A3824">• PASTE：36kb 10-20% / 原代 4-5%</text>
+  <text x="646" y="434" font-size="13.5" fill="#4A3824">• 2026.07 普林斯顿生物工程 PI</text>
+  <text x="646" y="460" font-size="13.5" fill="#4A3824">• 2026.11 青年奖(分子医学类)</text>
+  <text x="646" y="486" font-size="13.5" font-weight="600" fill="#8C5624">• 衍生公司：均尚无人体读数</text>
+</svg>

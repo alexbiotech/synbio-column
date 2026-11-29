@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alexbiotech.github.io/synbio-column/sitemap.xml

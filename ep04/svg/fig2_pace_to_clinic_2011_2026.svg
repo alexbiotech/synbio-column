@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrTeal2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+  </defs>
+
+  <!-- Upper Track: Lab Toolset & Preclinical (2011 - 2026) -->
+  <rect x="8" y="8" width="904" height="222" rx="12" fill="#F3F8F8" stroke="#BCD1D4" stroke-width="1.6"/>
+  <rect x="24" y="22" width="196" height="30" rx="5" fill="#1A565E"/>
+  <text x="122" y="42" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">工具链与临床前验证</text>
+  <text x="234" y="42" font-size="15" font-weight="600" fill="#1E4B52">从连续进化到 AI 重设计（虚线框为细胞 / 动物临床前，非人体临床）</text>
+
+  <!-- Node 1: PACE -->
+  <rect x="24" y="66" width="194" height="148" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="121" y="98" text-anchor="middle" font-size="16" font-weight="700" fill="#1A565E">2011 · Nature</text>
+  <text x="121" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#141E26">PACE 连续进化</text>
+  <text x="121" y="158" text-anchor="middle" font-size="14" fill="#465760">8 天无人值守 200 轮</text>
+  <text x="121" y="192" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1A565E">底座：迭代多代编辑酶</text>
+
+  <line x1="220" y1="140" x2="242" y2="140" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal2)"/>
+
+  <!-- Node 2: CBE / ABE / ABE8e -->
+  <rect x="248" y="66" width="194" height="148" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="345" y="98" text-anchor="middle" font-size="16" font-weight="700" fill="#1A565E">2016–2020</text>
+  <text x="345" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#141E26">CBE · ABE · ABE8e</text>
+  <text x="345" y="158" text-anchor="middle" font-size="14" fill="#465760">ABE8e 活性提升 590×</text>
+  <text x="345" y="192" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1A565E">率先跨入人体体内临床</text>
+
+  <line x1="444" y1="140" x2="466" y2="140" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal2)"/>
+
+  <!-- Node 3: PE + patches -->
+  <rect x="472" y="66" width="204" height="148" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="574" y="98" text-anchor="middle" font-size="16" font-weight="700" fill="#1A565E">2019–2024</text>
+  <text x="574" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#141E26">PE → PE6 · PE-eVLP</text>
+  <text x="574" y="158" text-anchor="middle" font-size="14" fill="#465760">PE6a/b 缩短 516–810 bp</text>
+  <text x="574" y="192" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1A565E">epegRNA / PE4-5 补丁</text>
+
+  <line x1="678" y1="140" x2="700" y2="140" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal2)"/>
+
+  <!-- Node 4: 2024-2026 Preclinical Frontier (ONLY dashed box = preclinical!) -->
+  <rect x="706" y="66" width="190" height="148" rx="8" fill="#1A565E" stroke="#0E3338" stroke-width="2.2" stroke-dasharray="7 4"/>
+  <text x="801" y="94" text-anchor="middle" font-size="14.5" font-weight="700" fill="#BFE8EC">2024–2026 · 临床前</text>
+  <text x="801" y="120" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">eePASSIGE / PERT</text>
+  <text x="801" y="146" text-anchor="middle" font-size="13.5" fill="#E3F2F3">PERT 小鼠皮层 6.3%</text>
+  <text x="801" y="170" text-anchor="middle" font-size="13.5" fill="#E3F2F3">PE8(2.9×) + OptiPrime</text>
+  <text x="801" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#FDE3A7">均未进入人体试验</text>
+
+  <!-- Center Divider Pill -->
+  <rect x="210" y="238" width="500" height="32" rx="16" fill="#231E1A"/>
+  <text x="460" y="259" text-anchor="middle" font-size="14" font-weight="700" fill="#FAF5EB">跨越转化鸿沟：2024–2026 四条人体临床与产业账本</text>
+
+  <!-- Lower Track: Human Clinical & Commercial Ledger (ALL solid borders!) -->
+  <rect x="8" y="278" width="904" height="214" rx="12" fill="#FDF8F4" stroke="#DEC5B8" stroke-width="1.6"/>
+  <rect x="24" y="292" width="196" height="30" rx="5" fill="#B2472E"/>
+  <text x="122" y="312" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFDF8">人体临床与商业节奏</text>
+  <text x="234" y="312" font-size="15" font-weight="600" fill="#6E3B2E">载体安全窗、白消安清髓风险与管线重排同步显现（实线＝已入人体）</text>
+
+  <!-- Clinical 1: Baby KJ -->
+  <rect x="24" y="336" width="204" height="142" rx="8" fill="#FFFFFF" stroke="#B2472E" stroke-width="1.8"/>
+  <text x="126" y="366" text-anchor="middle" font-size="15.5" font-weight="700" fill="#B2472E">2025.05 · NEJM</text>
+  <text x="126" y="394" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1D1916">Baby KJ（CPS1）</text>
+  <text x="126" y="424" text-anchor="middle" font-size="13.5" fill="#5A4E43">CHOP / Penn 团队领衔</text>
+  <text x="126" y="458" text-anchor="middle" font-size="13" font-weight="600" fill="#8C3D28">NEJM 随访 7 周 · 个案路线</text>
+
+  <!-- Clinical 2: Beam -->
+  <rect x="242" y="336" width="210" height="142" rx="8" fill="#FFFFFF" stroke="#B2472E" stroke-width="1.8"/>
+  <text x="347" y="366" text-anchor="middle" font-size="15.5" font-weight="700" fill="#B2472E">2023–2026.09</text>
+  <text x="347" y="394" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1D1916">Beam Therapeutics</text>
+  <text x="347" y="424" text-anchor="middle" font-size="13.5" fill="#5A4E43">302 60mg 总 AAT 过 11µM</text>
+  <text x="347" y="458" text-anchor="middle" font-size="13" font-weight="600" fill="#8C3D28">裁员 20% · 聚焦重点管线</text>
+
+  <!-- Clinical 3: Prime Medicine (SOLID border!) -->
+  <rect x="466" y="336" width="210" height="142" rx="8" fill="#FFF3EE" stroke="#B2472E" stroke-width="1.8"/>
+  <text x="571" y="366" text-anchor="middle" font-size="15.5" font-weight="700" fill="#8C2F1B">2025.05 → 2026.10</text>
+  <text x="571" y="394" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1D1916">Prime Medicine</text>
+  <text x="571" y="424" text-anchor="middle" font-size="13.5" fill="#5A4E43">PM359 首例报喜当日裁 25%</text>
+  <text x="571" y="458" text-anchor="middle" font-size="13" font-weight="600" fill="#8C2F1B">重排管线 · 577a 首例给药</text>
+
+  <!-- Clinical 4: Verve -> Lilly -->
+  <rect x="690" y="336" width="206" height="142" rx="8" fill="#B2472E"/>
+  <text x="793" y="366" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFDF8">2024 → 2026.05</text>
+  <text x="793" y="394" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFDF8">Verve → 礼来收购</text>
+  <text x="793" y="424" text-anchor="middle" font-size="13.5" fill="#FDECE6">2025.07 最高 13 亿美元</text>
+  <text x="793" y="458" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF8">102 高剂量组(n=7)降62%</text>
+</svg>

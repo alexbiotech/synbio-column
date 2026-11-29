@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="blunt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <line x1="8" y1="1" x2="8" y2="9" stroke="#B2472E" stroke-width="2.6"/>
+    </marker>
+    <marker id="bluntTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <line x1="8" y1="1" x2="8" y2="9" stroke="#1A565E" stroke-width="2.6"/>
+    </marker>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#6E6256"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Toggle Switch -->
+  <rect x="8" y="8" width="442" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="30" y="46" font-size="24" font-weight="700" fill="#1D1916">遗传双稳态开关 · Toggle Switch</text>
+  <text x="30" y="74" font-size="13.5" fill="#6E6256">Gardner, Cantor &amp; Collins · Nature 2000 (pp.339–342)</text>
+
+  <!-- Nodes A & B -->
+  <rect x="38" y="132" width="136" height="68" rx="9" fill="#FFFDF8" stroke="#B2472E" stroke-width="2.4"/>
+  <text x="106" y="162" text-anchor="middle" font-size="20" font-weight="700" fill="#B2472E">阻遏蛋白 A</text>
+  <text x="106" y="185" text-anchor="middle" font-size="14" fill="#6E6256">如 LacI / 启动子 P1</text>
+
+  <rect x="282" y="132" width="136" height="68" rx="9" fill="#FFFDF8" stroke="#1A565E" stroke-width="2.4"/>
+  <text x="350" y="162" text-anchor="middle" font-size="20" font-weight="700" fill="#1A565E">阻遏蛋白 B</text>
+  <text x="350" y="185" text-anchor="middle" font-size="14" fill="#6E6256">如 λ cI / TetR</text>
+
+  <!-- Mutual repression -->
+  <path d="M 178 152 Q 229 116 277 152" fill="none" stroke="#B2472E" stroke-width="2.8" marker-end="url(#blunt)"/>
+  <path d="M 278 180 Q 229 216 179 180" fill="none" stroke="#1A565E" stroke-width="2.8" marker-end="url(#bluntTeal)"/>
+  <text x="228" y="122" text-anchor="middle" font-size="15" font-weight="600" fill="#B2472E">相互抑制</text>
+  <text x="228" y="224" text-anchor="middle" font-size="15" font-weight="700" fill="#1A565E">构成净正反馈</text>
+
+  <!-- Transient inputs -->
+  <text x="106" y="106" text-anchor="middle" font-size="15" fill="#5A4E43">短暂脉冲 1</text>
+  <line x1="106" y1="112" x2="106" y2="127" stroke="#6E6256" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="350" y="106" text-anchor="middle" font-size="15" fill="#5A4E43">短暂脉冲 2</text>
+  <line x1="350" y1="112" x2="350" y2="127" stroke="#6E6256" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Output trace: bistable step -->
+  <rect x="28" y="256" width="402" height="214" rx="8" fill="#FFFFFF" stroke="#E2D9C9" stroke-width="1.4"/>
+  <text x="46" y="288" font-size="16.5" font-weight="700" fill="#3B3128">动态输出：一高一低两个稳态</text>
+  <line x1="52" y1="414" x2="408" y2="414" stroke="#C5B9A6" stroke-width="1.5"/>
+  <line x1="52" y1="308" x2="52" y2="414" stroke="#C5B9A6" stroke-width="1.5"/>
+  <polyline points="56,400 144,400 158,332 284,332 298,400 402,400" fill="none" stroke="#B2472E" stroke-width="3.5"/>
+  <rect x="138" y="308" width="24" height="105" fill="#B2472E" fill-opacity="0.14"/>
+  <rect x="278" y="308" width="24" height="105" fill="#1A565E" fill-opacity="0.14"/>
+  <text x="150" y="438" text-anchor="middle" font-size="14" font-weight="600" fill="#B2472E">脉冲1翻转</text>
+  <text x="221" y="324" text-anchor="middle" font-size="14" font-weight="600" fill="#B2472E">撤掉刺激仍维持高态</text>
+  <text x="290" y="438" text-anchor="middle" font-size="14" font-weight="600" fill="#1A565E">脉冲2复位</text>
+  <text x="228" y="460" text-anchor="middle" font-size="13" fill="#6E6256">需强度适配 + 非线性；失配时退化为单一稳态</text>
+
+  <!-- Right panel: Repressilator -->
+  <rect x="470" y="8" width="442" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="492" y="46" font-size="24" font-weight="700" fill="#1D1916">阻遏振荡器 · Repressilator</text>
+  <text x="492" y="74" font-size="13.5" fill="#6E6256">Elowitz &amp; Leibler · Nature 2000 (pp.335–338)</text>
+
+  <!-- Triangle 3 repressors -->
+  <circle cx="672" cy="126" r="30" fill="#FFFDF8" stroke="#1A565E" stroke-width="2.6"/>
+  <text x="672" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#1A565E">LacI</text>
+
+  <circle cx="566" cy="212" r="30" fill="#FFFDF8" stroke="#B2472E" stroke-width="2.6"/>
+  <text x="566" y="218" text-anchor="middle" font-size="18" font-weight="700" fill="#B2472E">λ cI</text>
+
+  <circle cx="778" cy="212" r="30" fill="#FFFDF8" stroke="#8C5E2A" stroke-width="2.6"/>
+  <text x="778" y="218" text-anchor="middle" font-size="18" font-weight="700" fill="#8C5E2A">TetR</text>
+
+  <!-- Cyclic repression -->
+  <path d="M 700 138 Q 748 152 764 180" fill="none" stroke="#1A565E" stroke-width="2.8" marker-end="url(#bluntTeal)"/>
+  <path d="M 744 220 Q 672 246 600 220" fill="none" stroke="#B2472E" stroke-width="2.8" marker-end="url(#blunt)"/>
+  <path d="M 580 180 Q 598 152 642 138" fill="none" stroke="#B2472E" stroke-width="2.8" marker-end="url(#blunt)"/>
+  <text x="672" y="186" text-anchor="middle" font-size="15" font-weight="600" fill="#4A4037">三节点闭环</text>
+  <text x="672" y="206" text-anchor="middle" font-size="15" font-weight="600" fill="#4A4037">轮流抑制</text>
+
+  <!-- GFP readout -->
+  <rect x="822" y="191" width="72" height="42" rx="7" fill="#E9F3EC" stroke="#2F7D4E" stroke-width="2"/>
+  <text x="858" y="218" text-anchor="middle" font-size="17" font-weight="700" fill="#2F7D4E">GFP</text>
+  <line x1="808" y1="212" x2="821" y2="212" stroke="#2F7D4E" stroke-width="2"/>
+
+  <!-- Output trace: noisy oscillation -->
+  <rect x="490" y="256" width="402" height="214" rx="8" fill="#FFFFFF" stroke="#E2D9C9" stroke-width="1.4"/>
+  <text x="508" y="288" font-size="16.5" font-weight="700" fill="#3B3128">单细胞输出：峰间隔 160±40 分钟</text>
+  <line x1="514" y1="414" x2="870" y2="414" stroke="#C5B9A6" stroke-width="1.5"/>
+  <line x1="514" y1="308" x2="514" y2="414" stroke="#C5B9A6" stroke-width="1.5"/>
+  <!-- Cell 1 -->
+  <path d="M 518 400 C 542 316, 578 316, 602 400 C 624 328, 660 328, 682 400 C 706 312, 742 312, 766 400 C 788 336, 822 336, 844 400" fill="none" stroke="#1A565E" stroke-width="3.2"/>
+  <!-- Cell 2 -->
+  <path d="M 518 392 C 552 336, 588 344, 620 402 C 650 350, 688 330, 720 396 C 752 340, 790 366, 820 404 C 840 354, 856 346, 868 386" fill="none" stroke="#B2472E" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <text x="691" y="442" text-anchor="middle" font-size="14" fill="#4A4037">实线 / 虚线：不同单细胞周期与幅度各不相同</text>
+  <text x="691" y="462" text-anchor="middle" font-size="13" fill="#6E6256">仅在部分单细胞观测到振荡 · 群体平均会相互抵消</text>
+</svg>

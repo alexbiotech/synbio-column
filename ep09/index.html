@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#fafafa">
+  <title>EP09 · 给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 · 合成生物学前沿人物专栏</title>
+  <meta name="description" content="当 CAR-T 走出血液瘤、面对实体瘤与自身免疫病：拆解 synNotch、大脑邮编与 2026 年细胞治疗的工程与商业账本。">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Hui Ning">
+  <meta property="og:title" content="EP09 · 给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 · 合成生物学前沿人物专栏">
+  <meta property="og:description" content="当 CAR-T 走出血液瘤、面对实体瘤与自身免疫病：拆解 synNotch、大脑邮编与 2026 年细胞治疗的工程与商业账本。">
+  <meta property="og:url" content="https://alexbiotech.github.io/synbio-column/ep09/">
+  <meta property="og:image" content="https://alexbiotech.github.io/synbio-column/ep09/cards/01.webp">
+  <link rel="canonical" href="https://alexbiotech.github.io/synbio-column/ep09/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/column.css?v=1">
+  <script src="../assets/interactions.js" defer></script>
+  <script src="../assets/column.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="site-shell">
+    <header class="masthead">
+      <a href="https://alexbiotech.github.io/zh/" class="identity">宁辉</a>
+      <nav aria-label="栏目与语言"><a href="https://alexbiotech.github.io/zh/principles/">悟道</a><a href="https://alexbiotech.github.io/zh/ai/" class="domain-nav">AI</a><a href="https://alexbiotech.github.io/zh/biotechnology/" class="domain-nav">生物科技</a><a href="https://alexbiotech.github.io/zh/blog/" class="domain-nav">文章</a><a href="https://alexbiotech.github.io/zh/people/" class="domain-nav">人物</a><a href="https://alexbiotech.github.io/zh/about/" class="domain-nav">关于</a><a class="language-switch" href="https://alexbiotech.github.io/" lang="en-US" hreflang="en-US" aria-label="Switch to English">English</a></nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <a href="../" class="back"><span class="link-mark">全部 24 期</span></a>
+      <header class="ep-header">
+        <p class="ep-meta">第一季 · EP09 · 合成免疫大牛</p>
+        <h1>给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物</h1>
+        <p class="ep-subtitle">当 CAR-T 走出血液瘤、面对实体瘤与自身免疫病：拆解 synNotch、大脑邮编与 2026 年细胞治疗的工程与商业账本。</p>
+        <ul class="ep-people"><li><strong>Wendell A. Lim</strong>：UCSF 细胞设计研究所创始主任 · HHMI 研究员</li><li><strong>临床与师承坐标</strong>：串联 Carl H. June（宾大）与 Kole T. Roybal（UCSF）</li></ul>
+        <nav class="topic-jumps" aria-label="本篇导航"><a href="#article">深度长文</a><a href="#cards">10 张图卡</a><a href="#references">参考资料</a></nav>
+      </header>
+      <section class="cards-section" id="cards" aria-label="图文卡片">
+        <div class="cards-bar">
+          <h2>图卡速览（点击放大）</h2>
+          <div class="cards-controls">
+            <span data-cards-status>1 / 10</span>
+            <button type="button" class="cards-btn" data-cards-prev aria-label="向左滚动图卡">←</button>
+            <button type="button" class="cards-btn" data-cards-next aria-label="向右滚动图卡">→</button>
+          </div>
+        </div>
+        <div class="cards-track"><button type="button" class="card-slide" aria-label="查看第 1 张卡片"><img src="cards/01.webp" width="720" height="960" alt="给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 图卡 1" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 2 张卡片"><img src="cards/02.webp" width="720" height="960" alt="给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 图卡 2" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 3 张卡片"><img src="cards/03.webp" width="720" height="960" alt="给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 图卡 3" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 4 张卡片"><img src="cards/04.webp" width="720" height="960" alt="给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 图卡 4" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 5 张卡片"><img src="cards/05.webp" width="720" height="960" alt="给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 图卡 5" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 6 张卡片"><img src="cards/06.webp" width="720" height="960" alt="给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 图卡 6" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 7 张卡片"><img src="cards/07.webp" width="720" height="960" alt="给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 图卡 7" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 8 张卡片"><img src="cards/08.webp" width="720" height="960" alt="给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 图卡 8" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 9 张卡片"><img src="cards/09.webp" width="720" height="960" alt="给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 图卡 9" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 10 张卡片"><img src="cards/10.webp" width="720" height="960" alt="给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 图卡 10" loading="lazy"></button></div>
+      </section>
+      <article class="ep-article" id="article">
+<p>2010 年初，美国国立卫生研究院（NIH）报告了一起令细胞治疗界沉默的事故：一名肺与肝转移的难治结肠癌患者接受非清髓预处理后，静脉输注 <code>10^10</code> 个靶向 ERBB2（HER2）的自体嵌合抗原受体 T 细胞（CAR-T）；仅 <strong>15 分钟</strong>后突发呼吸窘迫与肺浸润，<strong>5 天后离世</strong>。Richard Morgan 与 Steven Rosenberg 在 <em>Molecular Therapy</em> 推测，大量细胞滞留肺部并识别正常肺上皮低表达 ERBB2，诱发了细胞因子风暴。</p>
+<p>次年 8 月，宾夕法尼亚大学 <strong>Carl H. June</strong> 团队在 <em>NEJM</em> 与 <em>Science Translational Medicine</em> 却带来捷报：3 例晚期慢性淋巴细胞白血病（CLL）患者输注抗 CD19 CAR-T 后，细胞在体内扩增逾 <strong>1,000 倍</strong>，2 例完全缓解。同为单靶开关，差异在靶点生态：CD19 虽存于正常 B 细胞，人体可借免疫球蛋白替代承受其缺失；实体瘤罕有绝对肿瘤特异且均一表达的单一表面蛋白——打宽伤脏器，打窄漏逃逸株。</p>
+<p>UCSF 细胞与分子药理学 Byers 讲席教授、UCSF 细胞设计研究所（Cell Design Institute）创始主任、HHMI 研究员 <strong>Wendell A. Lim</strong> 紧扣这道死结走了二十余年：<strong>能否给免疫细胞装上多输入逻辑电路，让活细胞先读懂微环境再行动？</strong> 在这条脉络里，Carl June 奠定临床坐标（2017 年两人合著 <em>Cell</em> 综述），原 Lim 组博后、现 UCSF 教授 <strong>Kole T. Roybal</strong> 接力推进受体工程化与多家转化公司；到 2026 年底，三条线共同面对载体基因组容量、脱靶泄漏、持久性与定价四道现实约束。</p>
+<hr />
+<h2>一、结构生物学家重排细胞电路：从酵母支架到遥控开关</h2>
+<p>Lim 的解法来自跨界训练：1986 年哈佛化学本科（随 Jeremy Knowles 研究酶进化），1991 年 MIT 博士（师从 <strong>Robert Sauer</strong> 研究蛋白折叠与疏水核心），耶鲁博后（随 <strong>Frederic M. Richards</strong> 解析 SH3 相互作用域）。</p>
+<p>结构生物学家习惯把蛋白拆成可互换零件。2003 年 Lim 组连发两篇 <em>Science</em>：在酵母 Ste5 支架替换激酶招募位点接出非天然 MAP 激酶通路（Park 等），七个月后重组 N-WASP 结合域造出响应非生理输入的变构开关（Dueber 等）。2008 年（Bashor 等）再给 Ste5 装入人工反馈调谐动力学；2010 年底 Lim 与 Michael Elowitz（EP01 主角）在 <em>Nature</em> 合写《Build life to understand it》，确立「以构建验证理解」范式。</p>
+<p>切入细胞治疗后，Lim 先做毒性管控。2015 年 10 月 <em>Science</em>，Chia-Yung Wu、Roybal 与 Lim 提出 <strong>ON-switch CAR</strong>：拆分抗原结合域与胞内信号域，仅在外源异源二聚化小分子存在时拼装激活。它交出时间与剂量开关，却解不开空间定位——一旦通电，全身循环细胞仍可能攻击表达同种抗原的正常器官。</p>
+<hr />
+
+<figure class="column-figure"><img src="svg/fig1_synnotch_logic_gates.svg" alt="单靶识别、抗原门控与局部载荷的三类策略 — 不同策略面向不同风险，也各自带着动力学记忆、载体基因组或器官内安全边界。"><figcaption><span>单靶识别、抗原门控与局部载荷的三类策略 — 不同策略面向不同风险，也各自带着动力学记忆、载体基因组或器官内安全边界。</span><a class="figure-zoom" href="svg/fig1_synnotch_logic_gates.svg" target="_blank" rel="noopener noreferrer">放大查看机制图 ↗</a></figcaption></figure>
+<h2>二、synNotch 逻辑门：把机械剪切做成「与门」与「大脑邮编」</h2>
+<p>要赋予细胞空间判断力，须造出能把任意胞外线索直接转成定制基因表达的接口。</p>
+<p><strong>第一节点：2016 <em>Cell</em> 同期两篇——synNotch 与双抗原 AND 门。</strong> 天然 Notch 受体的配体牵拉先由 <strong>ADAM 金属蛋白酶执行胞外近膜区切割</strong>，再由 <strong>γ-分泌酶执行跨膜区膜内切割</strong>，释放胞内转录段入核。2016 年 1 月在线（2 月见刊）的两篇 <em>Cell</em> 中，Leonardo Morsut、Roybal 与 Lim 保留该剪切骨架，将胞外识别域与胞内转录因子全换自定义模块，建成彼此正交的<strong>合成 Notch 受体（synNotch）</strong>。同期论文中，Roybal 与 Lim 搭出 <strong>AND 逻辑门</strong>（体外 Jurkat 用 <code>TetR-VP64</code>，人原代 T 细胞及主要小鼠体内验证用 <code>Gal4-VP64</code>）：识别抗原 A 的 synNotch 诱导表达识别抗原 B 的 CAR，在小鼠双瘤中放过单抗原旁观者肿瘤并清除双抗原肿瘤；同年 10 月扩至细胞因子与抗体输出。</p>
+<p>初代原型显露两处门槛：鼠源骨架与外源转录因子存在免疫原性担忧，双受体也拉长了序列。2020–2021 年 <em>Science</em>，Lim 组拓展出三抗原 AND/NOT 逻辑（Williams 等），并借低亲和力抗 HER2 synNotch 驱动高亲和力抗 HER2 CAR 形成 S 型响应，在体外及低/高表达癌细胞系小鼠中区分相差约百倍的 HER2 表达水平（约 <code>10^4.5</code> 对 <code>10^6.5</code> 分子/细胞；Hernandez-Lopez 等）。独立建组的 <strong>Kole Roybal</strong> 接过临床化一棒：2022 年 4 月 <em>Cell</em>（Iowis Zhu 等）推出 <strong>SNIPR</strong>，优化抗 CD19 CD8α 铰链配 <code>Gal4-VP64</code> 的受体编码从初代 <strong>2.45 kb 缩至 1.65 kb（缩短约 33%）</strong>；另组工程测试改用人源 <code>HNF1A</code>/<code>Pax6</code> 转录域，将<strong>预测</strong>免疫原性压至临床 CAR 水平。2024 年 11 月在线（2025 年 2 月见刊）<em>Nature</em>（Piraner 等，合作 David Baker）借内吞 pH 依赖切割把 SNIPR 扩至可溶性配体感知。</p>
+<p><strong>第二节点：2021 <em>Science Translational Medicine</em> 与 2022 <em>Science</em>——脑瘤异质性、表达记忆与局部 IL-2。</strong> 胶质母细胞瘤（GBM）的新抗原 <code>EGFRvIII</code> 仅存于部分癌细胞，单打必复发；覆盖广泛的 <code>EphA2</code> 与 <code>IL-13Rα2</code> 又低表达于肝、肾等外周器官。2021 年 4 月，Joseph Choe、Hideho Okada 与 Lim 搭出「先启动、再杀伤」回路：以 <code>EGFRvIII</code>（或脑特异 <code>MOG</code>）启动 synNotch，诱导 <code>EphA2/IL-13Rα2</code> 串联 CAR。在异质性 <code>GBM6</code> PDX 免疫缺陷小鼠中，单次静脉输注实现持续完全清除并延长生存，巡逻期不表达 CAR 也规避了本底信号（tonic signaling）耗竭。须注意，离开启动环境后 CAR 蛋白并非瞬间归零，Choe 测得衰减半衰期约 <strong>10 小时</strong>，存在短暂表达记忆。2022 年 12 月 <em>Science</em>（Greg Allen 等），团队在<strong>免疫健全小鼠</strong>模型中以 CD19 synNotch 绕开 TCR/CAR 抑制局部自分泌 <strong>IL-2</strong>，分别驱动胰腺癌 CAR-T 与黑色素瘤 <strong>OT-1 TCR-T</strong> 浸润控瘤且无全身毒性。</p>
+<p><strong>第三节点：2024–2026 小鼠前沿——「大脑邮编」、合成抑制细胞与解剖边界。</strong> 2024 年 12 月 6 日 Lim 组同日连发两篇 <em>Science</em>（均属小鼠临床前）。Milos Simic、Okada 与 Lim 选中脑基质蛋白<strong>短蛋白聚糖（BCAN）</strong>：在颅内 <code>GBM6</code> 对侧腹 <code>BCAN</code> 敲除瘤实验中，BCAN 驱动 <code>EphA2/IL-13Rα2</code> CAR 仅清脑瘤并较未转导组延长生存；另组模型中 BCAN 驱动抗 HER2 CAR 清除了颅内乳腺癌脑转移灶；改载 <strong>IL-10</strong> 则缓解多发性硬化小鼠（EAE）神经炎症（优于组成型 IL-10 细胞，第 12 天血清 IL-10 未升）。同期 Nishith Reddy 与 Lim 造出常规 CD4+ <strong>合成抑制性 T 细胞</strong>，体内主用局部 <strong><code>TGF-β1 + CD25</code></strong>（IL-10/PD-L1 为筛选候选）：在工程化 K562 双瘤代理鼠中挡下 HER2 CAR-T 攻击（单因子均不足），并在 hPSC 胰岛类器官移植鼠中保护 <strong>6/8</strong> 移植物。</p>
+<p>「组织 GPS」有清晰的解剖边界。<strong>2026 年 10 月 28 日</strong>，Lakshmanachetty、Lim 与 Okada 在 <em>Science Translational Medicine</em> 报告儿童弥漫中线胶质瘤（DMG）小鼠研究：BCAN→<code>EphA2/IL-13Rα2</code> 的 <strong>B-SYNC</strong> 经静脉（IV）或脑室内（ICV）输注均持久控瘤；改用 <strong><code>B7-H3/IL-13Rα2</code> 双靶 <code>B-SYNC-B/I</code></strong> 后，IV 有效，<strong>ICV 脑室内给药却因非肿瘤脑区低表达 B7-H3 触发致死性神经毒性</strong>（免疫健全同源鼠的安全清除来自另套鼠源单靶 <code>mB-SYNC-B7-H3</code>，并非仅改免疫状态）。组织邮编锁得住脑外器官，锁不住脑内共享的低表达靶点。</p>
+<hr />
+<h2>三、2025–2026 临床与产业账本：E-SYNC 初读、路线转向与体内考题</h2>
+<p>跨入病房与产业，活细胞药物的现实轮廓愈发直白。</p>
+<p>synNotch 首个人体 I 期 <strong>E-SYNC</strong>（<code>NCT06186401</code>，UCSF 研究者发起，Hideho Okada 任申办方，获 CIRM/NCI 资助，预计 20 人，2024 年 4 月 30 日启动，整体登记仍招募）经环磷酰胺与氟达拉滨<strong>淋巴细胞清除预处理</strong>后单次静脉输注慢病毒自体细胞。2026 年两份会议摘要已公布新诊断 MGMT 未甲基化剂量递增队列初读（放疗后替代标准辅助化疗单次输注）：<strong>4 月 AACR（<code>CT042</code>）</strong>报 8 例输注无 SAE/DLT，并揭示 2 例两月内复发肿瘤虽有 E-SYNC 浸润，<strong>却丢失了启动抗原 <code>EGFRvIII</code></strong>——直接推动团队转向稳定脑基质启动的 B-SYNC（计划最早 2027 年进临床）。<strong>11 月 13 日 SNO 摘要（<code>CTIM-09</code>）</strong>更新：12 例全部制备成功、<strong>11 例已输注</strong>，截至截点未报 CRS、ICANS 或 DLT，至少 6 例持续 <strong>≥ 100 天</strong>，<strong>5/11 例尚无进展（含 2 例自初诊 ≥ 21 个月）</strong>；仍属摘要级初读，待完整报告与远期随访。2024 年 4 月 Lim 组获 ARPA-H 逾 <strong>3,000 万美元</strong> CT-NEURO 合同；据 UCSF 报道，他指出：「领域手握许多有望应对神经炎症或阿尔茨海默病的分子工具，难在如何把它们精准作用于大脑。」</p>
+<p>企业转化线分化鲜明：</p>
+<ul>
+<li><strong>Cell Design Labs → 吉利德/Kite</strong>：2015–2016 年由 Lim（科学创始人）与 Brian Atwood 联创；2017 年 12 月 7 日吉利德/Kite 宣布收购，含 Kite 原持约 12.2% 股权总估值最高约 <strong>5.67 亿美元</strong>（另向其余股东付约 1.75 亿首付及最高 3.22 亿里程碑）。并入 Kite 近九年，商业端尚无获批 synNotch 疗法。</li>
+<li><strong>ArsenalBio 与 Dispatch Bio（Roybal 双线）</strong>：2019 年 Roybal 与 Alex Marson、W. Nicholas Haining、Ken Drazan 等联创 <strong>ArsenalBio</strong>，曾用非病毒路线于 <strong>2024 年 9 月</strong>完成 3.25 亿美元 C 轮推肾癌 <code>AB-2100</code>（<code>NCT06245915</code>）；2025 年 9 月裁员约半后，<strong>2026 年 8 月 31 日</strong>宣布聚焦<strong>体内 CAR-T</strong>，据发言人向行业媒体确认裁员 <strong>99 人</strong>并停体外管线。<strong>Carl June 与 Roybal</strong> 等 <strong>2022 年创立</strong>的 <strong>Dispatch Bio</strong> 则于 <strong>2025 年 7 月</strong>携 <strong>2.16 亿美元</strong>公开亮相，用肿瘤特异病毒（<code>DV-10</code>/Flare）给实体瘤「涂上」人工靶标，联用已获批 BCMA CAR-T（<code>DISP-10</code> 联用 ide-cel，不代表该联用或实体瘤获批）；胃肠癌 I 期（<code>NCT07544589</code>）2026 年 8 月完成首例给药，疗效待验。</li>
+<li><strong>自身免疫「第二波」与体内 CAR-T 竞速</strong>：2017 年首款商业 CAR-T <code>Kymriah</code> 单次标价 <strong>47.5 万美元</strong>、制备约 <strong>3–4 周</strong>。2024 年 2 月 <em>NEJM</em>（Müller 与 Schett 等）15 例重度自身免疫病经<strong>淋巴细胞清除预处理</strong>单次 CD19 CAR-T 后，中位 15 月全员停用免疫抑制剂（B 细胞缺失均值 112±47 天）。<strong>2026 年 7 月 23 日</strong>，获 BBVA 奖与 <strong>2026 年唐奖</strong>的 <strong>Carl June</strong> 在 <em>Medscape</em> 称自免为 CAR-T 的「第二波」，同时强调<strong>断言治愈仍为时过早</strong>；他在访谈中自述（未附统计年份与分母），西班牙借学术制备让约 40% 合格淋巴瘤患者获治、美国仅约 20%，直言：「我们需要让这些疗法对所有地方的所有人都更负担得起。」</li>
+</ul>
+<p>为绕开体外制备与<strong>淋巴细胞清除化疗</strong>，2025 年药企布局三笔体内并购：阿斯利康 3 月首付 4.25 亿、上限 <strong>10 亿美元</strong>收 <strong>EsoBiotec</strong>；艾伯维 6 月宣布、8 月完成最高 <strong>21 亿美元</strong>收 June、Weissman 等联创的 <strong>Capstan Therapeutics</strong>（2025.06 <em>Science</em> Hunter 等展示其 CD8-tLNP 在<strong>人源化鼠</strong>用<strong>抗 CD19</strong> CAR mRNA 控瘤，在<strong>食蟹猴</strong>换用<strong>抗 CD20</strong> CAR mRNA 深度清 B 细胞并见幼稚重建，三剂 22 只猴中 1.5 mg/kg 组有 1 只现 HLH 样反应安乐死；<code>CPTX2309</code> <code>NCT06917742</code> 招募中）；Kite 8 月以 <strong>3.5 亿美元</strong>收 <strong>Interius</strong>。</p>
+<p>2026 年两篇 <em>Nature Medicine</em> 泼下冷水：此前 3 月在线的 An 等 5 例 <code>ESO-T01</code> 试验已于 2025 年提前停组；<strong>10 月在线的 Xu 等</strong>（<code>NCT06691685</code>）公布 4 例多发性骨髓瘤患者免单采、免淋巴细胞清除单次 <code>ESO-T01</code> <strong>15 个月随访</strong>——初期虽 4/4 应答，全员现 1–3 级双相 CRS 与 ≥3 级血液毒性，<strong>仅 1/4 维持 15 月严格完全缓解</strong>，中位 PFS <strong>4.0 个月（范围 3.0–15.0）</strong>，<strong>3 例伴髓外复发去世</strong>（登记另记该试验因 EsoBiotec 被阿斯利康收购而暂停，与病情进展分开记录）。该小样本提醒，平台持久性仍待补齐。</p>
+<p>由此浮现四道现实约束：<strong>慢病毒载体基因组制约</strong>（基因组增大使滴度半对数下降、超大基因组叠加包装与感染双降；不同于单受体 1.65 kb 编码口径）、<strong>脱靶泄漏与免疫原性</strong>、<strong>T 细胞耗竭与体内持久性短板</strong>，以及<strong>个体化制造周期与高昂标价</strong>。</p>
+<hr />
+
+<figure class="column-figure"><img src="svg/fig2_living_drugs_ledger_2010_2026.svg" alt="学术电路（临床前）vs. 人体临床与产业冷暖 — 本图虚线框标明体外或小鼠临床前阶段，实线框为人体试验或企业实况——两条轨道分开核账。"><figcaption><span>学术电路（临床前）vs. 人体临床与产业冷暖 — 本图虚线框标明体外或小鼠临床前阶段，实线框为人体试验或企业实况——两条轨道分开核账。</span><a class="figure-zoom" href="svg/fig2_living_drugs_ledger_2010_2026.svg" target="_blank" rel="noopener noreferrer">放大查看机制图 ↗</a></figcaption></figure>
+<h2>四、给细胞装大脑之后，保留哪些判断？</h2>
+<p>把 2003 年酵母支架、2016 年 synNotch、2026 年 E-SYNC 会议摘要与产业转向放进同一视野，笔者的判断很克制：细胞电路每增加一层逻辑，往往在提升特定边界识别精度的同时，抬高载体设计、质控放行与临床验证门槛；体外电路与体内递送也未必排斥。Wendell Lim 证明免疫细胞能按工程语法计算微环境；走向病房后，决定管线命运的是<strong>在安全精度、持久性与可交付复杂度间找到临床承受得起的平衡</strong>。</p>
+<p>随着 E-SYNC 走向完整报告、体内载体持续迭代，真正值得追问的是：哪些细胞计算判断值得保留进临床，又该借怎样的非病毒或体内载体，把这些电路稳定、低成本地送进人体？</p>
+<hr />
+<h2 id="references">参考资料</h2>
+<ol>
+<li>Morgan, R. A., Yang, J. C., Kitano, M., Dudley, M. E., Laurencot, C. M., &amp; Rosenberg, S. A. (2010; Epub 2010-02-23). Case report of a serious adverse event following the administration of T cells transduced with a chimeric antigen receptor recognizing ERBB2. <em>Molecular Therapy</em>, 18(4), 843–851. DOI: <a href="https://doi.org/10.1038/mt.2010.24" target="_blank" rel="noopener noreferrer"><code>10.1038/mt.2010.24</code></a>.</li>
+<li>Porter, D. L., Levine, B. L., Kalos, M., Bagg, A., &amp; June, C. H. (2011; Epub 2011-08-10). Chimeric antigen receptor-modified T cells in chronic lymphoid leukemia. <em>The New England Journal of Medicine</em>, 365(8), 725–733. DOI: <a href="https://doi.org/10.1056/NEJMoa1103849" target="_blank" rel="noopener noreferrer"><code>10.1056/NEJMoa1103849</code></a>.</li>
+<li>Kalos, M., Levine, B. L., Porter, D. L., ... Bagg, A., &amp; June, C. H. (2011). T cells with chimeric antigen receptors have potent antitumor effects and can establish memory in patients with advanced leukemia. <em>Science Translational Medicine</em>, 3(95), 95ra73. DOI: <a href="https://doi.org/10.1126/scitranslmed.3002842" target="_blank" rel="noopener noreferrer"><code>10.1126/scitranslmed.3002842</code></a>.</li>
+<li>Park, S.-H., Zarrinpar, A., &amp; Lim, W. A. (2003). Rewiring MAP kinase pathways using alternative scaffold assembly mechanisms. <em>Science</em>, 299(5609), 1061–1064. DOI: <a href="https://doi.org/10.1126/science.1076979" target="_blank" rel="noopener noreferrer"><code>10.1126/science.1076979</code></a>.</li>
+<li>Dueber, J. E., Yeh, B. J., Chak, K., &amp; Lim, W. A. (2003). Reprogramming control of an allosteric signaling switch through modular recombination. <em>Science</em>, 301(5641), 1904–1908. DOI: <a href="https://doi.org/10.1126/science.1085945" target="_blank" rel="noopener noreferrer"><code>10.1126/science.1085945</code></a>.</li>
+<li>Bashor, C. J., Helman, N. C., Yan, S., &amp; Lim, W. A. (2008). Using engineered scaffold interactions to reshape MAP kinase pathway signaling dynamics. <em>Science</em>, 319(5869), 1539–1543. DOI: <a href="https://doi.org/10.1126/science.1151153" target="_blank" rel="noopener noreferrer"><code>10.1126/science.1151153</code></a>.</li>
+<li>Elowitz, M., &amp; Lim, W. A. (2010). Build life to understand it. <em>Nature</em>, 468(7326), 889–890. DOI: <a href="https://doi.org/10.1038/468889a" target="_blank" rel="noopener noreferrer"><code>10.1038/468889a</code></a>.</li>
+<li>Wu, C.-Y., Roybal, K. T., Puchner, E. M., Onuffer, J., &amp; Lim, W. A. (2015). Remote control of therapeutic T cells through a small molecule-gated chimeric receptor. <em>Science</em>, 350(6258), aab4077. DOI: <a href="https://doi.org/10.1126/science.aab4077" target="_blank" rel="noopener noreferrer"><code>10.1126/science.aab4077</code></a>.</li>
+<li>Morsut, L., Roybal, K. T., Xiong, X., Gordley, R. M., Coyle, S. M., Thomson, M., &amp; Lim, W. A. (2016; Epub 2016-01-28). Engineering Customized Cell Sensing and Response Behaviors Using Synthetic Notch Receptors. <em>Cell</em>, 164(4), 780–791. DOI: <a href="https://doi.org/10.1016/j.cell.2016.01.012" target="_blank" rel="noopener noreferrer"><code>10.1016/j.cell.2016.01.012</code></a>.</li>
+<li>Roybal, K. T., Rupp, L. J., Morsut, L., Walker, W. J., McNally, K. A., Park, J. S., &amp; Lim, W. A. (2016; Epub 2016-01-28). Precision Tumor Recognition by T Cells With Combinatorial Antigen-Sensing Circuits. <em>Cell</em>, 164(4), 770–779. DOI: <a href="https://doi.org/10.1016/j.cell.2016.01.011" target="_blank" rel="noopener noreferrer"><code>10.1016/j.cell.2016.01.011</code></a>.</li>
+<li>Roybal, K. T., Williams, J. Z., Morsut, L., ... Walker, W. J., McNally, K. A., &amp; Lim, W. A. (2016; Epub 2016-09-29). Engineering T Cells with Customized Therapeutic Response Programs Using Synthetic Notch Receptors. <em>Cell</em>, 167(2), 419–432.e16. DOI: <a href="https://doi.org/10.1016/j.cell.2016.09.011" target="_blank" rel="noopener noreferrer"><code>10.1016/j.cell.2016.09.011</code></a>.</li>
+<li>Lim, W. A., &amp; June, C. H. (2017). The Principles of Engineering Immune Cells to Treat Cancer. <em>Cell</em>, 168(4), 724–740. DOI: <a href="https://doi.org/10.1016/j.cell.2017.01.016" target="_blank" rel="noopener noreferrer"><code>10.1016/j.cell.2017.01.016</code></a>.</li>
+<li>Williams, J. Z., Allen, G. M., Shah, D., ... Ribas, A., Roybal, K. T., &amp; Lim, W. A. (2020). Precise T cell recognition programs designed by transcriptionally linking multiple receptors. <em>Science</em>, 370(6520), 1099–1104. DOI: <a href="https://doi.org/10.1126/science.abc6270" target="_blank" rel="noopener noreferrer"><code>10.1126/science.abc6270</code></a>.</li>
+<li>Hernandez-Lopez, R. A., Yu, W., Cabral, K. A., ... Saksela, K., Gartner, Z. J., &amp; Lim, W. A. (2021; Epub 2021-02-25). T cell circuits that sense antigen density with an ultrasensitive threshold. <em>Science</em>, 371(6534), 1166–1171. DOI: <a href="https://doi.org/10.1126/science.abc1855" target="_blank" rel="noopener noreferrer"><code>10.1126/science.abc1855</code></a>.</li>
+<li>Choe, J. H., Watchmaker, P. B., Simic, M. S., ... Roybal, K. T., Okada, H., &amp; Lim, W. A. (2021). SynNotch-CAR T cells overcome challenges of specificity, heterogeneity, and persistence in treating glioblastoma. <em>Science Translational Medicine</em>, 13(591), eabe7378. DOI: <a href="https://doi.org/10.1126/scitranslmed.abe7378" target="_blank" rel="noopener noreferrer"><code>10.1126/scitranslmed.abe7378</code></a>.</li>
+<li>Zhu, I., Liu, R., Garcia, J. M., ... Liu, B., Khalil, A. S., &amp; Roybal, K. T. (2022). Modular design of synthetic receptors for programmed gene regulation in cell therapies. <em>Cell</em>, 185(8), 1431–1443.e16. DOI: <a href="https://doi.org/10.1016/j.cell.2022.03.023" target="_blank" rel="noopener noreferrer"><code>10.1016/j.cell.2022.03.023</code></a>.</li>
+<li>Allen, G. M., Frankel, N. W., Reddy, N. R., ... Roybal, K. T., Spitzer, M. H., &amp; Lim, W. A. (2022). Synthetic cytokine circuits that drive T cells into immune-excluded tumors. <em>Science</em>, 378(6625), eaba1624. DOI: <a href="https://doi.org/10.1126/science.aba1624" target="_blank" rel="noopener noreferrer"><code>10.1126/science.aba1624</code></a>.</li>
+<li>Müller, F., Taubmann, J., Bucci, L., ... Krönke, G., Mackensen, A., &amp; Schett, G. (2024). CD19 CAR T-Cell Therapy in Autoimmune Disease — A Case Series with Follow-up. <em>The New England Journal of Medicine</em>, 390(8), 687–700. DOI: <a href="https://doi.org/10.1056/NEJMoa2308917" target="_blank" rel="noopener noreferrer"><code>10.1056/NEJMoa2308917</code></a>.</li>
+<li>Simic, M. S., Watchmaker, P. B., Gupta, S., ... Zamvil, S. S., Okada, H., &amp; Lim, W. A. (2024). Programming tissue-sensing T cells that deliver therapies to the brain. <em>Science</em>, 386(6726), eadl4237. DOI: <a href="https://doi.org/10.1126/science.adl4237" target="_blank" rel="noopener noreferrer"><code>10.1126/science.adl4237</code></a>.</li>
+<li>Reddy, N. R., Maachi, H., Xiao, Y., ... Parent, A. V., Hebrok, M., &amp; Lim, W. A. (2024). Engineering synthetic suppressor T cells that execute locally targeted immunoprotective programs. <em>Science</em>, 386(6726), eadl4793. DOI: <a href="https://doi.org/10.1126/science.adl4793" target="_blank" rel="noopener noreferrer"><code>10.1126/science.adl4793</code></a>.</li>
+<li>Piraner, D. I., Abedi, M. H., Duran Gonzalez, M. J., ... Jun, Y. W., Baker, D., &amp; Roybal, K. T. (2025; Epub 2024-11-14). Engineered receptors for soluble cellular communication and disease sensing. <em>Nature</em>, 638(8051), 805–813. DOI: <a href="https://doi.org/10.1038/s41586-024-08366-0" target="_blank" rel="noopener noreferrer"><code>10.1038/s41586-024-08366-0</code></a>.</li>
+<li>Hunter, T. L., Bao, Y., Zhang, Y., ... Bot, A. I., June, C. H., &amp; Aghajanian, H. (2025). In vivo CAR T cell generation to treat cancer and autoimmune disease. <em>Science</em>, 388(6753), 1311–1317. DOI: <a href="https://doi.org/10.1126/science.ads8473" target="_blank" rel="noopener noreferrer"><code>10.1126/science.ads8473</code></a>.</li>
+<li>An, N., Wang, D., Zhang, P., ... Wen, X., Gao, Y., &amp; Li, C. (2026; Epub 2026-03-25). In vivo generation of anti-BCMA CAR-T cells in relapsed or refractory multiple myeloma: a phase 1 study. <em>Nature Medicine</em>, 32(4), 1257–1266. DOI: <a href="https://doi.org/10.1038/s41591-026-04244-6" target="_blank" rel="noopener noreferrer"><code>10.1038/s41591-026-04244-6</code></a>.</li>
+<li>Watchmaker, P. B., Clarke, J. L., Almeida, R., ... Shy, B. R., Lim, W., &amp; Okada, H. (2026). Abstract CT042: First-in-human trial of E-SYNC T-cells in adult patients with EGFRvIII+ glioblastoma. <em>Cancer Research</em>, 86(8_Supplement), CT042. DOI: <a href="https://doi.org/10.1158/1538-7445.AM2026-CT042" target="_blank" rel="noopener noreferrer"><code>10.1158/1538-7445.AM2026-CT042</code></a>.</li>
+<li>Xu, J., Liu, L., Xie, W., ... Sun, C., Hu, Y., &amp; Mei, H. (2026; Epub 2026-10-06). Extended follow-up of in vivo BCMA CAR-T therapy in relapsed/refractory multiple myeloma. <em>Nature Medicine</em>, 32(11), 4117–4126. DOI: <a href="https://doi.org/10.1038/s41591-026-04704-z" target="_blank" rel="noopener noreferrer"><code>10.1038/s41591-026-04704-z</code></a>.</li>
+<li>Lakshmanachetty, S., Simic, M. S., Watchmaker, P. B., ... Phillips, J. P., Lim, W. A., &amp; Okada, H. (2026). Brain-sensing synNotch-CAR T cells enable precise targeting and clearance of diffuse midline glioma in multiple preclinical models. <em>Science Translational Medicine</em>, 18(873), eaed9994. DOI: <a href="https://doi.org/10.1126/scitranslmed.aed9994" target="_blank" rel="noopener noreferrer"><code>10.1126/scitranslmed.aed9994</code></a>.</li>
+<li>Clarke, J., Watchmaker, P., Almeida, R., ... Shy, B., Lim, W., &amp; Okada, H. (2026; Epub 2026-11-13). CTIM-09: Results from the dose-escalation cohort of a phase 1 study of E-SYNC T-cells in adults with EGFRvIII+ glioblastoma. <em>Neuro-Oncology</em>, 28(Supplement_4). DOI: <a href="https://doi.org/10.1093/neuonc/noag189.326" target="_blank" rel="noopener noreferrer"><code>10.1093/neuonc/noag189.326</code></a>.</li>
+<li>Kumar, M., Keller, B., Makalou, N., &amp; Sutton, R. E. (2001). Systematic determination of the packaging limit of lentiviral vectors. <em>Human Gene Therapy</em>, 12(15), 1893–1905. DOI: <a href="https://doi.org/10.1089/104303401753153947" target="_blank" rel="noopener noreferrer"><code>10.1089/104303401753153947</code></a>.</li>
+<li>Sweeney, N. P., &amp; Vink, C. A. (2021; Epub 2021-04-16). The impact of lentiviral vector genome size and producer cell genomic to gag-pol mRNA ratios on packaging efficiency and titre. <em>Molecular Therapy: Methods &amp; Clinical Development</em>, 21, 574–584. DOI: <a href="https://doi.org/10.1016/j.omtm.2021.04.007" target="_blank" rel="noopener noreferrer"><code>10.1016/j.omtm.2021.04.007</code></a>.</li>
+<li>ClinicalTrials.gov 登记记录（2026-11-28 核查）：E-SYNC（<a href="https://clinicaltrials.gov/study/NCT06186401" target="_blank" rel="noopener noreferrer">https://clinicaltrials.gov/study/NCT06186401</a>）、AB-2100（<a href="https://clinicaltrials.gov/study/NCT06245915" target="_blank" rel="noopener noreferrer">https://clinicaltrials.gov/study/NCT06245915</a>）、DISP-10（<a href="https://clinicaltrials.gov/study/NCT07544589" target="_blank" rel="noopener noreferrer">https://clinicaltrials.gov/study/NCT07544589</a>）、CPTX2309（<a href="https://clinicaltrials.gov/study/NCT06917742" target="_blank" rel="noopener noreferrer">https://clinicaltrials.gov/study/NCT06917742</a>）、ESO-T01（<a href="https://clinicaltrials.gov/study/NCT06691685" target="_blank" rel="noopener noreferrer">https://clinicaltrials.gov/study/NCT06691685</a>）。</li>
+<li>机构报道、访谈与企业官方披露（2026-11-28 核查）：UCSF ARPA-H 报道（2024-04-01，<a href="https://livingcelltherapy.ucsf.edu/news/ucsf-scientists-build-molecular-%E2%80%98gps%E2%80%99-guide-cell-therapies" target="_blank" rel="noopener noreferrer">https://livingcelltherapy.ucsf.edu/news/ucsf-scientists-build-molecular-%E2%80%98gps%E2%80%99-guide-cell-therapies</a>）；Medscape 访谈《Carl H. June on CAR-T’s Next Frontier: Autoimmune Disease》（2026-07-23，<a href="https://www.medscape.com/viewarticle/carl-h-june-car-ts-next-frontier-autoimmune-disease-2026a1000ozk" target="_blank" rel="noopener noreferrer">https://www.medscape.com/viewarticle/carl-h-june-car-ts-next-frontier-autoimmune-disease-2026a1000ozk</a>）；Gilead 收购 Cell Design Labs 公告（2017-12-07，<a href="https://www.gilead.com/news/news-details/2017/gilead-sciences-and-kite-to-acquire-cell-design-labs" target="_blank" rel="noopener noreferrer">https://www.gilead.com/news/news-details/2017/gilead-sciences-and-kite-to-acquire-cell-design-labs</a>）；ArsenalBio 融资公告（2024-09-04，<a href="https://arsenalbio.com/2024/09/04/arsenalbio-announces-325-million-financing-to-advance-programmable-cell-therapy-programs-through-clinical-development/" target="_blank" rel="noopener noreferrer">https://arsenalbio.com/2024/09/04/arsenalbio-announces-325-million-financing-to-advance-programmable-cell-therapy-programs-through-clinical-development/</a>）与 2026-08-31 转向报道（<a href="https://www.fiercebiotech.com/biotech/arsenalbio-sheds-most-staff-pivot-vivo-car-t" target="_blank" rel="noopener noreferrer">https://www.fiercebiotech.com/biotech/arsenalbio-sheds-most-staff-pivot-vivo-car-t</a>）；Dispatch Bio 公告（2026-08-06，<a href="https://dispatchbio.com/news/first-patient-dosed-in-phase-1-study-of-disp10/" target="_blank" rel="noopener noreferrer">https://dispatchbio.com/news/first-patient-dosed-in-phase-1-study-of-disp10/</a>）；AstraZeneca 收购 EsoBiotec 公告（2025-03-17，<a href="https://www.astrazeneca.com/media-centre/press-releases/2025/astrazeneca-to-acquire-esobiotec.html" target="_blank" rel="noopener noreferrer">https://www.astrazeneca.com/media-centre/press-releases/2025/astrazeneca-to-acquire-esobiotec.html</a>）；AbbVie（2025-06-30）与 Kite（2025-08-21）并购公告。</li>
+</ol>
+
+      </article>
+      <nav class="ep-pager" aria-label="上下期切换"><a href="../ep08/" class="prev"><span>← 上一期 · EP08</span>三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接</a><a href="../ep10/" class="next"><span>下一期 · EP10 →</span>从摇瓶到百吨罐：合成生物制造的三条路线与一本硬账</a></nav>
+    </main>
+    <footer>
+      <a href="mailto:nh21@tsinghua.org.cn">nh21@tsinghua.org.cn</a>
+      <nav aria-label="公开主页">
+        <a href="https://alexbiotech.github.io/zh/about/">关于</a>
+        <a href="https://scholar.google.com/citations?user=Jzg5EIkAAAAJ" lang="en">Google Scholar</a>
+        <a href="https://orcid.org/0000-0002-6909-4282" lang="en">ORCID</a>
+        <a href="https://x.com/Alex_BioMed" lang="en">X @Alex_BioMed</a>
+        <a href="https://x.com/AI4BioTech" lang="en">X @AI4BioTech</a>
+        <a href="https://xhslink.cn/o/5ass9Ix9ue5" rel="noopener noreferrer" title="小红书号：446535242">小红书</a>
+        <a href="https://alexbiotech.github.io/zh/feed.xml" lang="en">RSS</a>
+      </nav>
+    </footer>
+  </div>
+  <dialog id="card-dialog" aria-label="卡片大图">
+    <div class="dialog-frame">
+      <img src="cards/01.webp" alt="给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物 图卡 1">
+      <div class="dialog-bar">
+        <button type="button" data-dialog-prev aria-label="上一张">← 上一张</button>
+        <span data-dialog-idx>1 / 10</span>
+        <button type="button" data-dialog-next aria-label="下一张">下一张 →</button>
+        <button type="button" data-dialog-close aria-label="关闭">关闭</button>
+      </div>
+    </div>
+  </dialog>
+  <div class="pointer-halo" aria-hidden="true"></div>
+</body>
+</html>

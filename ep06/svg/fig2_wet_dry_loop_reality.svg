@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#7A6B5C"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+  </defs>
+
+  <!-- Column 1: Existing Data & Tiered Licenses -->
+  <rect x="8" y="8" width="286" height="428" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <rect x="24" y="22" width="184" height="30" rx="5" fill="#7A6B5C"/>
+  <text x="116" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFDF8">一 · 已有底座与许可</text>
+  <text x="24" y="78" font-size="20" font-weight="700" fill="#1D1916">数据、建库与分层开放</text>
+
+  <rect x="24" y="96" width="254" height="92" rx="7" fill="#FFFFFF" stroke="#CFC2AE" stroke-width="1.5"/>
+  <text x="38" y="121" font-size="14.5" font-weight="700" fill="#1D1916">基因组预训练语料</text>
+  <text x="38" y="146" font-size="14" fill="#4A4037">• OpenGenome2 逾 8.8T nt</text>
+  <text x="38" y="170" font-size="14" fill="#4A4037">• 主动剔除真核宿主病毒</text>
+
+  <rect x="24" y="202" width="254" height="106" rx="7" fill="#FFFFFF" stroke="#CFC2AE" stroke-width="1.5"/>
+  <text x="38" y="227" font-size="14.5" font-weight="700" fill="#1D1916">单细胞观测与扰动分开看</text>
+  <text x="38" y="252" font-size="14" fill="#4A4037">• 观测预训练：State 1.67 亿细胞</text>
+  <text x="38" y="275" font-size="14" fill="#4A4037">• 扰动建库：VCC 6 系 3,000 万</text>
+  <text x="38" y="298" font-size="14" fill="#4A4037">• 后者由 Arc 技术中心产出</text>
+
+  <rect x="24" y="322" width="254" height="98" rx="7" fill="#F4EDE0" stroke="#D7CBB8" stroke-width="1.4"/>
+  <text x="38" y="347" font-size="14.5" font-weight="700" fill="#7A4C2A">开源许可分层</text>
+  <text x="38" y="372" font-size="14" fill="#4A4037">• Evo 2 (Apache) / Proto (MIT)</text>
+  <text x="38" y="396" font-size="14" fill="#4A4037">• State 为 CC BY-NC-SA 限非商</text>
+
+  <line x1="296" y1="222" x2="314" y2="222" stroke="#7A6B5C" stroke-width="2.4" marker-end="url(#arrD)"/>
+
+  <!-- Column 2: 2026 Hard Reality Wall -->
+  <rect x="317" y="8" width="286" height="428" rx="12" fill="#FDF8F4" stroke="#DEC5B8" stroke-width="1.8"/>
+  <rect x="333" y="22" width="184" height="30" rx="5" fill="#B2472E"/>
+  <text x="425" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFDF8">二 · 2026 基准实测</text>
+  <text x="333" y="78" font-size="20" font-weight="700" fill="#1D1916">复杂真核暴露短板</text>
+
+  <rect x="333" y="96" width="254" height="92" rx="7" fill="#FFFFFF" stroke="#D9A798" stroke-width="1.5"/>
+  <text x="347" y="121" font-size="14.5" font-weight="700" fill="#B2472E">Evo 2 调控与双系测试</text>
+  <text x="347" y="146" font-size="14" fill="#3B3128">• caQTL 计算 AUROC 0.58</text>
+  <text x="347" y="170" font-size="14" fill="#3B3128">• 双系超 2 倍差异 4/24 (17%)</text>
+
+  <rect x="333" y="202" width="254" height="106" rx="7" fill="#FFFFFF" stroke="#D9A798" stroke-width="1.5"/>
+  <text x="347" y="227" font-size="14.5" font-weight="700" fill="#B2472E">VCC 2026 终榜（3 测试系）</text>
+  <text x="347" y="252" font-size="14" fill="#3B3128">• 冠军均分 0.440（1=重复）</text>
+  <text x="347" y="275" font-size="14" fill="#3B3128">• 前三全靠跨系参考迁移</text>
+  <text x="347" y="298" font-size="14" fill="#3B3128">• U-87MG 全场中位分 0.066</text>
+
+  <rect x="333" y="322" width="254" height="98" rx="7" fill="#FBEFE9" stroke="#E0C0B3" stroke-width="1.4"/>
+  <text x="347" y="347" font-size="14.5" font-weight="700" fill="#8C2F1B">验证集前十名分析</text>
+  <text x="347" y="372" font-size="14" fill="#4A4037">• 系特异斜率 0.02–0.13 (真 1.02)</text>
+  <text x="347" y="396" font-size="14" fill="#4A4037">• 差异基因过报 122–4,200 个</text>
+
+  <line x1="605" y1="222" x2="623" y2="222" stroke="#B2472E" stroke-width="2.4" marker-end="url(#arrR)"/>
+
+  <!-- Column 3: Four Complementary Perspectives -->
+  <rect x="626" y="8" width="286" height="428" rx="12" fill="#F3F8F8" stroke="#AFCACD" stroke-width="2"/>
+  <rect x="642" y="22" width="184" height="30" rx="5" fill="#1A565E"/>
+  <text x="734" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF">三 · 四种互补视角</text>
+  <text x="642" y="78" font-size="20" font-weight="700" fill="#142327">补齐数据与干湿闭环</text>
+
+  <rect x="642" y="96" width="254" height="92" rx="7" fill="#FFFFFF" stroke="#9EC0C4" stroke-width="1.5"/>
+  <text x="656" y="121" font-size="14.5" font-weight="700" fill="#1A565E">Aviv Regev（Genentech）</text>
+  <text x="656" y="146" font-size="14" fill="#2A3C40">• 2 万基因 × 10⁶⁰ 分子空间大</text>
+  <text x="656" y="170" font-size="14" fill="#2A3C40">• 需更大规模数据 + 迭代实验</text>
+
+  <rect x="642" y="202" width="254" height="106" rx="7" fill="#FFFFFF" stroke="#9EC0C4" stroke-width="1.5"/>
+  <text x="656" y="227" font-size="14.5" font-weight="700" fill="#1A565E">John Jumper（据 MLST 综述）</text>
+  <text x="656" y="252" font-size="14" fill="#2A3C40">• AlphaFold 并非细胞模型</text>
+  <text x="656" y="275" font-size="14" fill="#2A3C40">• 有限数据须靠领域归纳偏置</text>
+  <text x="656" y="298" font-size="14" fill="#2A3C40">• 难在选对并采集关键数据</text>
+
+  <rect x="642" y="322" width="254" height="98" rx="7" fill="#E7F2F3" stroke="#AFCACD" stroke-width="1.4"/>
+  <text x="656" y="347" font-size="14.5" font-weight="700" fill="#14454B">Patrick Hsu × Brian Hie</text>
+  <text x="656" y="372" font-size="14" fill="#2A3C40">• 基因型与环境共同塑造表型</text>
+  <text x="656" y="396" font-size="14" fill="#2A3C40">• 缺好约束器，语言编排止步</text>
+
+  <!-- Bottom reality bar -->
+  <rect x="8" y="450" width="904" height="42" rx="8" fill="#231E1A"/>
+  <text x="460" y="476" text-anchor="middle" font-size="14" font-weight="600" fill="#FAF5EB">编辑观察：算力买不到活细胞的廉价奖励函数；缺的是大规模扰动因果数据与高效干湿验证闭环</text>
+</svg>

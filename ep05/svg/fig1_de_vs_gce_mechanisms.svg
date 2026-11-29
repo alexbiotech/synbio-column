@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrRust" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Directed Evolution (Arnold) -->
+  <rect x="8" y="8" width="442" height="484" rx="14" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="2"/>
+  <text x="28" y="48" font-size="24" font-weight="700" fill="#1D1916">定向进化 · Arnold</text>
+  <text x="28" y="76" font-size="16" fill="#6E6256">20 种标准氨基酸空间内迭代寻优</text>
+
+  <!-- 4-step clean cycle -->
+  <rect x="28" y="102" width="178" height="84" rx="10" fill="#FFFDF8" stroke="#B2472E" stroke-width="2.2"/>
+  <text x="117" y="136" text-anchor="middle" font-size="19" font-weight="700" fill="#B2472E">1. 起点骨架</text>
+  <text x="117" y="166" text-anchor="middle" font-size="15.5" fill="#5A4E43">天然蛋白 / AI 生成</text>
+
+  <rect x="252" y="102" width="178" height="84" rx="10" fill="#FFFDF8" stroke="#8C5E2A" stroke-width="2.2"/>
+  <text x="341" y="136" text-anchor="middle" font-size="19" font-weight="700" fill="#8C5E2A">2. 造突变库</text>
+  <text x="341" y="166" text-anchor="middle" font-size="15.5" fill="#5A4E43">随机 / 饱和 / MLDE</text>
+
+  <rect x="252" y="242" width="178" height="84" rx="10" fill="#FFFDF8" stroke="#B2472E" stroke-width="2.2"/>
+  <text x="341" y="276" text-anchor="middle" font-size="19" font-weight="700" fill="#B2472E">3. 定向筛选</text>
+  <text x="341" y="306" text-anchor="middle" font-size="15.5" fill="#5A4E43">「只得所筛」定去留</text>
+
+  <rect x="28" y="242" width="178" height="84" rx="10" fill="#FFFDF8" stroke="#1A565E" stroke-width="2.2"/>
+  <text x="117" y="276" text-anchor="middle" font-size="19" font-weight="700" fill="#1A565E">4. 优选迭代</text>
+  <text x="117" y="306" text-anchor="middle" font-size="15.5" fill="#5A4E43">胜出体作下轮亲本</text>
+
+  <!-- Cycle arrows -->
+  <line x1="206" y1="144" x2="245" y2="144" stroke="#B2472E" stroke-width="2.8" marker-end="url(#arrRust)"/>
+  <line x1="341" y1="186" x2="341" y2="235" stroke="#B2472E" stroke-width="2.8" marker-end="url(#arrRust)"/>
+  <line x1="252" y1="284" x2="213" y2="284" stroke="#B2472E" stroke-width="2.8" marker-end="url(#arrRust)"/>
+  <line x1="117" y1="242" x2="117" y2="193" stroke="#1A565E" stroke-width="2.8" marker-end="url(#arrTeal)"/>
+  <text x="229" y="220" text-anchor="middle" font-size="16" font-weight="700" fill="#6E6256">多轮闭环</text>
+
+  <!-- Single crisp anchor benchmark -->
+  <rect x="28" y="352" width="402" height="118" rx="10" fill="#FFFFFF" stroke="#E2D9C9" stroke-width="1.6"/>
+  <text x="46" y="384" font-size="17" font-weight="700" fill="#B2472E">核心验证边界（详见卡片 02–04）</text>
+  <text x="46" y="416" font-size="15.5" fill="#3B3128">• 1993 PC3：4 起点 +6 突变 → 60% DMF 256×</text>
+  <text x="46" y="448" font-size="15.5" fill="#3B3128">• 2016–17 Rma cyt c：扩展至碳-硅与碳-硼键</text>
+
+  <!-- Right Panel: GCE & Genome Recoding (Schultz -> Chin) -->
+  <rect x="470" y="8" width="442" height="484" rx="14" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="2"/>
+  <text x="490" y="48" font-size="24" font-weight="700" fill="#1D1916">扩码与压缩 · Schultz → Chin</text>
+  <text x="490" y="76" font-size="16" fill="#6E6256">直接改写翻译机器与全基因组密码表</text>
+
+  <!-- Orthogonal translation schematic -->
+  <rect x="490" y="102" width="402" height="196" rx="10" fill="#FFFFFF" stroke="#E2D9C9" stroke-width="1.6"/>
+  <text x="508" y="132" font-size="17" font-weight="700" fill="#1A565E">正交翻译通道（与宿主 20 套互不串扰）</text>
+
+  <rect x="506" y="150" width="110" height="62" rx="8" fill="#E9F3EC" stroke="#2F7D4E" stroke-width="2"/>
+  <text x="561" y="177" text-anchor="middle" font-size="16.5" font-weight="700" fill="#2F7D4E">正交 aaRS</text>
+  <text x="561" y="200" text-anchor="middle" font-size="15" fill="#3B3128">专认 ncAA</text>
+
+  <line x1="616" y1="181" x2="642" y2="181" stroke="#1A565E" stroke-width="2.6" marker-end="url(#arrTeal)"/>
+
+  <rect x="649" y="150" width="110" height="62" rx="8" fill="#EEF6F7" stroke="#1A565E" stroke-width="2"/>
+  <text x="704" y="177" text-anchor="middle" font-size="16.5" font-weight="700" fill="#1A565E">正交 tRNA</text>
+  <text x="704" y="200" text-anchor="middle" font-size="15" fill="#3B3128">装载第 21 种</text>
+
+  <line x1="759" y1="181" x2="785" y2="181" stroke="#1A565E" stroke-width="2.6" marker-end="url(#arrTeal)"/>
+
+  <rect x="792" y="150" width="84" height="62" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="2"/>
+  <text x="834" y="177" text-anchor="middle" font-size="16.5" font-weight="700" fill="#B2472E">核糖体</text>
+  <text x="834" y="200" text-anchor="middle" font-size="15" fill="#3B3128">定点写入</text>
+
+  <!-- mRNA bar -->
+  <rect x="506" y="232" width="370" height="44" rx="8" fill="#F3ECE1" stroke="#C5B9A6" stroke-width="1.5"/>
+  <text x="568" y="260" text-anchor="middle" font-size="16" fill="#5A4E43">... AUG · GCU</text>
+  <rect x="634" y="239" width="114" height="30" rx="6" fill="#B2472E"/>
+  <text x="691" y="260" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">UAG / 空码</text>
+  <text x="814" y="260" text-anchor="middle" font-size="16" fill="#5A4E43">UGG · UAA ...</text>
+
+  <!-- Clean 3-step compression visual with wide interior margins -->
+  <rect x="490" y="318" width="402" height="152" rx="10" fill="#FFFFFF" stroke="#E2D9C9" stroke-width="1.6"/>
+  <text x="508" y="350" font-size="17" font-weight="700" fill="#1A565E">从单点劫持到全基因组密码压缩</text>
+
+  <rect x="502" y="368" width="110" height="84" rx="8" fill="#EEF6F7" stroke="#1A565E" stroke-width="1.6"/>
+  <text x="557" y="396" text-anchor="middle" font-size="17.5" font-weight="700" fill="#1A565E">64 码</text>
+  <text x="557" y="420" text-anchor="middle" font-size="14" fill="#4A4037">劫持 UAG</text>
+  <text x="557" y="441" text-anchor="middle" font-size="14" fill="#4A4037">保真 &gt;99%</text>
+
+  <line x1="612" y1="410" x2="629" y2="410" stroke="#1A565E" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+
+  <rect x="636" y="368" width="116" height="84" rx="8" fill="#EEF6F7" stroke="#1A565E" stroke-width="1.6"/>
+  <text x="694" y="396" text-anchor="middle" font-size="17.5" font-weight="700" fill="#1A565E">Syn61</text>
+  <text x="694" y="420" text-anchor="middle" font-size="14" fill="#4A4037">换 18,214 处</text>
+  <text x="694" y="441" text-anchor="middle" font-size="14" fill="#B2472E">倍增 1.6× 对照</text>
+
+  <line x1="752" y1="410" x2="769" y2="410" stroke="#B2472E" stroke-width="2.2" marker-end="url(#arrRust)"/>
+
+  <rect x="776" y="368" width="104" height="84" rx="8" fill="#FCEFEA" stroke="#B2472E" stroke-width="1.8"/>
+  <text x="828" y="396" text-anchor="middle" font-size="17.5" font-weight="700" fill="#B2472E">Syn57</text>
+  <text x="828" y="420" text-anchor="middle" font-size="14" fill="#4A4037">换 &gt;10.1 万处</text>
+  <text x="828" y="441" text-anchor="middle" font-size="14" fill="#B2472E">倍增约 4×</text>
+</svg>

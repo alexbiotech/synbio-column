@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#5A4E43"/>
+    </marker>
+  </defs>
+
+  <!-- Top Header -->
+  <rect x="64" y="8" width="792" height="50" rx="10" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.8"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1916">三位学者分工脉络（2008 → 2026）与转化「死亡谷」四道考题</text>
+  <text x="460" y="49" text-anchor="middle" font-size="13.5" fill="#5A4E43">科研与制度底座之外，工业落地仍须逐项通过中试、工具、准入与资金检验</text>
+
+  <!-- Column 1: Guoping Zhao -->
+  <rect x="8" y="72" width="294" height="226" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="22" y="84" width="164" height="26" rx="5" fill="#8C5624"/>
+  <text x="104" y="102" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">脉络 ① · 哲学与治理</text>
+  <text x="22" y="136" font-size="19.5" font-weight="700" fill="#1D1916">赵国屏</text>
+  <text x="90" y="135" font-size="13.5" fill="#5A4E43">中科院院士</text>
+  <rect x="22" y="148" width="266" height="136" rx="8" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.5"/>
+  <text x="34" y="173" font-size="13.5" fill="#3A3129">• 2008 牵头建中科院合成生物室</text>
+  <text x="34" y="198" font-size="13.5" fill="#3A3129">• 2018 提出「建物致知 / 致用」</text>
+  <text x="34" y="223" font-size="13.5" fill="#3A3129">• 2025—26：白箱 + 黑箱自主实验</text>
+  <text x="34" y="254" font-size="13.5" font-weight="700" fill="#8C5624">→ 倡导分类分级科学监管</text>
+
+  <!-- Column 2: Xian-En Zhang -->
+  <rect x="313" y="72" width="294" height="226" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="327" y="84" width="164" height="26" rx="5" fill="#1A565E"/>
+  <text x="409" y="102" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">脉络 ② · 路线与建制</text>
+  <text x="327" y="136" font-size="19.5" font-weight="700" fill="#1D1916">张先恩</text>
+  <text x="395" y="135" font-size="13.5" fill="#5A4E43">深理工 / 生物物理所</text>
+  <rect x="327" y="148" width="266" height="136" rx="8" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.5"/>
+  <text x="339" y="173" font-size="13.5" fill="#3A3129">• 国家合成生物学专项专家组长</text>
+  <text x="339" y="198" font-size="13.5" fill="#3A3129">• 牵头《路线图 2030》中英文版</text>
+  <text x="339" y="223" font-size="13.5" fill="#3A3129">• 2020 筹建深理工学院 / 深圳模式</text>
+  <text x="339" y="254" font-size="13.5" font-weight="700" fill="#1A565E">→ 推进标准、安保与育人</text>
+
+  <!-- Column 3: Chenli Liu -->
+  <rect x="618" y="72" width="294" height="226" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="632" y="84" width="164" height="26" rx="5" fill="#B2472E"/>
+  <text x="714" y="102" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFDF8">脉络 ③ · 定量与设施</text>
+  <text x="632" y="136" font-size="19.5" font-weight="700" fill="#1D1916">刘陈立</text>
+  <text x="700" y="135" font-size="13.5" fill="#5A4E43">中科院深圳先进院</text>
+  <rect x="632" y="148" width="266" height="136" rx="8" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.5"/>
+  <text x="644" y="173" font-size="13.5" fill="#3A3129">• 2019 Nature 生长×尺度方程</text>
+  <text x="644" y="198" font-size="13.5" fill="#3A3129">• 2025 Cell DB1 迟滞开关（小鼠）</text>
+  <text x="644" y="223" font-size="13.5" fill="#3A3129">• 40 岛台（2025 服务 117 家）</text>
+  <text x="644" y="254" font-size="13.5" font-weight="700" fill="#B2472E">→ 牵头 SynCell Asia 十年框架</text>
+
+  <!-- Converging Arrows -->
+  <line x1="155" y1="298" x2="155" y2="326" stroke="#5A4E43" stroke-width="2" marker-end="url(#arrDark)"/>
+  <line x1="460" y1="298" x2="460" y2="326" stroke="#5A4E43" stroke-width="2" marker-end="url(#arrDark)"/>
+  <line x1="765" y1="298" x2="765" y2="326" stroke="#5A4E43" stroke-width="2" marker-end="url(#arrDark)"/>
+
+  <!-- Bottom Valley of Death 4-Card Ledger -->
+  <rect x="8" y="332" width="904" height="180" rx="12" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.8"/>
+  <text x="24" y="358" font-size="15" font-weight="700" fill="#1D1916">跨越转化「死亡谷」的四道现实考题</text>
+
+  <!-- Ledger Card 1 -->
+  <rect x="22" y="372" width="208" height="126" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.5"/>
+  <text x="34" y="397" font-size="14" font-weight="700" fill="#8C2F1B">① 中试放大与订单</text>
+  <text x="34" y="423" font-size="13" fill="#3A3129">摇瓶到千升级发酵罐，</text>
+  <text x="34" y="445" font-size="13" fill="#3A3129">传质与纯化改写成本账</text>
+  <text x="34" y="472" font-size="13" fill="#8C2F1B">扩产须按品种验真订单</text>
+
+  <!-- Ledger Card 2 -->
+  <rect x="244" y="372" width="208" height="126" rx="8" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.5"/>
+  <text x="256" y="397" font-size="14" font-weight="700" fill="#163E44">② 底层原创工具</text>
+  <text x="256" y="423" font-size="13" fill="#3A3129">应用菌株与工艺快跑，</text>
+  <text x="256" y="445" font-size="13" fill="#3A3129">原创编辑酶、底盘与</text>
+  <text x="256" y="472" font-size="13" fill="#163E44">高端仪器软件仍待积累</text>
+
+  <!-- Ledger Card 3 -->
+  <rect x="466" y="372" width="208" height="126" rx="8" fill="#FFFDF8" stroke="#8C5624" stroke-width="1.5"/>
+  <text x="478" y="397" font-size="14" font-weight="700" fill="#543414">③ 按用途分流准入</text>
+  <text x="478" y="423" font-size="13" fill="#3A3129">食品、饲料、化妆品与</text>
+  <text x="478" y="445" font-size="13" fill="#3A3129">活菌药分属不同路径，</text>
+  <text x="478" y="472" font-size="13" fill="#543414">新体系评价细则待完善</text>
+
+  <!-- Ledger Card 4 -->
+  <rect x="688" y="372" width="210" height="126" rx="8" fill="#FFFDF8" stroke="#5A4E43" stroke-width="1.5"/>
+  <text x="700" y="397" font-size="14" font-weight="700" fill="#1D1916">④ 科研与商业资金</text>
+  <text x="700" y="423" font-size="13" fill="#3A3129">基础科研赖长期公共投入</text>
+  <text x="700" y="445" font-size="13" fill="#3A3129">企业放大与合规注册需</text>
+  <text x="700" y="472" font-size="13" fill="#1D1916">匹配风险阶段持续资金</text>
+</svg>

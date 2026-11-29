@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <!-- Header Banner -->
+  <rect x="8" y="6" width="904" height="52" rx="10" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.8"/>
+  <text x="460" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1916">DNA 纳米技术双轨对照：物理极限探索 vs. 体外诊断与成像转化</text>
+  <text x="460" y="48" text-anchor="middle" font-size="13" fill="#5A4E43">同源工具（toehold 链置换 + 可编程杂交）进入不同约束场后的能力与瓶颈矩阵（截至 2026-11-28）</text>
+
+  <!-- Column headers -->
+  <rect x="8" y="66" width="132" height="36" rx="7" fill="#3A3129"/>
+  <text x="74" y="89" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">工程维度</text>
+
+  <rect x="148" y="66" width="378" height="36" rx="7" fill="#B2472E"/>
+  <text x="337" y="89" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">钱璐璐路线 · 分子神经网络计算（基础探底）</text>
+
+  <rect x="534" y="66" width="378" height="36" rx="7" fill="#1A565E"/>
+  <text x="723" y="89" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">尹鹏路线 · 超敏诊断与空间成像（体外转化）</text>
+
+  <!-- Row 1: Physical regime & workflow speed -->
+  <rect x="8" y="110" width="132" height="72" rx="7" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.4"/>
+  <text x="74" y="140" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3A3129">物理时钟</text>
+  <text x="74" y="162" text-anchor="middle" font-size="13" fill="#6E6256">运行介质</text>
+
+  <rect x="148" y="110" width="378" height="72" rx="7" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.4"/>
+  <text x="160" y="135" font-size="13" font-weight="700" fill="#8C2F1B">扩散受限液相 · 小时至天级（无意替代硅芯片）</text>
+  <text x="160" y="160" font-size="13" fill="#3A3129">100 位监督学习训 ~50 h / 读 8 h；16 轮电路跨 640 h</text>
+
+  <rect x="534" y="110" width="378" height="72" rx="7" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.4"/>
+  <text x="546" y="135" font-size="13" font-weight="700" fill="#163E44">体外切片 / 1 µL 血浆 · 标注对应环节耗时</text>
+  <text x="546" y="160" font-size="13" fill="#3A3129">预标记采 &lt;4 min；SPEAR 手工 ~20 min（另需孵育/PCR）</text>
+
+  <!-- Row 2: Leverage & Core Design -->
+  <rect x="8" y="190" width="132" height="68" rx="7" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.4"/>
+  <text x="74" y="218" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3A3129">核心杠杆</text>
+  <text x="74" y="240" text-anchor="middle" font-size="13" fill="#6E6256">独特优势</text>
+
+  <rect x="148" y="190" width="378" height="68" rx="7" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.4"/>
+  <text x="160" y="215" font-size="13" font-weight="700" fill="#1D1916">嵌入式湿化学智能：直接感知分子线索</text>
+  <text x="160" y="240" font-size="13" fill="#3A3129">无酶全核酸构建，面向软材料与人造细胞微环境</text>
+
+  <rect x="534" y="190" width="378" height="68" rx="7" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.4"/>
+  <text x="546" y="215" font-size="13" font-weight="700" fill="#1D1916">免活体递送 + 兼容既有显微镜与 qPCR 仪</text>
+  <text x="546" y="240" font-size="13" fill="#3A3129">把指数扩增交给成熟 PCR 酶，绕过专机装机墙</text>
+
+  <!-- Row 3: Bottlenecks (tall 82px for comfortable 3-line breathing room) -->
+  <rect x="8" y="266" width="132" height="82" rx="7" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.4"/>
+  <text x="74" y="301" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3A3129">核心硬墙</text>
+  <text x="74" y="323" text-anchor="middle" font-size="13" fill="#6E6256">实测制约</text>
+
+  <rect x="148" y="266" width="378" height="82" rx="7" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.5"/>
+  <text x="160" y="289" font-size="13" font-weight="700" fill="#8C2F1B">泄漏、抑制误差与累计高温降解</text>
+  <text x="160" y="312" font-size="13" fill="#3A3129">最多 80% 激活子与权重受抑制；全局复位清先前响应</text>
+  <text x="160" y="335" font-size="13" fill="#5A4E43">完整 MNIST 落在 20% 边界带外预期下界 46%–83%</text>
+
+  <rect x="534" y="266" width="378" height="82" rx="7" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.5"/>
+  <text x="546" y="289" font-size="13" font-weight="700" fill="#163E44">平台整合、独立临床验证与审批周期</text>
+  <text x="546" y="312" font-size="13" fill="#3A3129">Ultivue 与 Vizgen 合并整合蛋白与转录组多组学</text>
+  <text x="546" y="335" font-size="13" fill="#5A4E43">SPEAR 全文尚为预印本，缺独立多中心前瞻验证</text>
+
+  <!-- Row 4: Commercial / Regulatory Status (tall 82px) -->
+  <rect x="8" y="356" width="132" height="82" rx="7" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.4"/>
+  <text x="74" y="391" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3A3129">转化现状</text>
+  <text x="74" y="413" text-anchor="middle" font-size="13" fill="#6E6256">监管台阶</text>
+
+  <rect x="148" y="356" width="378" height="82" rx="7" fill="#FDECE6"/>
+  <text x="160" y="379" font-size="13" font-weight="700" fill="#8C2F1B">聚焦基础前沿（所查履历未列联创企业）</text>
+  <text x="160" y="402" font-size="13" fill="#4A2E25">聚焦自主学习、选择性复位与空间液滴架构</text>
+  <text x="160" y="425" font-size="13" fill="#5A4E43">所查官网目录截至 2026-11-28 未见 2026 新实验论文</text>
+
+  <rect x="534" y="356" width="378" height="82" rx="7" fill="#E9F0EF"/>
+  <text x="546" y="379" font-size="13" font-weight="700" fill="#163E44">已建 RUO 产品与分销 · 临床 IVD 仍在路上</text>
+  <text x="546" y="402" font-size="13" fill="#26343C">Spear Bio 4,500 万美元 A 轮 + Bio-Techne 全球分销</text>
+  <text x="546" y="425" font-size="13" fill="#26343C">所查 510(k)/PMA 无记录 · 2026.07 已扩 ISO 13485 范围</text>
+
+  <!-- Bottom Convergence Note -->
+  <rect x="8" y="446" width="904" height="66" rx="10" fill="#FFFDF8" stroke="#8C5624" stroke-width="1.6"/>
+  <rect x="20" y="463" width="110" height="32" rx="5" fill="#8C5624"/>
+  <text x="75" y="484" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">隔空交汇点</text>
+  <text x="146" y="474" font-size="13" font-weight="700" fill="#1D1916">① 双方不约而同用「温度脉冲」破局（2024 Thermal-plex 换通道 / 2025 热能充电复位）</text>
+  <text x="146" y="497" font-size="13" fill="#543414">② Tianqi Song 与钱璐璐（2025 Nature）明确指向尹鹏组 PER，作为未来选择性复位候选</text>
+</svg>

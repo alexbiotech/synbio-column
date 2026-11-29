@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#7A6B5C"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+  </defs>
+
+  <!-- Stage 1: STARmap 2018 -->
+  <rect x="8" y="8" width="286" height="430" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <rect x="24" y="22" width="208" height="30" rx="5" fill="#7A6B5C"/>
+  <text x="128" y="42" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFDF8">第一跳 · 2018 Science</text>
+  <text x="24" y="78" font-size="22" font-weight="700" fill="#1D1916">STARmap 奠基</text>
+  <text x="24" y="101" font-size="13.5" fill="#6E6256">固定组织 · SNAIL + 水凝胶 + SEDAL</text>
+
+  <rect x="24" y="116" width="254" height="64" rx="7" fill="#FFFFFF" stroke="#CFC2AE" stroke-width="1.5"/>
+  <text x="151" y="140" text-anchor="middle" font-size="14" font-weight="600" fill="#2A241E">引物 + 锁式双结合 → RCA</text>
+  <text x="151" y="164" text-anchor="middle" font-size="13" fill="#6E6256">绕开逆转录，滚出 DNA 纳米球</text>
+
+  <line x1="151" y1="182" x2="151" y2="203" stroke="#7A6B5C" stroke-width="2" marker-end="url(#arrD)"/>
+
+  <rect x="24" y="208" width="254" height="76" rx="7" fill="#FFFFFF" stroke="#CFC2AE" stroke-width="1.5"/>
+  <text x="151" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1916">水凝胶共价焊点与清透</text>
+  <text x="151" y="254" text-anchor="middle" font-size="13" fill="#4A4037">去脂透明化 + 室温 SEDAL 测序</text>
+  <text x="151" y="274" text-anchor="middle" font-size="13" fill="#4A4037">160 码误入 864 无效码 1%–4%</text>
+
+  <rect x="24" y="298" width="254" height="124" rx="7" fill="#F4EDE0" stroke="#D7CBB8" stroke-width="1.4"/>
+  <text x="38" y="324" font-size="14" font-weight="700" fill="#7A4C2A">暴露的两道新代价</text>
+  <text x="38" y="350" font-size="13" fill="#4A4037">• 千基因扩增子滤除 20%→40%</text>
+  <text x="38" y="376" font-size="13" fill="#4A4037">• 150 µm 块仅线性测 28 基因</text>
+  <text x="38" y="402" font-size="13" fill="#4A4037">• 逐条固相锚定造价高、难扩展</text>
+
+  <!-- Connector 1->2 -->
+  <line x1="296" y1="224" x2="314" y2="224" stroke="#B2472E" stroke-width="2.6" marker-end="url(#arrR)"/>
+
+  <!-- Stage 2: 2023 PLUS / TEMPOmap / RIBOmap -->
+  <rect x="317" y="8" width="286" height="430" rx="12" fill="#FDF8F4" stroke="#DEC5B8" stroke-width="1.8"/>
+  <rect x="333" y="22" width="214" height="30" rx="5" fill="#B2472E"/>
+  <text x="440" y="42" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFDF8">第二跳 · 2023 四篇代表作</text>
+  <text x="333" y="78" font-size="21" font-weight="700" fill="#1D1916">病理共测与翻译现场</text>
+  <text x="333" y="101" font-size="13.5" fill="#8C3D28">PLUS · TEMPOmap · RIBOmap</text>
+
+  <rect x="333" y="116" width="254" height="64" rx="7" fill="#FFFFFF" stroke="#D9A798" stroke-width="1.5"/>
+  <text x="460" y="140" text-anchor="middle" font-size="13.5" font-weight="600" fill="#2A241E">PLUS：10 nt 码 + 抗体/染料共测</text>
+  <text x="460" y="164" text-anchor="middle" font-size="13" fill="#6E6256">TEMPO/RIBO：夹板盯 5-EU/rRNA</text>
+
+  <line x1="460" y1="182" x2="460" y2="203" stroke="#B2472E" stroke-width="2" marker-end="url(#arrR)"/>
+
+  <rect x="333" y="208" width="254" height="76" rx="7" fill="#FFFFFF" stroke="#D9A798" stroke-width="1.5"/>
+  <text x="460" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#B2472E">RIBOmap 实测翻译（薄片）</text>
+  <text x="460" y="254" text-anchor="middle" font-size="13" fill="#3B3128">鼠脑 5,413 基因 / 119,173 细胞</text>
+  <text x="460" y="274" text-anchor="middle" font-size="13" fill="#3B3128">白质纤维束相关性最低 r = 0.58</text>
+
+  <rect x="333" y="298" width="254" height="124" rx="7" fill="#FBEFE9" stroke="#E0C0B3" stroke-width="1.4"/>
+  <text x="347" y="324" font-size="14" font-weight="700" fill="#8C2F1B">仍存的物理与流程边界</text>
+  <text x="347" y="350" font-size="13" fill="#4A4037">• 常规仍限 10–20 µm 薄切片</text>
+  <text x="347" y="376" font-size="13" fill="#4A4037">• 无单密码子停顿印迹分辨</text>
+  <text x="347" y="402" font-size="13" fill="#4A4037">• 双模态须相邻片（借 CAST）</text>
+
+  <!-- Connector 2->3 -->
+  <line x1="605" y1="224" x2="623" y2="224" stroke="#1A565E" stroke-width="2.6" marker-end="url(#arrT)"/>
+
+  <!-- Stage 3: Deep-STARmap & Deep-RIBOmap 2025 -->
+  <rect x="626" y="8" width="286" height="430" rx="12" fill="#F3F8F8" stroke="#AFCACD" stroke-width="2"/>
+  <rect x="642" y="22" width="246" height="30" rx="5" fill="#1A565E"/>
+  <text x="765" y="42" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">第三跳 · 2025 Nat. Methods</text>
+  <text x="642" y="78" font-size="21" font-weight="700" fill="#142327">高多重厚块 3D 测序</text>
+  <text x="642" y="101" font-size="13.5" fill="#1A565E">Deep-STARmap · Deep-RIBOmap</text>
+
+  <rect x="642" y="116" width="254" height="64" rx="7" fill="#FFFFFF" stroke="#9EC0C4" stroke-width="1.5"/>
+  <text x="769" y="140" text-anchor="middle" font-size="14" font-weight="600" fill="#142327">CNVK 紫外光交联通用接头</text>
+  <text x="769" y="164" text-anchor="middle" font-size="13" fill="#465760">VA-044 成胶 + RCA 二次包埋</text>
+
+  <line x1="769" y1="182" x2="769" y2="203" stroke="#1A565E" stroke-width="2" marker-end="url(#arrT)"/>
+
+  <rect x="642" y="208" width="254" height="76" rx="7" fill="#1A565E"/>
+  <text x="769" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">正式摘要：60–200 µm 厚块</text>
+  <text x="769" y="254" text-anchor="middle" font-size="13" fill="#E3F2F3">预印本：150 µm 鼠脑 1,017 基因</text>
+  <text x="769" y="274" text-anchor="middle" font-size="13" fill="#E3F2F3">相邻双片双模态合 362,704 细胞</text>
+
+  <rect x="642" y="298" width="254" height="124" rx="7" fill="#E7F2F3" stroke="#AFCACD" stroke-width="1.4"/>
+  <text x="656" y="324" font-size="13.5" font-weight="700" fill="#14454B">2024 预印本细目（未逐表核正式版）</text>
+  <text x="656" y="350" font-size="13" fill="#2A3C40">• Tetbow 重建 40 神经元 / 34 亚型</text>
+  <text x="656" y="376" font-size="13" fill="#2A3C40">• 单例 60 µm 鳞癌：254 基因 / 9 类</text>
+  <text x="656" y="402" font-size="13" fill="#2A3C40">• Delaunay 邻接 14.3 对伪薄片 6.0</text>
+
+  <!-- Bottom summary bar -->
+  <rect x="8" y="452" width="904" height="40" rx="8" fill="#231E1A"/>
+  <text x="460" y="477" text-anchor="middle" font-size="13.5" font-weight="600" fill="#FAF5EB">注：均测固定组织空间快照；第三跳具体细胞数与邻接对比核自 2024 预印本 PMC11326170，正式版仅核摘要。</text>
+</svg>

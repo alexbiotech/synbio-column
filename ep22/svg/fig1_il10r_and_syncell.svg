@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrOchre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#8C5624"/>
+    </marker>
+  </defs>
+
+  <!-- Panel 1: Top — 2025 Cell IL-10R Hysteresis (Preclinical Mouse Models) -->
+  <rect x="8" y="8" width="904" height="248" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="22" y="20" width="246" height="28" rx="5" fill="#B2472E"/>
+  <text x="145" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">2025 Cell · DB1 迟滞免疫开关</text>
+  <text x="282" y="39" font-size="14" font-weight="700" fill="#5A4E43">小鼠临床前验证（人源仅测受体表达，未含人体试验）</text>
+
+  <!-- Left box: Normal Tissue -->
+  <rect x="22" y="60" width="236" height="178" rx="10" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.6"/>
+  <rect x="34" y="72" width="124" height="26" rx="4" fill="#E9F0EF"/>
+  <text x="96" y="90" text-anchor="middle" font-size="13.5" font-weight="700" fill="#163E44">正常健康组织</text>
+  <text x="34" y="122" font-size="14" font-weight="700" fill="#1D1916">免疫细胞：IL-10R 低表达</text>
+  <text x="34" y="148" font-size="13.5" fill="#4A4138">• 无迟滞正反馈维持</text>
+  <text x="34" y="172" font-size="13.5" fill="#4A4138">• 中性粒细胞正常吞噬</text>
+  <rect x="34" y="190" width="212" height="36" rx="6" fill="#E9F0EF"/>
+  <text x="140" y="213" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1A565E">结果：DB1 被迅速清除</text>
+
+  <!-- Center box: Tumor Microenvironment Hysteresis Switch -->
+  <rect x="280" y="60" width="292" height="178" rx="10" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.8"/>
+  <rect x="292" y="72" width="216" height="26" rx="4" fill="#FDECE6"/>
+  <text x="400" y="90" text-anchor="middle" font-size="13.5" font-weight="700" fill="#8C2F1B">肿瘤微环境 · IL-10R 迟滞效应</text>
+  <!-- Positive feedback loop with return arrow -->
+  <text x="296" y="121" font-size="14" font-weight="700" fill="#1D1916">IL-10 → IL-10R → STAT3</text>
+  <path d="M 492 117 C 522 117, 522 148, 492 148 L 382 148" fill="none" stroke="#B2472E" stroke-width="1.8" marker-end="url(#arrRed)"/>
+  <text x="444" y="141" text-anchor="middle" font-size="12.5" font-weight="700" fill="#B2472E">促表达回环</text>
+  <text x="296" y="172" font-size="13.5" fill="#4A4138">• 信号回落仍维持 IL-10R 高表达</text>
+  <rect x="292" y="190" width="268" height="36" rx="6" fill="#FDECE6"/>
+  <text x="426" y="213" text-anchor="middle" font-size="13.5" font-weight="700" fill="#8C2F1B">DB1 促巨噬细胞（TAMs）产 IL-10</text>
+
+  <!-- Arrows from Center to Right -->
+  <line x1="572" y1="108" x2="604" y2="108" stroke="#B2472E" stroke-width="2.2" marker-end="url(#arrRed)"/>
+  <line x1="572" y1="194" x2="604" y2="194" stroke="#B2472E" stroke-width="2.2" marker-end="url(#arrRed)"/>
+
+  <!-- Right Top: Phagocytosis Evasion -->
+  <rect x="610" y="60" width="286" height="82" rx="10" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.6"/>
+  <text x="624" y="85" font-size="14" font-weight="700" fill="#B2472E">通路 ① · 躲避中性粒细胞吞噬</text>
+  <text x="624" y="109" font-size="13.5" fill="#3A3129">拖慢瘤内 TANs 游走速度</text>
+  <text x="624" y="131" font-size="13" fill="#5A4E43">→ DB1 在瘤内定植并增殖（小鼠）</text>
+
+  <!-- Right Bottom: CD8+ T Revitalization -->
+  <rect x="610" y="156" width="286" height="82" rx="10" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.6"/>
+  <text x="624" y="181" font-size="14" font-weight="700" fill="#B2472E">通路 ② · 唤醒杀伤性 T 细胞</text>
+  <text x="624" y="205" font-size="13.5" fill="#3A3129">扩增激活耗竭态 CD8+ T 细胞</text>
+  <text x="624" y="227" font-size="13" fill="#5A4E43">→ 小鼠黑素/结直肠/膀胱癌清瘤</text>
+
+  <!-- Panel 2: Bottom — 2026 Nature Biotechnology SynCell Asia 10-Year Roadmap -->
+  <rect x="8" y="270" width="904" height="242" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="22" y="282" width="280" height="28" rx="5" fill="#1A565E"/>
+  <text x="162" y="301" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">2026 Nature Biotech · SynCell Asia</text>
+  <text x="316" y="301" font-size="14" font-weight="700" fill="#5A4E43">亚洲六国 47 位作者十年规划（联合预算未见公开披露）</text>
+
+  <!-- Step 1: Infrastructure -->
+  <rect x="22" y="324" width="250" height="172" rx="10" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.6"/>
+  <text x="36" y="350" font-size="14.5" font-weight="700" fill="#1A565E">协作底座 · 双层网络</text>
+  <text x="36" y="378" font-size="13.5" fill="#3A3129">• 中央工厂：Biofoundry</text>
+  <text x="48" y="401" font-size="13" fill="#5A4E43">统一制备底盘与试剂</text>
+  <text x="36" y="427" font-size="13.5" fill="#3A3129">• 分布式工作站：六国</text>
+  <text x="48" y="450" font-size="13" fill="#5A4E43">单细胞多组学 + AI 闭环</text>
+  <rect x="36" y="462" width="222" height="24" rx="4" fill="#E9F0EF"/>
+  <text x="147" y="479" text-anchor="middle" font-size="13" font-weight="700" fill="#163E44">攻克多模块时空整合瓶颈</text>
+
+  <line x1="272" y1="410" x2="304" y2="410" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal)"/>
+
+  <!-- Step 2: Phase 1 ProtoCell -->
+  <rect x="310" y="324" width="276" height="172" rx="10" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.8"/>
+  <rect x="324" y="336" width="166" height="24" rx="4" fill="#1A565E"/>
+  <text x="407" y="353" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">Phase 1 · 第 1–5 年</text>
+  <text x="324" y="384" font-size="16" font-weight="700" fill="#1D1916">ProtoCell（原型细胞）</text>
+  <text x="324" y="411" font-size="13.5" fill="#3A3129">• 1–50 µm 磷脂囊泡区室</text>
+  <text x="324" y="435" font-size="13.5" fill="#3A3129">• 封装 ≥200 基因最小基因组</text>
+  <text x="324" y="459" font-size="13.5" fill="#3A3129">• 无细胞表达 ≥90% 蛋白种类</text>
+  <text x="324" y="483" font-size="13" fill="#5A4E43">• 核心代谢物自给 + 数字孪生</text>
+
+  <line x1="586" y1="410" x2="618" y2="410" stroke="#8C5624" stroke-width="2.4" marker-end="url(#arrOchre)"/>
+
+  <!-- Step 3: Phase 2 AutoCell -->
+  <rect x="624" y="324" width="272" height="172" rx="10" fill="#FFFDF8" stroke="#8C5624" stroke-width="1.8"/>
+  <rect x="638" y="336" width="166" height="24" rx="4" fill="#8C5624"/>
+  <text x="721" y="353" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">Phase 2 · 第 6–10 年</text>
+  <text x="638" y="384" font-size="16" font-weight="700" fill="#1D1916">AutoCell（自主细胞）</text>
+  <text x="638" y="411" font-size="13.5" fill="#3A3129">• 摆脱外源无细胞表达依赖</text>
+  <text x="638" y="435" font-size="13.5" fill="#3A3129">• 基因组编码内源核糖体再生</text>
+  <text x="638" y="459" font-size="13.5" fill="#3A3129">• 目标 ≥10 次连续生长分裂</text>
+  <text x="638" y="483" font-size="13" fill="#5A4E43">• 选择压力下演化 + 群体协同</text>
+</svg>

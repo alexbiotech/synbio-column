@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrDash" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#6E6256"/>
+    </marker>
+  </defs>
+
+  <!-- Main Frame -->
+  <rect x="8" y="8" width="904" height="484" rx="14" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="2"/>
+  <text x="30" y="48" font-size="23" font-weight="700" fill="#1D1916">四个可能衔接的工艺环节（编辑综合判断）</text>
+  <text x="30" y="76" font-size="15.5" fill="#6E6256">虚线仅表示技术逻辑上的潜在互补，不代表公开核实的商业供货或已贯通产业链</text>
+
+  <!-- Stage 1 -->
+  <rect x="28" y="102" width="196" height="148" rx="10" fill="#FFFFFF" stroke="#1A565E" stroke-width="2.2"/>
+  <text x="126" y="136" text-anchor="middle" font-size="18.5" font-weight="700" fill="#1A565E">① AI 生成起点</text>
+  <text x="126" y="168" text-anchor="middle" font-size="15.5" fill="#3B3128">GenSLM TrpB (2026)</text>
+  <text x="126" y="196" text-anchor="middle" font-size="15.5" fill="#4A4037">从头血红素蛋白</text>
+  <text x="126" y="224" text-anchor="middle" font-size="15" fill="#6E6256">（2026 预印本）</text>
+
+  <!-- Dashed arrow 1->2 -->
+  <line x1="224" y1="176" x2="250" y2="176" stroke="#6E6256" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arrDash)"/>
+
+  <!-- Stage 2 -->
+  <rect x="257" y="102" width="196" height="148" rx="10" fill="#FFFFFF" stroke="#B2472E" stroke-width="2.2"/>
+  <text x="355" y="136" text-anchor="middle" font-size="18.5" font-weight="700" fill="#B2472E">② ML 引导进化</text>
+  <text x="355" y="168" text-anchor="middle" font-size="15.5" fill="#3B3128">MLDE 16 景观 (2025)</text>
+  <text x="355" y="196" text-anchor="middle" font-size="15.5" fill="#4A4037">定向筛选定去留</text>
+  <text x="355" y="224" text-anchor="middle" font-size="15" fill="#B2472E">受限「只得所筛」</text>
+
+  <!-- Dashed arrow 2->3 -->
+  <line x1="453" y1="176" x2="479" y2="176" stroke="#6E6256" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arrDash)"/>
+
+  <!-- Stage 3 -->
+  <rect x="486" y="102" width="196" height="148" rx="10" fill="#FFFFFF" stroke="#8C5E2A" stroke-width="2.2"/>
+  <text x="584" y="136" text-anchor="middle" font-size="18.5" font-weight="700" fill="#8C5E2A">③ 酶法造单体</text>
+  <text x="584" y="168" text-anchor="middle" font-size="15.5" fill="#3B3128">Aralez Bio (TrpB)</text>
+  <text x="584" y="196" text-anchor="middle" font-size="15.5" fill="#4A4037">已达多公斤批次</text>
+  <text x="584" y="224" text-anchor="middle" font-size="15" fill="#6E6256">潜在 ncAA 原料互补</text>
+
+  <!-- Dashed arrow 3->4 -->
+  <line x1="682" y1="176" x2="708" y2="176" stroke="#6E6256" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arrDash)"/>
+
+  <!-- Stage 4 -->
+  <rect x="715" y="102" width="177" height="148" rx="10" fill="#FFFFFF" stroke="#2F7D4E" stroke-width="2.2"/>
+  <text x="803" y="136" text-anchor="middle" font-size="18.5" font-weight="700" fill="#2F7D4E">④ 扩码与装配</text>
+  <text x="803" y="168" text-anchor="middle" font-size="15.5" fill="#3B3128">Ambrx 定点 ADC</text>
+  <text x="803" y="196" text-anchor="middle" font-size="15.5" fill="#4A4037">Syn61 / Syn57 底盘</text>
+  <text x="803" y="224" text-anchor="middle" font-size="15" fill="#6E6256">Constructive Bio</text>
+
+  <!-- Independent Side Branch: SynHG -->
+  <rect x="28" y="274" width="864" height="82" rx="10" fill="#EEF6F7" stroke="#1A565E" stroke-width="1.8" stroke-dasharray="7 4"/>
+  <text x="50" y="308" font-size="18" font-weight="700" fill="#1A565E">独立支线 · 大尺度基因组书写工具（非 ncAA 制造末端）</text>
+  <text x="50" y="338" font-size="15.5" fill="#3B3128">2023 Nature BASIS / CGS（组装 1.1 Mb 人源 DNA） → 2025.06 惠康 1,000 万英镑 SynHG 计划</text>
+
+  <!-- Bottom Persistent Bottlenecks Band -->
+  <rect x="28" y="376" width="420" height="96" rx="10" fill="#FCEFEA" stroke="#B2472E" stroke-width="1.8"/>
+  <text x="48" y="408" font-size="18" font-weight="700" fill="#B2472E">持续瓶颈 A · 湿实验筛选通量</text>
+  <text x="48" y="438" font-size="15.5" fill="#3B3128">AI 压缩前端搜索，但催化精度与未筛选性质的退化</text>
+  <text x="48" y="460" font-size="15.5" fill="#3B3128">风险仍由湿实验通量把关</text>
+
+  <rect x="472" y="376" width="420" height="96" rx="10" fill="#FFFFFF" stroke="#8C5E2A" stroke-width="1.8"/>
+  <text x="492" y="408" font-size="18" font-weight="700" fill="#8C5E2A">持续瓶颈 B · 临床安全窗与发酵成本</text>
+  <text x="492" y="438" font-size="15.5" fill="#3B3128">均一 DAR=2 消除偶联异质性但免不了靶点/毒素风险；</text>
+  <text x="492" y="460" font-size="15.5" fill="#3B3128">商业重编码株的发酵单吨成本尚待实证（详见卡片 09）</text>
+</svg>

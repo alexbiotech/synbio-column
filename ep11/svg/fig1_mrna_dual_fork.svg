@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+    <marker id="arrRust" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+  </defs>
+
+  <!-- Outer card canvas -->
+  <rect x="6" y="6" width="908" height="488" rx="14" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="28" y="46" font-size="23" font-weight="700" fill="#1D1916">核苷修饰、纯化与载体分工：两条 mRNA 路线对照</text>
+
+  <!-- Left origin node: Unmodified IVT mRNA -->
+  <rect x="24" y="132" width="212" height="236" rx="10" fill="#FFFDF8" stroke="#8C5E2A" stroke-width="2.2"/>
+  <rect x="24" y="132" width="212" height="40" rx="10" fill="#F3E8D6"/>
+  <text x="130" y="158" text-anchor="middle" font-size="16.5" font-weight="700" fill="#6E4619">起点：原始 IVT mRNA</text>
+  <text x="40" y="198" font-size="14.5" font-weight="600" fill="#1D1916">• 天然尿苷（U）</text>
+  <text x="40" y="224" font-size="14.5" font-weight="600" fill="#1D1916">• 伴残留双链 RNA</text>
+  <line x1="40" y1="242" x2="220" y2="242" stroke="#E5DAC8" stroke-width="1.4"/>
+  <text x="40" y="268" font-size="14" fill="#B2472E" font-weight="700">未修饰入胞后果：</text>
+  <text x="40" y="294" font-size="14" fill="#4A4037">激活内体 TLR3 / 7 / 8</text>
+  <text x="40" y="318" font-size="14" fill="#4A4037">诱发 IFN-α 与炎症反应</text>
+  <text x="40" y="342" font-size="14" fill="#4A4037">翻译受抑、分子不稳定</text>
+
+  <!-- Branch arrows from origin -->
+  <path d="M 238 206 C 276 206, 278 164, 308 164" fill="none" stroke="#1A565E" stroke-width="3" marker-end="url(#arrTeal)"/>
+  <path d="M 238 294 C 276 294, 278 346, 308 346" fill="none" stroke="#B2472E" stroke-width="3" marker-end="url(#arrRust)"/>
+  <text x="272" y="150" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1A565E">降噪</text>
+  <text x="272" y="376" text-anchor="middle" font-size="14.5" font-weight="700" fill="#B2472E">借警报</text>
+
+  <!-- Top Branch: Path A (modRNA + LNP) -->
+  <rect x="314" y="72" width="582" height="192" rx="10" fill="#F2F7F6" stroke="#1A565E" stroke-width="2.2"/>
+  <rect x="314" y="72" width="582" height="40" rx="10" fill="#1A565E"/>
+  <text x="332" y="98" font-size="16.5" font-weight="700" fill="#FFFFFF">路线 A · 降噪翻译（m¹Ψ 修饰 + LNP 肌注递送）</text>
+
+  <!-- Path A inner boxes -->
+  <rect x="330" y="126" width="166" height="122" rx="8" fill="#FFFFFF" stroke="#B9D2D5" stroke-width="1.5"/>
+  <text x="413" y="153" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1A565E">1. 修饰与去杂</text>
+  <text x="413" y="180" text-anchor="middle" font-size="14" fill="#3B3128">U → Ψ / m¹Ψ 替换</text>
+  <text x="413" y="204" text-anchor="middle" font-size="14" fill="#3B3128">纯化剔除 dsRNA</text>
+  <text x="413" y="228" text-anchor="middle" font-size="13.5" fill="#5A4E43">纯化前后翻译 10–1000×</text>
+
+  <line x1="500" y1="187" x2="520" y2="187" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal)"/>
+
+  <rect x="526" y="126" width="152" height="122" rx="8" fill="#FFFFFF" stroke="#B9D2D5" stroke-width="1.5"/>
+  <text x="602" y="153" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1A565E">2. 载体与感知</text>
+  <text x="602" y="180" text-anchor="middle" font-size="14" fill="#3B3128">LNP 负责保护递送</text>
+  <text x="602" y="204" text-anchor="middle" font-size="14" fill="#3B3128">削弱 TLR3/7/8 识别</text>
+  <text x="602" y="228" text-anchor="middle" font-size="13.5" fill="#5A4E43">载体仍具一定免疫刺激</text>
+
+  <line x1="682" y1="187" x2="702" y2="187" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal)"/>
+
+  <rect x="708" y="126" width="172" height="122" rx="8" fill="#E6F1F0" stroke="#1A565E" stroke-width="1.5"/>
+  <text x="794" y="153" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1A565E">3. 代表产品</text>
+  <text x="794" y="180" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1916">BNT162b2 · 新冠</text>
+  <text x="794" y="200" text-anchor="middle" font-size="13.5" fill="#4A4037">S-2P 全长刺突蛋白</text>
+  <text x="794" y="224" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1916">intismeran · 癌症</text>
+  <text x="794" y="242" text-anchor="middle" font-size="13.5" fill="#4A4037">≤34 抗原 / 联用 PD-1</text>
+
+  <!-- Bottom Branch: Path B (uRNA + RNA-LPX) -->
+  <rect x="314" y="284" width="582" height="192" rx="10" fill="#FDF3EF" stroke="#B2472E" stroke-width="2.2"/>
+  <rect x="314" y="284" width="582" height="40" rx="10" fill="#B2472E"/>
+  <text x="332" y="310" font-size="16.5" font-weight="700" fill="#FFFFFF">路线 B · 内源佐剂（未修饰 uRNA + 净负电荷 RNA-LPX 静注）</text>
+
+  <!-- Path B inner boxes -->
+  <rect x="330" y="338" width="166" height="122" rx="8" fill="#FFFFFF" stroke="#E5BFB5" stroke-width="1.5"/>
+  <text x="413" y="365" text-anchor="middle" font-size="15.5" font-weight="700" fill="#B2472E">1. 配方与靶向</text>
+  <text x="413" y="392" text-anchor="middle" font-size="14" fill="#3B3128">保留未修饰尿苷 uRNA</text>
+  <text x="413" y="416" text-anchor="middle" font-size="14" fill="#3B3128">调节净负电荷 LPX</text>
+  <text x="413" y="440" text-anchor="middle" font-size="13.5" fill="#5A4E43">静脉靶向脾脏等 DC</text>
+
+  <line x1="500" y1="399" x2="520" y2="399" stroke="#B2472E" stroke-width="2.4" marker-end="url(#arrRust)"/>
+
+  <rect x="526" y="338" width="152" height="122" rx="8" fill="#FFFFFF" stroke="#E5BFB5" stroke-width="1.5"/>
+  <text x="602" y="365" text-anchor="middle" font-size="15.5" font-weight="700" fill="#B2472E">2. 免疫唤醒</text>
+  <text x="602" y="392" text-anchor="middle" font-size="14" fill="#3B3128">淋巴器官释放 IFN-α</text>
+  <text x="602" y="416" text-anchor="middle" font-size="14" fill="#3B3128">内源佐剂促使 DC 成熟</text>
+  <text x="602" y="440" text-anchor="middle" font-size="13.5" fill="#5A4E43">激活 CD8⁺ T 细胞</text>
+
+  <line x1="682" y1="399" x2="702" y2="399" stroke="#B2472E" stroke-width="2.4" marker-end="url(#arrRust)"/>
+
+  <rect x="708" y="338" width="172" height="122" rx="8" fill="#F9E5DE" stroke="#B2472E" stroke-width="1.5"/>
+  <text x="794" y="365" text-anchor="middle" font-size="15.5" font-weight="700" fill="#B2472E">3. BioNTech 管线</text>
+  <text x="794" y="392" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1916">BNT122 · 个体化</text>
+  <text x="794" y="412" text-anchor="middle" font-size="13.5" fill="#4A4037">≤20 新抗原 / 静脉</text>
+  <text x="794" y="436" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1916">BNT111 · 货架型</text>
+  <text x="794" y="454" text-anchor="middle" font-size="13.5" fill="#4A4037">4 种共享黑色素瘤抗原</text>
+</svg>

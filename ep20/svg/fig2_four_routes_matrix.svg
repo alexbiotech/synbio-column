@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <!-- Header Banner -->
+  <rect x="8" y="8" width="904" height="54" rx="10" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.8"/>
+  <text x="460" y="31" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1916">Harvard/MIT (Benenson &amp; Weiss) × ETH Zurich (Fussenegger) 哺乳动物基因线路脉络</text>
+  <text x="460" y="52" text-anchor="middle" font-size="13" fill="#5A4E43">按载体形态、触发方式、分层性能与截至本次公开检索的真实临床边界逐项核对（2011 → 2026）</text>
+
+  <!-- Quadrant 1 (Top-Left): Martin Fussenegger -->
+  <rect x="8" y="74" width="444" height="212" rx="11" fill="#FAF7F0" stroke="#8C5624" stroke-width="1.8"/>
+  <rect x="22" y="86" width="154" height="26" rx="4" fill="#8C5624"/>
+  <text x="99" y="104" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">对照轴 · ETH Zurich</text>
+  <text x="188" y="105" font-size="17" font-weight="700" fill="#1D1916">Martin Fussenegger</text>
+  <text x="22" y="131" font-size="13" font-weight="700" fill="#8C5624">代表作：ECHO（Science 2026-10）· DART 2023</text>
+
+  <text x="22" y="158" font-size="13" fill="#2E261F"><tspan font-weight="700" fill="#543414">载体：</tspan>无细胞无机电极（Pt-Au 纳米团簇/石墨毡）</text>
+  <text x="22" y="182" font-size="13" fill="#2E261F"><tspan font-weight="700" fill="#543414">触发：</tspan>商用 CGM + 手机无线 0.75 V / 10 mA 驱动</text>
+  <text x="22" y="206" font-size="13" fill="#2E261F"><tspan font-weight="700" fill="#543414">性能：</tspan>T2D 小鼠 1 h 内复糖、6 周减重、零蛋白漏</text>
+  <rect x="22" y="220" width="416" height="54" rx="6" fill="#F3EAE0"/>
+  <text x="34" y="242" font-size="12.5" font-weight="700" fill="#543414">证据台阶：公开证据限于小鼠（未检索到人体注册）</text>
+  <text x="34" y="263" font-size="12.5" fill="#4A3824">仅能氧化葡萄糖，造不出蛋白；电极长期污垢与肾排待解</text>
+
+  <!-- Quadrant 2 (Top-Right): Xie Zhen -->
+  <rect x="468" y="74" width="444" height="212" rx="11" fill="#FAF7F0" stroke="#B2472E" stroke-width="1.8"/>
+  <rect x="482" y="86" width="132" height="26" rx="4" fill="#B2472E"/>
+  <text x="548" y="104" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF8">清华 / 合生基因</text>
+  <text x="626" y="105" font-size="17" font-weight="700" fill="#1D1916">谢震（Zhen Xie）</text>
+  <text x="482" y="131" font-size="13" font-weight="700" fill="#B2472E">代表作：Science 2011 → Nat Commun 2019 / SynOV1.1</text>
+
+  <text x="482" y="158" font-size="13" fill="#2E261F"><tspan font-weight="700" fill="#8C2F1B">载体：</tspan>Ad5 可复制溶瘤腺病毒（容量 8.5 kb）</text>
+  <text x="482" y="182" font-size="13" fill="#2E261F"><tspan font-weight="700" fill="#8C2F1B">门控：</tspan>AFP 活 + miR-21 高 + 199a-3p/142 低开 E1A</text>
+  <text x="482" y="206" font-size="13" fill="#2E261F"><tspan font-weight="700" fill="#8C2F1B">性能：</tspan>较两对照提 ≥10×/≥5× 容漏；编码 GM-CSF</text>
+  <rect x="482" y="220" width="416" height="54" rx="6" fill="#FDECE6"/>
+  <text x="494" y="242" font-size="12.5" font-weight="700" fill="#8C2F1B">临床台阶：获中美 IND · NCT04612504 (UNKNOWN)</text>
+  <text x="494" y="263" font-size="12.5" fill="#4A2E25">仅限瘤内注射；截至检索仍缺完整队列安全与随机疗效</text>
+
+  <!-- Quadrant 3 (Bottom-Left): Ye Haifeng -->
+  <rect x="8" y="298" width="444" height="214" rx="11" fill="#FAF7F0" stroke="#2D6A4F" stroke-width="1.8"/>
+  <rect x="22" y="310" width="126" height="26" rx="4" fill="#2D6A4F"/>
+  <text x="85" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">华东师范大学</text>
+  <text x="160" y="329" font-size="17" font-weight="700" fill="#1D1916">叶海峰（Haifeng Ye）</text>
+  <text x="22" y="355" font-size="13" font-weight="700" fill="#2D6A4F">代表作：NETMAP (Nat Cancer 2025) · GIFT (Nature 2026)</text>
+
+  <text x="22" y="382" font-size="13" fill="#2E261F"><tspan font-weight="700" fill="#1B4332">载体：</tspan>肿瘤菌（NETMAP）/ 肠道暂驻益生菌（GIFT）</text>
+  <text x="22" y="406" font-size="13" fill="#2E261F"><tspan font-weight="700" fill="#1B4332">触发：</tspan>近红外光（NETMAP）/ HexR 自主感糖（GIFT）</text>
+  <text x="22" y="430" font-size="13" fill="#2E261F"><tspan font-weight="700" fill="#1B4332">验证：</tspan>NETMAP 限小鼠肿瘤；GIFT 达小鼠与猴控糖</text>
+  <rect x="22" y="444" width="416" height="54" rx="6" fill="#E8F3EE"/>
+  <text x="34" y="466" font-size="12.5" font-weight="700" fill="#1B4332">证据台阶：公开证据限于临床前（未检索到人体注册）</text>
+  <text x="34" y="487" font-size="12.5" fill="#243E32">肠道菌群波动、吸收屏障与活菌防逃逸监管仍是门槛</text>
+
+  <!-- Quadrant 4 (Bottom-Right): Xie Mingqi -->
+  <rect x="468" y="298" width="444" height="214" rx="11" fill="#FAF7F0" stroke="#1A565E" stroke-width="1.8"/>
+  <rect x="482" y="310" width="106" height="26" rx="4" fill="#1A565E"/>
+  <text x="535" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">西湖大学</text>
+  <text x="600" y="329" font-size="17" font-weight="700" fill="#1D1916">解明岐（Mingqi Xie）</text>
+  <text x="482" y="355" font-size="13" font-weight="700" fill="#1A565E">代表作：TriLoS (Cell 2024) · ERAD (Nat Commun 2026)</text>
+
+  <text x="482" y="382" font-size="13" fill="#2E261F"><tspan font-weight="700" fill="#163E44">载体：</tspan>单条 AAV（&lt;200 aa 标签，兼容近 4 kb 基因）</text>
+  <text x="482" y="406" font-size="13" fill="#2E261F"><tspan font-weight="700" fill="#163E44">触发：</tspan>口服老药 TMP（可过血脑屏障；甩掉微囊）</text>
+  <text x="482" y="430" font-size="13" fill="#2E261F"><tspan font-weight="700" fill="#163E44">分层：</tspan>细胞 15m/千倍 · 鼠 30m 分泌 · 肝 AAV &gt;1 年</text>
+  <rect x="482" y="444" width="416" height="54" rx="6" fill="#E8F1F1"/>
+  <text x="494" y="466" font-size="12.5" font-weight="700" fill="#163E44">证据台阶：细胞与雄性小鼠（未检索到人体注册）</text>
+  <text x="494" y="487" font-size="12.5" fill="#26343C">报告约 10% 抢救率、细菌标签免疫原性与 AAV 限制待解</text>
+</svg>

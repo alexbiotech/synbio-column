@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrTeal2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+  </defs>
+
+  <!-- Upper Track: Mechanism & Chemical Milestones (2001 - 2024) -->
+  <rect x="8" y="8" width="904" height="220" rx="12" fill="#F3F8F8" stroke="#BCD1D4" stroke-width="1.6"/>
+  <rect x="24" y="22" width="210" height="30" rx="5" fill="#1A565E"/>
+  <text x="129" y="42" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">机制与化学四阶跃迁</text>
+  <text x="248" y="42" font-size="14.5" font-weight="600" fill="#1E4B52">Crews × Ebert × Bradner 概念与化学突破（2001 → 2024）</text>
+
+  <!-- Node 1: 2001 -->
+  <rect x="24" y="66" width="196" height="146" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="122" y="96" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1A565E">2001 · PNAS</text>
+  <text x="122" y="124" text-anchor="middle" font-size="15.5" font-weight="700" fill="#141E26">Protac-1 确立概念</text>
+  <text x="122" y="154" text-anchor="middle" font-size="13.5" fill="#465760">Sakamoto/Crews/Deshaies</text>
+  <text x="122" y="188" text-anchor="middle" font-size="13" font-weight="600" fill="#8C3320">痛点：肽段难穿透细胞膜</text>
+
+  <line x1="222" y1="139" x2="244" y2="139" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal2)"/>
+
+  <!-- Node 2: 2012-2014 (credit both Crews/Ciulli and Ebert/Kaelin/Bradner!) -->
+  <rect x="250" y="66" width="196" height="146" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="348" y="96" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1A565E">2012–2014</text>
+  <text x="348" y="124" text-anchor="middle" font-size="15.5" font-weight="700" fill="#141E26">VHL配体 · CRBN胶</text>
+  <text x="348" y="152" text-anchor="middle" font-size="13" fill="#465760">Crews/Ciulli(VHL配体)</text>
+  <text x="348" y="184" text-anchor="middle" font-size="13" font-weight="600" fill="#1A565E">Ebert/Kaelin·Bradner(胶)</text>
+
+  <line x1="448" y1="139" x2="470" y2="139" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal2)"/>
+
+  <!-- Node 3: 2015 (separate cell vs mouse!) -->
+  <rect x="476" y="66" width="200" height="146" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="576" y="96" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1A565E">2015 · 两篇奠基</text>
+  <text x="576" y="124" text-anchor="middle" font-size="15.5" font-weight="700" fill="#141E26">dBET1 &amp; 催化降解</text>
+  <text x="576" y="152" text-anchor="middle" font-size="13" fill="#465760">Bradner(5月) / Crews(6月)</text>
+  <text x="576" y="184" text-anchor="middle" font-size="13" font-weight="600" fill="#1A565E">细胞&gt;90% · 小鼠瘤降39%</text>
+
+  <line x1="678" y1="139" x2="700" y2="139" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal2)"/>
+
+  <!-- Node 4: 2020-2024 -->
+  <rect x="706" y="66" width="190" height="146" rx="8" fill="#1A565E"/>
+  <text x="801" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#BFE8EC">2020–2024</text>
+  <text x="801" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">胶拓展 &amp; RIPTAC</text>
+  <text x="801" y="152" text-anchor="middle" font-size="13.5" fill="#E3F2F3">Ebert: CR8 / BCL6 胶</text>
+  <text x="801" y="184" text-anchor="middle" font-size="13" font-weight="700" fill="#FDE3A7">Crews: 工程细胞验 RIPTAC</text>
+
+  <!-- Center Divider Pill (scope legend strictly to lower track!) -->
+  <rect x="145" y="236" width="630" height="32" rx="16" fill="#231E1A"/>
+  <text x="460" y="257" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FAF5EB">2025–2026 四组代表性临床项目账本（下轨项目框：实线＝在研/获批 · 虚线＝已终止）</text>
+
+  <!-- Lower Track: 2025-2026 Clinical & Commercial Divergence -->
+  <rect x="8" y="276" width="904" height="216" rx="12" fill="#FDF8F4" stroke="#DEC5B8" stroke-width="1.6"/>
+  <rect x="24" y="290" width="210" height="30" rx="5" fill="#B2472E"/>
+  <text x="129" y="310" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFDF8">商业与临床真实账本</text>
+  <text x="248" y="310" font-size="14.5" font-weight="600" fill="#6E3B2E">首药获批后窄适应证授权，资本流向自免口服与非 E3 新范式</text>
+
+  <!-- Lane 1: Veppanu -->
+  <rect x="24" y="334" width="206" height="144" rx="8" fill="#B2472E"/>
+  <text x="127" y="362" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFDF8">2026.05.01 · 获批</text>
+  <text x="127" y="390" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFDF8">Veppanu（PROTAC）</text>
+  <text x="127" y="418" text-anchor="middle" font-size="13" fill="#FDECE6">ESR1 突变 5.0 vs 2.1 月</text>
+  <text x="127" y="440" text-anchor="middle" font-size="13" fill="#FDECE6">ITT 未达标（P=0.07）</text>
+  <text x="127" y="466" text-anchor="middle" font-size="13" font-weight="700" fill="#FDE3A7">7,000万$首付授 Rigel</text>
+
+  <!-- Lane 2: Kymera KT-621 -->
+  <rect x="244" y="334" width="208" height="144" rx="8" fill="#FFFFFF" stroke="#8C5E2A" stroke-width="1.8"/>
+  <text x="348" y="362" text-anchor="middle" font-size="15" font-weight="700" fill="#8C5E2A">2026.11 · IIb 顶线</text>
+  <text x="348" y="390" text-anchor="middle" font-size="15" font-weight="700" fill="#1D1916">Kymera KT-621</text>
+  <text x="348" y="418" text-anchor="middle" font-size="13" fill="#4A4037">口服 STAT6 降解（AD）</text>
+  <text x="348" y="440" text-anchor="middle" font-size="13" fill="#4A4037">中剂量 EASI 降 72% vs 27%</text>
+  <text x="348" y="466" text-anchor="middle" font-size="13" font-weight="600" fill="#8C5E2A">待同行评议 · 拟 2027 III 期</text>
+
+  <!-- Lane 3: Monte Rosa + Halda (授权与并购 + JNJ-6143 early signal!) -->
+  <rect x="466" y="334" width="212" height="144" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="572" y="362" text-anchor="middle" font-size="15" font-weight="700" fill="#1A565E">2025–2026 · 授权与并购</text>
+  <text x="572" y="390" text-anchor="middle" font-size="15" font-weight="700" fill="#1D1916">分子胶 &amp; RIPTAC</text>
+  <text x="572" y="418" text-anchor="middle" font-size="13" fill="#4A4037">诺华启 DDY391 双 II 期</text>
+  <text x="572" y="440" text-anchor="middle" font-size="13" fill="#4A4037">强生 30.5亿$ 收 Halda</text>
+  <text x="572" y="466" text-anchor="middle" font-size="13" font-weight="600" fill="#1A565E">JNJ-6143 I期 12/16 缓解</text>
+
+  <!-- Lane 4: DAC Terminated (dashed!) -->
+  <rect x="692" y="334" width="204" height="144" rx="8" fill="#FFF3EE" stroke="#8C3320" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="794" y="362" text-anchor="middle" font-size="15" font-weight="700" fill="#8C3320">2025–2026 · 已终止</text>
+  <text x="794" y="390" text-anchor="middle" font-size="15" font-weight="700" fill="#1D1916">DAC 抗体偶联降温</text>
+  <text x="794" y="418" text-anchor="middle" font-size="13" fill="#5A4E43">Orum ORM-5029（n=25）</text>
+  <text x="794" y="440" text-anchor="middle" font-size="13" fill="#5A4E43">BMS ORM-6151（n=34）</text>
+  <text x="794" y="466" text-anchor="middle" font-size="13" font-weight="600" fill="#8C3320">两款 GSPT1 载荷 I 期终止</text>
+</svg>

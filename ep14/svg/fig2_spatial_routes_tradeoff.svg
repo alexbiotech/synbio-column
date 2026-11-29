@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <!-- Top Banner -->
+  <rect x="8" y="8" width="904" height="36" rx="7" fill="#231E1A"/>
+  <text x="460" y="31" text-anchor="middle" font-size="15" font-weight="700" fill="#FAF5EB">空间组学三大流派对照：厚度、几何/分辨、通量与四道硬门槛</text>
+
+  <!-- Route 1: Sequencing Capture -->
+  <rect x="8" y="56" width="290" height="226" rx="11" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <rect x="24" y="70" width="184" height="28" rx="5" fill="#7A6B5C"/>
+  <text x="116" y="89" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFDF8">路线一 · 测序捕获派</text>
+  <text x="24" y="122" font-size="18" font-weight="700" fill="#1D1916">Visium HD / Stereo-seq</text>
+  <text x="24" y="148" font-size="13" fill="#3B3128">• 厚度：5–10 µm（FFPE / 冰冻）</text>
+  <text x="24" y="173" font-size="13" fill="#3B3128">• 阵列几何：2 µm 方格 / 500 nm 距</text>
+  <text x="24" y="198" font-size="13" fill="#3B3128">• Visium FFPE 探针对 / Stereo 捕获</text>
+  <rect x="24" y="214" width="258" height="54" rx="6" fill="#F4EDE0" stroke="#D7CBB8" stroke-width="1.2"/>
+  <text x="36" y="236" font-size="13" font-weight="700" fill="#7A4C2A">强项：全编码区/大视野、复用 NGS</text>
+  <text x="36" y="257" font-size="13" fill="#4A4037">边界：间距≠有效分辨，缺翻译态</text>
+
+  <!-- Route 2: 2D In Situ Imaging -->
+  <rect x="315" y="56" width="290" height="226" rx="11" fill="#FDF8F4" stroke="#DEC5B8" stroke-width="1.8"/>
+  <rect x="331" y="70" width="194" height="28" rx="5" fill="#B2472E"/>
+  <text x="428" y="89" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFDF8">路线二 · 2D 原位成像派</text>
+  <text x="331" y="122" font-size="18" font-weight="700" fill="#1D1916">Xenium / MERSCOPE</text>
+  <text x="331" y="148" font-size="13" fill="#3B3128">• 厚度：5–10 µm（成熟兼容 FFPE）</text>
+  <text x="331" y="173" font-size="13" fill="#3B3128">• 分辨：亚细胞光学单分子定位</text>
+  <text x="331" y="198" font-size="13" fill="#3B3128">• 目录面板：百至 ~5,000 靶向基因</text>
+  <rect x="331" y="214" width="258" height="54" rx="6" fill="#FBEFE9" stroke="#E0C0B3" stroke-width="1.2"/>
+  <text x="343" y="236" font-size="13" font-weight="700" fill="#8C2F1B">强项：贴合医院石蜡切片，精度高</text>
+  <text x="343" y="257" font-size="13" fill="#4A4037">边界：薄切截断细胞，丢三维邻里</text>
+
+  <!-- Route 3: 3D Thick Tissue In Situ -->
+  <rect x="622" y="56" width="290" height="226" rx="11" fill="#F3F8F8" stroke="#AFCACD" stroke-width="2"/>
+  <rect x="638" y="70" width="212" height="28" rx="5" fill="#1A565E"/>
+  <text x="744" y="89" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">路线三 · 3D 厚块原位派</text>
+  <text x="638" y="122" font-size="18" font-weight="700" fill="#142327">Deep-STARmap / Pyxa</text>
+  <text x="638" y="148" font-size="13" fill="#2A3C40">• 厚度：学术 60–200 / Pyxa ≤100 µm</text>
+  <text x="638" y="173" font-size="13" fill="#2A3C40">• 学术厚块：预印本实测 1,017 基因</text>
+  <text x="638" y="198" font-size="13" fill="#2A3C40">• Pyxa 公告：数百靶标（科研 RUO）</text>
+  <rect x="638" y="214" width="258" height="54" rx="6" fill="#E7F2F3" stroke="#AFCACD" stroke-width="1.2"/>
+  <text x="650" y="236" font-size="13" font-weight="700" fill="#14454B">强项：保留完整 3D 体积与翻译态</text>
+  <text x="650" y="257" font-size="13" fill="#2A3C40">边界：FFPE 待拓，缺第三方评测</text>
+
+  <!-- Divider label -->
+  <text x="14" y="314" font-size="15.5" font-weight="700" fill="#1D1916">走出科研样板间的四道硬成本与工程门槛</text>
+  <line x1="336" y1="308" x2="910" y2="308" stroke="#D7CBB8" stroke-width="1.5"/>
+
+  <!-- 4 Cost / Bottleneck Cards -->
+  <rect x="8" y="328" width="217" height="142" rx="9" fill="#FFFFFF" stroke="#D7CBB8" stroke-width="1.5"/>
+  <rect x="20" y="340" width="106" height="24" rx="4" fill="#7A6B5C"/>
+  <text x="73" y="357" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF8">① 光学拥挤</text>
+  <text x="20" y="388" font-size="13.5" font-weight="600" fill="#1D1916">千基因级扩增子重叠</text>
+  <text x="20" y="413" font-size="13" fill="#4A4037">2018 论文：4→1,020 基因</text>
+  <text x="20" y="435" font-size="13" fill="#4A4037">扩增子滤除率 20%→40%</text>
+  <text x="20" y="457" font-size="13" fill="#6E6256">须加长码或稀疏轮次换精度</text>
+
+  <rect x="237" y="328" width="217" height="142" rx="9" fill="#FFFFFF" stroke="#DEC5B8" stroke-width="1.5"/>
+  <rect x="249" y="340" width="118" height="24" rx="4" fill="#B2472E"/>
+  <text x="308" y="357" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF8">② 共聚焦机时</text>
+  <text x="249" y="388" font-size="13.5" font-weight="600" fill="#1D1916">厚块 z 轴成倍拉长</text>
+  <text x="249" y="413" font-size="13" fill="#4A4037">2026 手册：10 µm 15分/mm²</text>
+  <text x="249" y="435" font-size="13" fill="#4A4037">学术测序成像耗时 1–20 天</text>
+  <text x="249" y="457" font-size="13" fill="#6E6256">目录列 Pyxa 约 14 天（待验）</text>
+
+  <rect x="466" y="328" width="217" height="142" rx="9" fill="#FFFFFF" stroke="#AFCACD" stroke-width="1.5"/>
+  <rect x="478" y="340" width="118" height="24" rx="4" fill="#1A565E"/>
+  <text x="537" y="357" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">③ 存储与内存</text>
+  <text x="478" y="388" font-size="13.5" font-weight="600" fill="#1D1916">3D 配准与分割吃资源</text>
+  <text x="478" y="413" font-size="13" fill="#4A4037">2026 手册：单栈百 MB–数 GB</text>
+  <text x="478" y="435" font-size="13" fill="#4A4037">解码建议 ≥70 GB 内存</text>
+  <text x="478" y="457" font-size="13" fill="#6E6256">融合步骤要求 ≥40 GB 内存</text>
+
+  <rect x="695" y="328" width="217" height="142" rx="9" fill="#FFFFFF" stroke="#CFC2AE" stroke-width="1.5"/>
+  <rect x="707" y="340" width="122" height="24" rx="4" fill="#231E1A"/>
+  <text x="768" y="357" text-anchor="middle" font-size="13" font-weight="700" fill="#FAF5EB">④ 报价与病理</text>
+  <text x="707" y="388" font-size="13.5" font-weight="600" fill="#1D1916">核心实价 vs 临床常态</text>
+  <text x="707" y="413" font-size="13" fill="#4A4037">UCSF HD 6.5 首片 $7,333</text>
+  <text x="707" y="435" font-size="13" fill="#4A4037">UCSF Xenium 5K $10,283/片</text>
+  <text x="707" y="457" font-size="13" fill="#6E6256">主机询价；医院常态 5 µm FFPE</text>
+
+  <!-- Footer Note -->
+  <rect x="8" y="482" width="904" height="30" rx="6" fill="#F4EDE0" stroke="#D7CBB8" stroke-width="1.2"/>
+  <text x="460" y="502" text-anchor="middle" font-size="13" fill="#4A4037">证据来源：同行评议协议、预印本、UCSF 2026 公开核心价目（HD 不含测序）；Pyxa 100 µm/14 天为公司及目录口径。</text>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrTeal2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+  </defs>
+
+  <!-- Upper Track: Academic & Preclinical Circuit Evolution (ALL dashed = preclinical/non-human) -->
+  <rect x="8" y="8" width="904" height="222" rx="12" fill="#F3F8F8" stroke="#BCD1D4" stroke-width="1.6"/>
+  <rect x="24" y="22" width="196" height="30" rx="5" fill="#1A565E"/>
+  <text x="122" y="42" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">学术电路演进（临床前）</text>
+  <text x="234" y="42" font-size="14.5" font-weight="600" fill="#1E4B52">本图虚线框＝体外 / 小鼠临床前验证，尚未确立人体疗效</text>
+
+  <!-- Node 1 -->
+  <rect x="24" y="66" width="194" height="148" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="121" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#1A565E">2003 → 2015</text>
+  <text x="121" y="126" text-anchor="middle" font-size="15.5" font-weight="700" fill="#141E26">支架重排 · 开关</text>
+  <text x="121" y="158" text-anchor="middle" font-size="13.5" fill="#465760">Ste5 / N-WASP 重组</text>
+  <text x="121" y="188" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1A565E">ON-switch 小分子门控</text>
+
+  <line x1="220" y1="140" x2="242" y2="140" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal2)"/>
+
+  <!-- Node 2 -->
+  <rect x="248" y="66" width="194" height="148" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="345" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#1A565E">2016 · Cell × 3</text>
+  <text x="345" y="126" text-anchor="middle" font-size="15.5" font-weight="700" fill="#141E26">synNotch 与 AND 门</text>
+  <text x="345" y="158" text-anchor="middle" font-size="13.5" fill="#465760">Morsut / Roybal / Lim</text>
+  <text x="345" y="188" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1A565E">小鼠放过单靶旁观瘤</text>
+
+  <line x1="444" y1="140" x2="466" y2="140" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal2)"/>
+
+  <!-- Node 3 -->
+  <rect x="472" y="66" width="204" height="148" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="574" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#1A565E">2021–2022</text>
+  <text x="574" y="126" text-anchor="middle" font-size="15.5" font-weight="700" fill="#141E26">GBM · SNIPR · IL-2</text>
+  <text x="574" y="158" text-anchor="middle" font-size="13.5" fill="#465760">SNIPR 1.65 kb（-33%）</text>
+  <text x="574" y="188" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1A565E">局部 IL-2 破免疫排斥</text>
+
+  <line x1="678" y1="140" x2="700" y2="140" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal2)"/>
+
+  <!-- Node 4 -->
+  <rect x="706" y="66" width="190" height="148" rx="8" fill="#1A565E" stroke="#0E3338" stroke-width="2.2" stroke-dasharray="7 4"/>
+  <text x="801" y="94" text-anchor="middle" font-size="14" font-weight="700" fill="#BFE8EC">2024.12 → 2026.10</text>
+  <text x="801" y="120" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">大脑邮编与抑制细胞</text>
+  <text x="801" y="148" text-anchor="middle" font-size="13.5" fill="#E3F2F3">BCAN · B-SYNC</text>
+  <text x="801" y="172" text-anchor="middle" font-size="13.5" fill="#E3F2F3">TGF-β1+CD25 抑制</text>
+  <text x="801" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#FDE3A7">小鼠临床前 · 尚未入人</text>
+
+  <!-- Center Divider Pill -->
+  <rect x="200" y="238" width="520" height="32" rx="16" fill="#231E1A"/>
+  <text x="460" y="259" text-anchor="middle" font-size="14" font-weight="700" fill="#FAF5EB">跨越转化鸿沟：2010–2026 人体临床进度与产业冷暖账本</text>
+
+  <!-- Lower Track: Human Clinical & Industry Reality (ALL solid borders!) -->
+  <rect x="8" y="278" width="904" height="214" rx="12" fill="#FDF8F4" stroke="#DEC5B8" stroke-width="1.6"/>
+  <rect x="24" y="292" width="196" height="30" rx="5" fill="#B2472E"/>
+  <text x="122" y="312" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFDF8">人体临床与产业实况</text>
+  <text x="234" y="312" font-size="14.5" font-weight="600" fill="#6E3B2E">本图实线框＝已入人体临床或企业真实并购 / 管线转向</text>
+
+  <!-- Clinical 1 -->
+  <rect x="24" y="336" width="204" height="142" rx="8" fill="#FFFFFF" stroke="#B2472E" stroke-width="1.8"/>
+  <text x="126" y="366" text-anchor="middle" font-size="15" font-weight="700" fill="#B2472E">2010–2017</text>
+  <text x="126" y="396" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1D1916">临床起落与首宗并购</text>
+  <text x="126" y="428" text-anchor="middle" font-size="13.5" fill="#5A4E43">Kymriah 标价 47.5 万</text>
+  <text x="126" y="458" text-anchor="middle" font-size="13.5" font-weight="600" fill="#8C3D28">Kite 最高 5.67 亿收 CDL</text>
+
+  <!-- Clinical 2 -->
+  <rect x="242" y="336" width="210" height="142" rx="8" fill="#FFFFFF" stroke="#B2472E" stroke-width="1.8"/>
+  <text x="347" y="366" text-anchor="middle" font-size="15" font-weight="700" fill="#B2472E">2024 → 2026.11</text>
+  <text x="347" y="396" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1D1916">自免进展 · E-SYNC 初读</text>
+  <text x="347" y="428" text-anchor="middle" font-size="13.5" fill="#5A4E43">自免 15 例中位 15 月停药</text>
+  <text x="347" y="458" text-anchor="middle" font-size="13.5" font-weight="600" fill="#8C3D28">E-SYNC 摘要 11 例(5 无进展)</text>
+
+  <!-- Clinical 3 -->
+  <rect x="466" y="336" width="210" height="142" rx="8" fill="#FFF3EE" stroke="#B2472E" stroke-width="1.8"/>
+  <text x="571" y="366" text-anchor="middle" font-size="15" font-weight="700" fill="#8C2F1B">2025 · 并购与新路</text>
+  <text x="571" y="396" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1D1916">体内并购与病毒涂靶</text>
+  <text x="571" y="428" text-anchor="middle" font-size="13.5" fill="#5A4E43">AZ 最高 10 亿 · 艾伯维 21 亿</text>
+  <text x="571" y="458" text-anchor="middle" font-size="13.5" font-weight="600" fill="#8C2F1B">Dispatch 2.16 亿涂靶入人</text>
+
+  <!-- Clinical 4 -->
+  <rect x="690" y="336" width="206" height="142" rx="8" fill="#B2472E"/>
+  <text x="793" y="366" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFDF8">2026.08 → 2026.10</text>
+  <text x="793" y="396" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFDF8">管线洗牌与持久考题</text>
+  <text x="793" y="428" text-anchor="middle" font-size="13.5" fill="#FDECE6">ArsenalBio 转向(裁 99 人)</text>
+  <text x="793" y="458" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFDF8">ESO-T01 1/4 守 15 月 sCR</text>
+</svg>

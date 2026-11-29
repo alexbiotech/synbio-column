@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+    <marker id="arrOchre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#8C5624"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Lulu Qian 2025 Nature x2 -->
+  <rect x="8" y="8" width="444" height="504" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="24" y="20" width="218" height="28" rx="5" fill="#B2472E"/>
+  <text x="133" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">01 · 钱璐璐 · 试管分子计算</text>
+  <text x="24" y="72" font-size="18.5" font-weight="700" fill="#1D1916">监督学习 + 热能充电复位</text>
+
+  <!-- Sub-box A: Supervised learning -->
+  <rect x="24" y="86" width="412" height="202" rx="8" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.5"/>
+  <text x="36" y="109" font-size="14" font-weight="700" fill="#B2472E">A. 自主监督学习（Nature 2025.09）</text>
+
+  <rect x="36" y="120" width="112" height="44" rx="5" fill="#FDECE6" stroke="#B2472E" stroke-width="1.3"/>
+  <text x="92" y="139" text-anchor="middle" font-size="13" font-weight="700" fill="#8C2F1B">训练输入+标签</text>
+  <text x="92" y="157" text-anchor="middle" font-size="13" fill="#5A4E43">100 位 MNIST</text>
+  <line x1="150" y1="142" x2="168" y2="142" stroke="#B2472E" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <rect x="172" y="120" width="118" height="44" rx="5" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.4"/>
+  <text x="231" y="139" text-anchor="middle" font-size="13" font-weight="700" fill="#1D1916">先训后接处理器</text>
+  <text x="231" y="157" text-anchor="middle" font-size="13" fill="#5A4E43">浓度写入权重</text>
+  <line x1="292" y1="142" x2="310" y2="142" stroke="#B2472E" stroke-width="2" marker-end="url(#arrRed)"/>
+
+  <rect x="314" y="120" width="110" height="44" rx="5" fill="#B2472E"/>
+  <text x="369" y="139" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF8">WTA 竞争分类</text>
+  <text x="369" y="157" text-anchor="middle" font-size="13" fill="#FDECE6">双色荧光读数</text>
+
+  <text x="36" y="191" font-size="13" fill="#3A3129">• 单管 &gt;700 组分、全流程 &gt;1,200 链；训 ~50 h / 读 8 h</text>
+  <text x="36" y="214" font-size="13" fill="#3A3129">• 三套任务 72 代表样本全对（带外预期下界 46%–83%）</text>
+  <rect x="36" y="228" width="388" height="46" rx="6" fill="#FDECE6"/>
+  <text x="48" y="248" font-size="13" font-weight="700" fill="#8C2F1B">代价：最多 80% 激活子与权重分子须受抑制</text>
+  <text x="48" y="266" font-size="13" fill="#5A4E43">未用组分引发泄漏与遮蔽 · 尚未整合热复位</text>
+
+  <!-- Sub-box B: Heat-rechargeable -->
+  <rect x="24" y="298" width="412" height="202" rx="8" fill="#FFFDF8" stroke="#8C5624" stroke-width="1.6"/>
+  <text x="36" y="321" font-size="14" font-weight="700" fill="#8C5624">B. 热能充电复位（Nature 2025.10）</text>
+
+  <rect x="36" y="332" width="102" height="46" rx="5" fill="#F3EADF" stroke="#8C5624" stroke-width="1.3"/>
+  <text x="87" y="351" text-anchor="middle" font-size="13" font-weight="700" fill="#543414">25°C 计算</text>
+  <text x="87" y="369" text-anchor="middle" font-size="13" fill="#5A4E43">发夹陷阱放能</text>
+
+  <path d="M 140 355 L 160 355" fill="none" stroke="#8C5624" stroke-width="2" marker-end="url(#arrOchre)"/>
+  <rect x="164" y="332" width="112" height="46" rx="5" fill="#8C5624"/>
+  <text x="220" y="351" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">95°C · 5 min</text>
+  <text x="220" y="369" text-anchor="middle" font-size="13" fill="#F3EADF">拆散弱氢键</text>
+
+  <path d="M 278 355 L 298 355" fill="none" stroke="#8C5624" stroke-width="2" marker-end="url(#arrOchre)"/>
+  <rect x="302" y="332" width="122" height="46" rx="5" fill="#F3EADF" stroke="#8C5624" stroke-width="1.3"/>
+  <text x="363" y="351" text-anchor="middle" font-size="13" font-weight="700" fill="#543414">1 min→20°C</text>
+  <text x="363" y="369" text-anchor="middle" font-size="13" fill="#5A4E43">单链先扣合</text>
+
+  <text x="36" y="405" font-size="13" fill="#3A3129">• 6/7 固定权重 WTA 跑 10 轮；7 层电路 640 h 跑 16 轮</text>
+  <text x="36" y="428" font-size="13" fill="#3A3129">• 单催化测至百轮伴高温衰减；交替门解 toehold 遮蔽</text>
+  <rect x="36" y="442" width="388" height="46" rx="6" fill="#F3EAE0"/>
+  <text x="48" y="462" font-size="13" font-weight="700" fill="#543414">边界：旧输入靠人工抑制链 · 全局复位清除先前响应</text>
+  <text x="48" y="480" font-size="13" fill="#5A4E43">持续学习需选择性复位（如结合 PER 或聚合延伸）</text>
+
+  <!-- Right Panel: Peng Yin DNA-PAINT + SPEAR -->
+  <rect x="466" y="8" width="446" height="504" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="482" y="20" width="222" height="28" rx="5" fill="#1A565E"/>
+  <text x="593" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">02 · 尹鹏 · 体外成像与血检</text>
+  <text x="482" y="72" font-size="18.5" font-weight="700" fill="#1D1916">DNA-PAINT 成像 + SPEAR 校验</text>
+
+  <!-- Sub-box C: Exchange-PAINT & Thermal-plex -->
+  <rect x="482" y="86" width="414" height="202" rx="8" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.5"/>
+  <text x="494" y="109" font-size="14" font-weight="700" fill="#1A565E">C. 瞬时杂交超分辨与热通道（2014 → 2026）</text>
+
+  <rect x="494" y="120" width="112" height="44" rx="5" fill="#E8F1F1" stroke="#1A565E" stroke-width="1.3"/>
+  <text x="550" y="139" text-anchor="middle" font-size="13" font-weight="700" fill="#163E44">抗体+对接链</text>
+  <text x="550" y="157" text-anchor="middle" font-size="13" fill="#4A5A5E">正交 DNA 码</text>
+  <line x1="608" y1="142" x2="626" y2="142" stroke="#1A565E" stroke-width="2" marker-end="url(#arrTeal)"/>
+
+  <rect x="630" y="120" width="120" height="44" rx="5" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.4"/>
+  <text x="690" y="139" text-anchor="middle" font-size="13" font-weight="700" fill="#1D1916">瞬时结合闪烁</text>
+  <text x="690" y="157" text-anchor="middle" font-size="13" fill="#4A5A5E">单激光顺序换</text>
+  <line x1="752" y1="142" x2="770" y2="142" stroke="#1A565E" stroke-width="2" marker-end="url(#arrTeal)"/>
+
+  <rect x="774" y="120" width="110" height="44" rx="5" fill="#1A565E"/>
+  <text x="829" y="139" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">多色超分辨</text>
+  <text x="829" y="157" text-anchor="middle" font-size="13" fill="#D0DFDF">常规镜可用</text>
+
+  <text x="494" y="191" font-size="13" fill="#3A3129">• Exchange-PAINT（2014）：体外 10 色 &lt;10 nm、细胞 3D</text>
+  <text x="494" y="214" font-size="13" fill="#3A3129">• Thermal-plex（2024）：预标记后 &lt;4 min 采 15 重 RNA</text>
+  <rect x="494" y="228" width="390" height="46" rx="6" fill="#E9F0EF"/>
+  <text x="506" y="248" font-size="13" font-weight="700" fill="#163E44">转化：Ultivue FFPE 病理试剂 → 2024.10 并入 Vizgen</text>
+  <text x="506" y="266" font-size="13" fill="#26343C">空间蛋白（InSituPlex）与 MERFISH 转录组平台整合</text>
+
+  <!-- Sub-box D: SPEAR Kinetic Proofreading -->
+  <rect x="482" y="298" width="414" height="202" rx="8" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.6"/>
+  <text x="494" y="321" font-size="14" font-weight="700" fill="#1A565E">D. SPEAR 动力学校对血检（Spear Bio / 2026 预印本）</text>
+
+  <rect x="494" y="332" width="112" height="46" rx="5" fill="#E8F1F1" stroke="#1A565E" stroke-width="1.3"/>
+  <text x="550" y="351" text-anchor="middle" font-size="13" font-weight="700" fill="#163E44">1 µL 免洗混匀</text>
+  <text x="550" y="369" text-anchor="middle" font-size="13" fill="#4A5A5E">双探针结合蛋白</text>
+  <line x1="608" y1="355" x2="626" y2="355" stroke="#1A565E" stroke-width="2" marker-end="url(#arrTeal)"/>
+
+  <rect x="630" y="332" width="124" height="46" rx="5" fill="#1A565E"/>
+  <text x="692" y="351" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">两步不可逆延伸</text>
+  <text x="692" y="369" text-anchor="middle" font-size="13" fill="#D0DFDF">滤除随机碰撞</text>
+  <line x1="756" y1="355" x2="774" y2="355" stroke="#1A565E" stroke-width="2" marker-end="url(#arrTeal)"/>
+
+  <rect x="778" y="332" width="106" height="46" rx="5" fill="#F3EADF" stroke="#1A565E" stroke-width="1.3"/>
+  <text x="831" y="351" text-anchor="middle" font-size="13" font-weight="700" fill="#163E44">常规 qPCR</text>
+  <text x="831" y="369" text-anchor="middle" font-size="13" fill="#5A4E43">&lt;100 分子</text>
+
+  <text x="494" y="405" font-size="13" fill="#3A3129">• 预印本摘要 11 蛋白 &lt;100 分子；4,500 万美元 A 轮</text>
+  <text x="494" y="428" font-size="13" fill="#3A3129">• 公司摘要：MCI/轻度痴呆 n=101，单阈准确率 92.1%</text>
+  <rect x="494" y="442" width="390" height="46" rx="6" fill="#FDECE6"/>
+  <text x="506" y="462" font-size="13" font-weight="700" fill="#8C2F1B">红线：2025.01 宣布获 FDA 突破性认定 ≠ 上市批准</text>
+  <text x="506" y="480" font-size="13" fill="#5A4E43">所查 510(k)/PMA 无记录 · 现售标注 RUO（Bio-Techne 分销）</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <!-- Outer warm paper frame -->
+  <rect x="8" y="8" width="904" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="28" y="42" font-size="22" font-weight="700" fill="#1D1916">血浆蛋白组器官时钟：统一对数风险比 vs. 因果边界</text>
+  <text x="28" y="66" font-size="14.5" fill="#6E6256">Oh et al. (Nat Med 2025, UK Biobank 44,498 人, 最长 17 年随访) · ±1.5 SD 极端组对比正常衰老组</text>
+
+  <!-- TOP HALF: TRUE LOG2(HR) SCALED HORIZONTAL CHART centered at HR=1.0 (x=420, 100px per log2) -->
+  <!-- Wait: let's verify exact math: x(HR) = 450 + 95 * log2(HR)
+       HR=0.44 -> log2=-1.184 -> x = 450 - 112.5 = 337.5
+       HR=0.58 -> log2=-0.786 -> x = 450 - 74.7  = 375.3
+       HR=0.60 -> log2=-0.737 -> x = 450 - 70.0  = 380.0
+       HR=0.50 tick -> x = 355
+       HR=1.00 tick -> x = 450
+       HR=2.00 tick -> x = 545
+       HR=4.00 tick -> x = 640
+       HR=8.00 tick -> x = 735
+       HR=2.3  -> log2=+1.202 -> x = 450 + 114.2 = 564.2
+       HR=4.5  -> log2=+2.170 -> x = 450 + 206.1 = 656.1
+       HR=8.3  -> log2=+3.053 -> x = 450 + 290.0 = 740.0 (label at 748 -> ends ~820, safely inside 892!)
+  -->
+  <rect x="28" y="80" width="864" height="218" rx="8" fill="#FFFDF8" stroke="#D7CBB8" stroke-width="1.6"/>
+  <text x="46" y="106" font-size="16" font-weight="700" fill="#1D1916">全因死亡风险比 HR（对数等比坐标，虚线 HR = 1.0 为正常衰老组参照）</text>
+
+  <!-- Grid lines & axis ticks -->
+  <line x1="355" y1="120" x2="355" y2="266" stroke="#E8DFD0" stroke-width="1"/>
+  <line x1="545" y1="120" x2="545" y2="266" stroke="#E8DFD0" stroke-width="1"/>
+  <line x1="640" y1="120" x2="640" y2="266" stroke="#E8DFD0" stroke-width="1"/>
+  <line x1="735" y1="120" x2="735" y2="266" stroke="#E8DFD0" stroke-width="1"/>
+  <!-- HR=1.0 baseline -->
+  <line x1="450" y1="118" x2="450" y2="268" stroke="#4A4037" stroke-width="2" stroke-dasharray="5 3"/>
+
+  <!-- Row 1: Youthful Brain + Immune (HR 0.44, n=160, 6 deaths) -->
+  <text x="46" y="139" font-size="15" font-weight="700" fill="#1A565E">脑+免疫皆年轻 (n=160)</text>
+  <rect x="338" y="124" width="112" height="19" rx="3" fill="#1A565E"/>
+  <text x="330" y="139" text-anchor="end" font-size="15" font-weight="700" fill="#1A565E">0.44</text>
+
+  <!-- Row 2: Youthful Immune (HR 0.58) -->
+  <text x="46" y="163" font-size="15" fill="#1D1916">仅免疫系统年轻</text>
+  <rect x="375" y="148" width="75" height="19" rx="3" fill="#468189"/>
+  <text x="367" y="163" text-anchor="end" font-size="15" font-weight="700" fill="#1A565E">0.58</text>
+
+  <!-- Row 3: Youthful Brain (HR 0.60) -->
+  <text x="46" y="187" font-size="15" fill="#1D1916">仅大脑年轻</text>
+  <rect x="380" y="172" width="70" height="19" rx="3" fill="#468189"/>
+  <text x="372" y="187" text-anchor="end" font-size="15" font-weight="700" fill="#1A565E">0.60</text>
+
+  <!-- Row 4: 2-4 Aged Organs (HR 2.3) -->
+  <text x="46" y="211" font-size="15" fill="#1D1916">2–4 个老化器官</text>
+  <rect x="450" y="196" width="114" height="19" rx="3" fill="#D07A5B"/>
+  <text x="572" y="211" font-size="15" font-weight="700" fill="#9E3B24">HR 2.3</text>
+
+  <!-- Row 5: 5-7 Aged Organs (HR 4.5) -->
+  <text x="46" y="235" font-size="15" fill="#1D1916">5–7 个老化器官</text>
+  <rect x="450" y="220" width="206" height="19" rx="3" fill="#C15B3E"/>
+  <text x="664" y="235" font-size="15" font-weight="700" fill="#9E3B24">HR 4.5</text>
+
+  <!-- Row 6: 8+ Aged Organs (HR 8.3) -->
+  <text x="46" y="259" font-size="15" font-weight="700" fill="#9E3B24">8 个及以上老化器官</text>
+  <rect x="450" y="244" width="290" height="19" rx="3" fill="#B2472E"/>
+  <text x="748" y="259" font-size="15" font-weight="700" fill="#9E3B24">HR 8.3</text>
+
+  <!-- Axis tick labels -->
+  <text x="355" y="286" text-anchor="middle" font-size="14" fill="#6E6256">0.5</text>
+  <text x="450" y="286" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D1916">1.0 (参照)</text>
+  <text x="545" y="286" text-anchor="middle" font-size="14" fill="#6E6256">2.0</text>
+  <text x="640" y="286" text-anchor="middle" font-size="14" fill="#6E6256">4.0</text>
+  <text x="735" y="286" text-anchor="middle" font-size="14" fill="#6E6256">8.0</text>
+
+  <!-- BOTTOM HALF: Verified Observation vs Unproven Causal / Clinical Utility -->
+  <rect x="28" y="310" width="414" height="134" rx="8" fill="#EEF6F7" stroke="#1A565E" stroke-width="1.8"/>
+  <rect x="28" y="310" width="414" height="34" rx="8" fill="#1A565E"/>
+  <text x="44" y="333" font-size="16" font-weight="700" fill="#FAF7F0">已证实：观察性队列风险预测</text>
+  <text x="44" y="368" font-size="15" fill="#1D1916">• 规模与分辨率扩展：11 器官 → 40+ 细胞类型</text>
+  <text x="44" y="396" font-size="15" fill="#1D1916">• 器官富集蛋白推定映射，预测 15–17 年风险</text>
+  <text x="44" y="424" font-size="15" fill="#1D1916">• 脑老化 AD HR=3.1；脑+免疫年轻独特护寿</text>
+
+  <!-- Gap badge -->
+  <rect x="448" y="354" width="24" height="46" rx="4" fill="#EFE4D1" stroke="#B2472E" stroke-width="1.5"/>
+  <text x="460" y="383" text-anchor="middle" font-size="18" font-weight="700" fill="#B2472E">≠</text>
+
+  <rect x="478" y="310" width="414" height="134" rx="8" fill="#FDF3EF" stroke="#B2472E" stroke-width="1.8"/>
+  <rect x="478" y="310" width="414" height="34" rx="8" fill="#B2472E"/>
+  <text x="494" y="333" font-size="16" font-weight="700" fill="#FAF7F0">待验证：干预因果与临床用途</text>
+  <text x="494" y="368" font-size="15" fill="#1D1916">• 潜在用途（早筛/入组分层）临床增益待前瞻验</text>
+  <text x="494" y="396" font-size="15" fill="#1D1916">• 药物压低时钟能否因果延寿尚无 RCT 证实</text>
+  <text x="494" y="424" font-size="15" fill="#1D1916">• 非脑/免疫极年轻未降死亡；消费盒缺质控</text>
+
+  <!-- Bottom strip -->
+  <rect x="28" y="454" width="864" height="30" rx="6" fill="#EFE4D1"/>
+  <text x="460" y="475" text-anchor="middle" font-size="15" font-weight="700" fill="#3B2E22">核对铁律：蛋白时钟看见「谁先变老」，但替代不了随机对照的生存硬终点。</text>
+</svg>

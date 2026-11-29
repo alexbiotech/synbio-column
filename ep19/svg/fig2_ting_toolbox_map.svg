@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#4A4037"/>
+    </marker>
+    <marker id="arrTeal2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+    <marker id="arrRust2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+  </defs>
+
+  <!-- Top Band: Proximity Labeling Evolution (2013 - 2025) -->
+  <rect x="8" y="8" width="904" height="232" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <rect x="24" y="20" width="268" height="28" rx="5" fill="#7A6B5C"/>
+  <text x="158" y="39" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFDF8">能力轴 ① · 活细胞邻近标记演进</text>
+  <text x="308" y="39" font-size="13.5" fill="#5A4E43">在「标记速度、生物毒性与空间边界」之间做定向进化权衡</text>
+
+  <!-- Card 1: APEX2 (x=22, w=206) -->
+  <rect x="22" y="60" width="206" height="164" rx="8" fill="#FFFFFF" stroke="#D7CBB8" stroke-width="1.5"/>
+  <text x="34" y="84" font-size="15" font-weight="700" fill="#1D1916">APEX / APEX2</text>
+  <text x="34" y="104" font-size="12.5" font-weight="600" fill="#8C5E2A">13 Science · 15 Nat Meth</text>
+  <text x="34" y="130" font-size="12.5" fill="#3F362E">• 速度：约 1 分钟极快快照</text>
+  <text x="34" y="154" font-size="12.5" fill="#3F362E">• 场景：细胞器蛋白/RNA/EM</text>
+  <text x="34" y="178" font-size="12.5" fill="#8C3320">• 代价：须有毒 H₂O₂ 触发</text>
+  <text x="34" y="202" font-size="12.5" fill="#6E6256">活体动物组织应用受限</text>
+
+  <line x1="230" y1="142" x2="243" y2="142" stroke="#7A6B5C" stroke-width="2" marker-end="url(#arrDark)"/>
+
+  <!-- Card 2: TurboID (x=246, w=206) -->
+  <rect x="246" y="60" width="206" height="164" rx="8" fill="#FFFFFF" stroke="#DEC2B5" stroke-width="1.5"/>
+  <text x="258" y="84" font-size="15" font-weight="700" fill="#1D1916">TurboID / miniTurbo</text>
+  <text x="258" y="104" font-size="12.5" font-weight="600" fill="#B2472E">2018 Nat Biotechnol</text>
+  <text x="258" y="130" font-size="12.5" fill="#3F362E">• 细胞标记压至约 10 分钟</text>
+  <text x="258" y="154" font-size="12.5" fill="#3F362E">• 无毒生物素拓展至果蝇/线虫</text>
+  <text x="258" y="178" font-size="12.5" fill="#8C3320">• 代价：全身表达耗竭生物素</text>
+  <text x="258" y="202" font-size="12.5" fill="#6E6256">超时标记会稀释空间精度</text>
+
+  <line x1="454" y1="142" x2="467" y2="142" stroke="#B2472E" stroke-width="2" marker-end="url(#arrRust2)"/>
+
+  <!-- Card 3: LOV-Turbo & TransitID (x=470, w=206) -->
+  <rect x="470" y="60" width="206" height="164" rx="8" fill="#FFFFFF" stroke="#C9BFA8" stroke-width="1.5"/>
+  <text x="482" y="84" font-size="14.5" font-weight="700" fill="#1D1916">LOV-Turbo / TransitID</text>
+  <text x="482" y="104" font-size="12.5" font-weight="600" fill="#8C5E2A">23 Nat Meth · 23 Cell</text>
+  <text x="482" y="130" font-size="12.5" fill="#3F362E">• LOV：蓝光门控压低本底</text>
+  <text x="482" y="154" font-size="12.5" fill="#3F362E">• TransitID：双酶追转运</text>
+  <text x="482" y="178" font-size="12.5" fill="#3F362E">• 覆盖细胞器及巨噬-癌细胞</text>
+  <text x="482" y="202" font-size="12.5" fill="#6E6256">2020 Split-TurboID 标接触点</text>
+
+  <line x1="678" y1="142" x2="691" y2="142" stroke="#1A565E" stroke-width="2" marker-end="url(#arrTeal2)"/>
+
+  <!-- Card 4: LaccID (x=694, w=204) -->
+  <rect x="694" y="60" width="204" height="164" rx="8" fill="#F3F8F8" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="706" y="84" font-size="15" font-weight="700" fill="#142327">LaccID（11 轮进化）</text>
+  <text x="706" y="104" font-size="12.5" font-weight="600" fill="#1A565E">25.08 在线 / 12 卷期 NCB</text>
+  <text x="706" y="130" font-size="12.5" fill="#2A3C40">• 用 O₂ 替代有毒 H₂O₂</text>
+  <text x="706" y="154" font-size="12.5" fill="#2A3C40">• 天然专攻质膜表面与 EM</text>
+  <text x="706" y="178" font-size="12.5" fill="#8C3320">• 代价：活性偏慢需 1–2 h</text>
+  <text x="706" y="202" font-size="12.5" fill="#465760">无法用于还原性胞内区室</text>
+
+  <!-- Bottom Band: Programmable Sensing & Synthetic GPCR (PAGER) -->
+  <rect x="8" y="252" width="904" height="190" rx="12" fill="#FDF8F4" stroke="#DEC2B5" stroke-width="1.8"/>
+  <rect x="24" y="264" width="322" height="28" rx="5" fill="#1A565E"/>
+  <text x="185" y="283" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">能力轴 ② · 分子记录器 → 合成受体 PAGER</text>
+  <text x="360" y="283" font-size="13.5" fill="#4A4037">承接 2017 FLARE/SPARK 双重门控，2025 Nature 单步重构 GPCR</text>
+
+  <!-- Left box: PAGER Input -->
+  <rect x="22" y="304" width="252" height="122" rx="8" fill="#FFFFFF" stroke="#D9A798" stroke-width="1.5"/>
+  <text x="36" y="328" font-size="14" font-weight="700" fill="#B2472E">输入门控：抗原 + 小分子药</text>
+  <text x="36" y="354" font-size="12.5" fill="#3F362E">• GPCR N 端拼纳米抗体+自抑制肽</text>
+  <text x="36" y="378" font-size="12.5" fill="#3F362E">• 可溶或膜表面抗原扯开抑制肽</text>
+  <text x="36" y="402" font-size="12.5" fill="#3F362E">• 换纳米抗体单步适配 &gt;12 种抗原</text>
+
+  <line x1="276" y1="365" x2="294" y2="365" stroke="#B2472E" stroke-width="2.2" marker-end="url(#arrRust2)"/>
+
+  <!-- Middle box: 3 Modular Outputs -->
+  <rect x="297" y="304" width="302" height="122" rx="8" fill="#FFFFFF" stroke="#9EC0C4" stroke-width="1.5"/>
+  <text x="311" y="328" font-size="14" font-weight="700" fill="#1A565E">三路模块化细胞输出</text>
+  <text x="311" y="354" font-size="12.5" fill="#2A3C40">• PAGER-TF：耦合 SPARK 驱动转录</text>
+  <text x="311" y="378" font-size="12.5" fill="#2A3C40">• PAGER-G：内源 G 蛋白（趋化/极化）</text>
+  <text x="311" y="402" font-size="12.5" fill="#2A3C40">• PAGER-FL：耦合 GRAB 实时荧光</text>
+
+  <line x1="601" y1="365" x2="619" y2="365" stroke="#1A565E" stroke-width="2.2" marker-end="url(#arrTeal2)"/>
+
+  <!-- Right box: 2026 Frontier & Open Tool Niche -->
+  <rect x="622" y="304" width="276" height="122" rx="8" fill="#F4EDE0" stroke="#D7CBB8" stroke-width="1.5"/>
+  <text x="636" y="328" font-size="14" font-weight="700" fill="#5A4E43">验证边界与 2026 延伸</text>
+  <text x="636" y="354" font-size="12.5" fill="#3F362E">• 细胞与离体鼠脑片验证，尚无临床</text>
+  <text x="636" y="378" font-size="12.5" fill="#3F362E">• 2026 Science：CB（7 数据集+LplA）</text>
+  <text x="636" y="402" font-size="12.5" fill="#8C3320">• FlexID 预印本（官网列 Nature 待刊）</text>
+
+  <!-- Bottom summary bar -->
+  <rect x="8" y="454" width="904" height="38" rx="8" fill="#231E1A"/>
+  <text x="460" y="478" text-anchor="middle" font-size="13" font-weight="600" fill="#FAF5EB">转化定位：Ting 组借 Addgene 开放分发科研质粒成全行业测绘与传感基建，与 Bertozzi 临床药企路径形成互补</text>
+</svg>

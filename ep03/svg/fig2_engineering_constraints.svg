@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <!-- Top banner: Strictly separate scientific validation systems from commercial status -->
+  <rect x="8" y="8" width="600" height="44" rx="8" fill="#F3EADF" stroke="#D8CBB8" stroke-width="1.5"/>
+  <text x="24" y="36" font-size="14" font-weight="700" fill="#3B3128">科学验证系统：</text>
+  <text x="142" y="36" font-size="13.5" font-weight="600" fill="#4A4037">计算/体外  →  培养细胞系  →  原代细胞  →  小鼠功能验证</text>
+
+  <rect x="620" y="8" width="292" height="44" rx="8" fill="#FDECE6" stroke="#B2472E" stroke-width="1.5"/>
+  <text x="766" y="36" text-anchor="middle" font-size="13.5" font-weight="700" fill="#8C2F1B">独立商业状态：尚无公开临床读数</text>
+
+  <!-- Card 1: Payload & Stoichiometry -->
+  <rect x="8" y="64" width="444" height="216" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="24" y="78" width="224" height="28" rx="5" fill="#B2472E"/>
+  <text x="136" y="97" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">01 · 遗传载荷与化学计量</text>
+
+  <text x="24" y="134" font-size="14" font-weight="700" fill="#1D1916">核心问题：多组件共表达难以控比且推高载荷</text>
+  <text x="24" y="162" font-size="13.5" fill="#4A4037">• Perceptein 最多需共表达 8 种蛋白（培养细胞）</text>
+  <text x="24" y="188" font-size="13.5" fill="#4A4037">• MASS 压至单蛋白；LIDAR 紧凑编码兼容 mRNA</text>
+
+  <rect x="24" y="206" width="412" height="60" rx="8" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.4"/>
+  <text x="38" y="230" font-size="13.5" font-weight="700" fill="#B2472E">各自实证位置：</text>
+  <text x="38" y="254" font-size="13.5" fill="#3A3129">Perceptein / MASS / LIDAR 均止于体外与培养细胞</text>
+
+  <!-- Card 2: Leakage & Trade-off -->
+  <rect x="468" y="64" width="444" height="216" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="484" y="78" width="244" height="28" rx="5" fill="#1A565E"/>
+  <text x="606" y="97" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">02 · 背景泄漏与活性保真权衡</text>
+
+  <text x="484" y="134" font-size="14" font-weight="700" fill="#1D1916">核心问题：关态底噪与识别精度彼此牵制</text>
+  <text x="484" y="162" font-size="13.5" fill="#26343C">• RADAR 无触发背景编辑限制动态范围</text>
+  <text x="484" y="188" font-size="13.5" fill="#26343C">• RADARS 优化激活 277×；2026 精校靠互抑制破局</text>
+
+  <rect x="484" y="206" width="412" height="60" rx="8" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.4"/>
+  <text x="498" y="230" font-size="13.5" font-weight="700" fill="#1A565E">各自实证位置：</text>
+  <text x="498" y="254" font-size="13.5" fill="#26343C">RADAR/RADARS：培养细胞｜2026 精校：计算与理论</text>
+
+  <!-- Card 3: Potential Immunogenicity -->
+  <rect x="8" y="294" width="444" height="216" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="24" y="308" width="234" height="28" rx="5" fill="#8C5624"/>
+  <text x="141" y="327" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">03 · 潜在免疫原性与去免疫</text>
+
+  <text x="24" y="364" font-size="14" font-weight="700" fill="#1D1916">核心问题：病毒酶与人源拼接处皆有潜在表位风险</text>
+  <text x="24" y="392" font-size="13.5" fill="#4A3824">• hDIRECT 换微调人肾素 + 口服阿利吉仑控活</text>
+  <text x="24" y="418" font-size="13.5" fill="#4A3824">• 2025 去免疫流程降低模型预测 MHC-II 呈递风险</text>
+
+  <rect x="24" y="436" width="412" height="60" rx="8" fill="#FFFFFF" stroke="#DFD1BE" stroke-width="1.4"/>
+  <text x="38" y="460" font-size="13.5" font-weight="700" fill="#8C5624">各自实证位置（拆开读）：</text>
+  <text x="38" y="484" font-size="13.5" fill="#3A3129">hDIRECT：小鼠功能抑活｜去免疫：预测+细胞功能</text>
+
+  <!-- Card 4: Cross-system validation & capital cycle -->
+  <rect x="468" y="294" width="444" height="216" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
+  <rect x="484" y="308" width="256" height="28" rx="5" fill="#4A4037"/>
+  <text x="612" y="327" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">04 · 跨体系验证与独立资本周期</text>
+
+  <text x="484" y="364" font-size="14" font-weight="700" fill="#1D1916">核心问题：技术参数与融资周期各自独立</text>
+  <text x="484" y="392" font-size="13.5" fill="#3A3129">• PASTE 不同配置/细胞效率跨度大；Fanzor 0.5–15%</text>
+  <text x="484" y="418" font-size="13.5" fill="#3A3129">• Tome 2024.08 投资遇冷缩编（无技术单因归咎）</text>
+
+  <rect x="484" y="436" width="412" height="60" rx="8" fill="#FFFFFF" stroke="#D8CBB8" stroke-width="1.4"/>
+  <text x="498" y="460" font-size="13.5" font-weight="700" fill="#4A4037">商业动态边界：</text>
+  <text x="498" y="484" font-size="13.5" fill="#3A3129">Radar Tx($13.4M) / Foundry(Pre-Seed) 皆无临床数据</text>
+</svg>

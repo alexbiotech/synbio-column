@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <!-- Outer warm paper frame -->
+  <rect x="8" y="8" width="904" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="28" y="42" font-size="22" font-weight="700" fill="#1D1916">犬类延寿监管路径：FDA XCA 三模块与双盲试验对照</text>
+  <text x="28" y="66" font-size="14.5" fill="#6E6256">截至 2026-11-28 核验：计时自首次附条件批准起算，商业与学术双线均须过双盲终点</text>
+
+  <!-- SECTION 1: FDA CVM XCA 3 Technical Sections + 4.5yr / 5yr statutory clock -->
+  <rect x="28" y="80" width="864" height="154" rx="8" fill="#FFFDF8" stroke="#8C5E2A" stroke-width="1.6"/>
+  <text x="46" y="106" font-size="16" font-weight="700" fill="#6E491F">FDA 兽药扩大附条件批准（XCA）三模块 · LOY-002 公开进度</text>
+
+  <!-- Box 1: RXE -->
+  <rect x="44" y="120" width="176" height="100" rx="7" fill="#EEF6F7" stroke="#1A565E" stroke-width="1.8"/>
+  <rect x="54" y="128" width="144" height="24" rx="4" fill="#1A565E"/>
+  <text x="126" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#FAF7F0">已通过 2025.02</text>
+  <text x="54" y="176" font-size="16" font-weight="700" fill="#1D1916">RXE 疗效预期</text>
+  <text x="54" y="202" font-size="14.5" fill="#3B3128">合理预期 ≠ 实质证据</text>
+
+  <text x="231" y="174" text-anchor="middle" font-size="18" font-weight="700" fill="#6E6256">+</text>
+
+  <!-- Box 2: TAS -->
+  <rect x="242" y="120" width="176" height="100" rx="7" fill="#EEF6F7" stroke="#1A565E" stroke-width="1.8"/>
+  <rect x="252" y="128" width="144" height="24" rx="4" fill="#1A565E"/>
+  <text x="324" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#FAF7F0">已通过 2026.01</text>
+  <text x="252" y="176" font-size="16" font-weight="700" fill="#1D1916">TAS 动物安全</text>
+  <text x="252" y="202" font-size="14.5" fill="#3B3128">与完全批准同严</text>
+
+  <text x="429" y="174" text-anchor="middle" font-size="18" font-weight="700" fill="#6E6256">+</text>
+
+  <!-- Box 3: CMC -->
+  <rect x="440" y="120" width="178" height="100" rx="7" fill="#FDF3EF" stroke="#B2472E" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <rect x="450" y="128" width="148" height="24" rx="4" fill="#B2472E"/>
+  <text x="524" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#FAF7F0">公开进度待确认</text>
+  <text x="450" y="176" font-size="16" font-weight="700" fill="#1D1916">CMC 生产质控</text>
+  <text x="450" y="202" font-size="14.5" fill="#3B3128">未获批 · 不可开方</text>
+
+  <line x1="622" y1="170" x2="642" y2="170" stroke="#8C5E2A" stroke-width="2.2"/>
+  <polygon points="642,164 653,170 642,176" fill="#8C5E2A"/>
+
+  <!-- Box 4: 4.5yr / 5yr statutory clock -->
+  <rect x="656" y="120" width="222" height="100" rx="7" fill="#F6F1E6" stroke="#8C5E2A" stroke-width="1.8"/>
+  <text x="668" y="146" font-size="15.5" font-weight="700" fill="#6E491F">附条件资格（最长 5 年）</text>
+  <text x="668" y="172" font-size="14.5" fill="#1D1916">4.5 年内交全套实质证据</text>
+  <text x="668" y="196" font-size="14.5" font-weight="700" fill="#B2472E">逾期即停 · 5 年未转停售</text>
+
+  <!-- SECTION 2: Commercial STAY vs Academic TRIAD -->
+  <!-- Row A: Loyal STAY -->
+  <rect x="28" y="246" width="864" height="94" rx="8" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.8"/>
+  <rect x="40" y="258" width="142" height="70" rx="6" fill="#1A565E"/>
+  <text x="111" y="286" text-anchor="middle" font-size="16" font-weight="700" fill="#FAF7F0">商业药证路径</text>
+  <text x="111" y="312" text-anchor="middle" font-size="14.5" fill="#D4ECEF">Loyal · STAY</text>
+
+  <text x="198" y="280" font-size="16" font-weight="700" fill="#1D1916">LOY-002：1,300 只老年犬（≥10 岁/≥14 磅）双盲对照</text>
+  <text x="198" y="306" font-size="14.5" fill="#3B3128">2025.07 完成 70+ 诊所入组 · 2026.02 融 1 亿美元 C 轮（累融超 2.5 亿）</text>
+  <text x="198" y="330" font-size="14.5" fill="#9E3B24">硬边界：分子实体未公开；STAY 双盲生存结果尚未揭盲发表</text>
+
+  <!-- Row B: DAP TRIAD -->
+  <rect x="28" y="350" width="864" height="94" rx="8" fill="#FFFDF8" stroke="#8C5E2A" stroke-width="1.8"/>
+  <rect x="40" y="362" width="142" height="70" rx="6" fill="#8C5E2A"/>
+  <text x="111" y="390" text-anchor="middle" font-size="16" font-weight="700" fill="#FAF7F0">学术开放路径</text>
+  <text x="111" y="416" text-anchor="middle" font-size="14.5" fill="#F3E5D3">DAP · TRIAD</text>
+
+  <text x="198" y="384" font-size="16" font-weight="700" fill="#1D1916">雷帕霉素：目标招募 580 只健康中年犬（每周 0.15 mg/kg）</text>
+  <text x="198" y="410" font-size="14.5" fill="#3B3128">服药 1 年 + 随访 2 年，主终点为生存时间；获 NIA 多年度资助约 700 万美元</text>
+  <text x="198" y="434" font-size="14.5" fill="#9E3B24">人体对照：2026.04 RAPA-EX-01（40 人 13 周）主要终点未见额外获益</text>
+
+  <!-- Bottom strip -->
+  <rect x="28" y="454" width="864" height="30" rx="6" fill="#EFE4D1"/>
+  <text x="460" y="475" text-anchor="middle" font-size="15" font-weight="700" fill="#3B2E22">核心分界：RXE + TAS 是前置审查节点，STAY 与 TRIAD 的双盲终点才是试金石。</text>
+</svg>

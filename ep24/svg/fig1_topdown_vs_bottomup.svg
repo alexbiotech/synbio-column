@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B2472E"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1A565E"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2F7D4E"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Top-down Minimal Cell -->
+  <rect x="8" y="8" width="442" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="26" y="42" font-size="20.5" font-weight="700" fill="#1D1916">自上而下做减法 · Top-down</text>
+  <text x="26" y="65" font-size="13.5" fill="#6E6256">JCVI-syn3.0（Science 2016）→ syn3A（Cell 2021）</text>
+
+  <!-- Start genome -->
+  <rect x="26" y="82" width="406" height="62" rx="8" fill="#FFFDF8" stroke="#C5B090" stroke-width="1.6"/>
+  <text x="229" y="108" text-anchor="middle" font-size="15.5" font-weight="700" fill="#3B3128">合成基因组细菌：M. mycoides JCVI-syn1.0</text>
+  <text x="229" y="131" text-anchor="middle" font-size="13.5" fill="#6E6256">1,079 kb 基因组 · 保留现成代谢/膜/核糖体</text>
+
+  <line x1="229" y1="146" x2="229" y2="174" stroke="#B2472E" stroke-width="2.4" marker-end="url(#arrRed)"/>
+  <text x="242" y="165" font-size="13" font-weight="600" fill="#B2472E">三轮试错（保留准必需基因）</text>
+
+  <!-- JCVI-syn3.0 box -->
+  <rect x="26" y="180" width="406" height="106" rx="8" fill="#FDF3EF" stroke="#B2472E" stroke-width="2"/>
+  <text x="42" y="206" font-size="15.5" font-weight="700" fill="#B2472E">JCVI-syn3.0：531 kb · 473 基因（含准必需）</text>
+  <rect x="42" y="218" width="180" height="54" rx="6" fill="#FFFFFF" stroke="#D59A8B" stroke-width="1.3"/>
+  <text x="132" y="241" text-anchor="middle" font-size="18" font-weight="700" fill="#3B3128">324 基因</text>
+  <text x="132" y="262" text-anchor="middle" font-size="13" fill="#6E6256">当时已注释功能</text>
+  <rect x="236" y="218" width="180" height="54" rx="6" fill="#FCE6DF" stroke="#B2472E" stroke-width="1.5"/>
+  <text x="326" y="241" text-anchor="middle" font-size="18" font-weight="700" fill="#B2472E">149 基因</text>
+  <text x="326" y="262" text-anchor="middle" font-size="13" fill="#8F3722">2016 注释功能未知</text>
+
+  <line x1="229" y1="288" x2="229" y2="314" stroke="#B2472E" stroke-width="2.4" marker-end="url(#arrRed)"/>
+
+  <!-- JCVI-syn3A / +126 box -->
+  <rect x="26" y="320" width="406" height="72" rx="8" fill="#FFFFFF" stroke="#E2D9C9" stroke-width="1.5"/>
+  <text x="42" y="345" font-size="14.5" font-weight="700" fill="#1D1916">Cell 2021：syn3A（+19）与 syn3.0+126（+7）</text>
+  <text x="42" y="367" font-size="13" fill="#3B3128">syn3.0 背景下共加 7 基因恢复正常分裂形态：</text>
+  <text x="42" y="385" font-size="13" fill="#B2472E" font-weight="600">ftsZ、sepF、1 水解酶 + 4 个未知膜蛋白（受背景制约）</text>
+
+  <!-- Left boundary -->
+  <rect x="26" y="404" width="406" height="72" rx="8" fill="#F5E9DC" stroke="#D7B89C" stroke-width="1.4"/>
+  <text x="42" y="429" font-size="14.5" font-weight="700" fill="#8F3722">核心局限：仍依托自然进化留下的黑箱</text>
+  <text x="42" y="451" font-size="13.5" fill="#3B3128">虽能自主传代，但 2016 年注释中仍有 149 基因</text>
+  <text x="42" y="469" font-size="13.5" fill="#3B3128">功能未知，难以独立界定最小生命的充分条件。</text>
+
+  <!-- Right Panel: Bottom-up Synthetic Cell -->
+  <rect x="470" y="8" width="442" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
+  <text x="488" y="42" font-size="20.5" font-weight="700" fill="#1D1916">自下而上从零拼装 · Bottom-up</text>
+  <text x="488" y="65" font-size="13.5" fill="#6E6256">Schwille（MPIB）× Dekker（TU Delft）</text>
+
+  <!-- Non-living inputs -->
+  <rect x="488" y="82" width="406" height="62" rx="8" fill="#EEF6F7" stroke="#1A565E" stroke-width="1.6"/>
+  <text x="691" y="108" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1A565E">采用明确组分（弃用现成活菌底盘）</text>
+  <text x="691" y="131" text-anchor="middle" font-size="13" fill="#2E3A3C">磷脂膜（GUV）+ DNA + PURE 体系 + 纯化蛋白</text>
+
+  <line x1="590" y1="146" x2="590" y2="174" stroke="#1A565E" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+  <line x1="792" y1="146" x2="792" y2="174" stroke="#2F7D4E" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+
+  <!-- Two parallel tracks -->
+  <rect x="488" y="180" width="196" height="212" rx="8" fill="#FFFDF8" stroke="#1A565E" stroke-width="1.8"/>
+  <text x="586" y="206" text-anchor="middle" font-size="15" font-weight="700" fill="#1A565E">Schwille 团队</text>
+  <text x="500" y="232" font-size="13" fill="#3B3128">• 2008 MinDE 膜行波</text>
+  <text x="500" y="255" font-size="13" fill="#3B3128">• 2022 PURE 表达5组分</text>
+  <text x="500" y="279" font-size="13" fill="#1A565E" font-weight="600">• 2026.03 cytoFtsN</text>
+  <text x="508" y="298" font-size="12.5" fill="#4A4037">嵌合体收缩至近乎分裂</text>
+  <text x="500" y="324" font-size="13" fill="#1A565E" font-weight="600">• 2026.08 PUREdrop</text>
+  <text x="508" y="343" font-size="12.5" fill="#4A4037">油包水液滴 96 孔板</text>
+  <text x="508" y="362" font-size="12.5" fill="#4A4037">筛设计蛋白涌现功能</text>
+
+  <rect x="698" y="180" width="196" height="212" rx="8" fill="#FFFDF8" stroke="#2F7D4E" stroke-width="1.8"/>
+  <text x="796" y="206" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7D4E">Dekker 团队</text>
+  <text x="710" y="232" font-size="13" fill="#3B3128">• 2016/18 OLA 脂质体</text>
+  <text x="710" y="255" font-size="13" fill="#3B3128">• 2018 condensin 挤环</text>
+  <text x="710" y="279" font-size="13" fill="#2F7D4E" font-weight="600">• 2024 Dynamin A</text>
+  <text x="718" y="298" font-size="12.5" fill="#4A4037">剪断外塑哑铃膜颈</text>
+  <text x="710" y="324" font-size="13" fill="#2F7D4E" font-weight="600">• 2026.08 脂质翻转</text>
+  <text x="718" y="343" font-size="12.5" fill="#4A4037">促对称芽(光照剪断)</text>
+  <text x="710" y="370" font-size="13" fill="#8C5E2A" font-weight="600">• EVOLF 近 4,000 万欧</text>
+
+  <!-- Right boundary -->
+  <rect x="488" y="404" width="406" height="72" rx="8" fill="#E9F2F3" stroke="#9EC2C7" stroke-width="1.4"/>
+  <text x="504" y="429" font-size="14.5" font-weight="700" fill="#1A565E">当前边界（截至 2026 年 11 月 28 日）</text>
+  <text x="504" y="451" font-size="13" fill="#2E3A3C">单模块与局部共存均已演示，尚无体系免逐代补大分子</text>
+  <text x="504" y="469" font-size="13" fill="#8F3722" font-weight="600">机器或外部切割即持续完成组分更新与多代分裂。</text>
+</svg>
