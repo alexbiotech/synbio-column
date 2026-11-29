@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
   <rect x="8" y="8" width="904" height="484" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
-  <text x="30" y="50" font-size="24" font-weight="700" fill="#1D1916">证据台阶与场景门槛：三组实验站在不同起跑线上</text>
+  <text x="30" y="50" font-size="24" font-weight="700" fill="#1D1916">三组实验的证据层级与工程限制</text>
   <text x="30" y="78" font-size="16" fill="#6E6256">按“培养细胞 / 动物模型 / 人体观察”分栏，再对应各自真实工程约束</text>
 
   <!-- Row 1: Saito -->
@@ -28,5 +28,5 @@
   <text x="125" y="440" text-anchor="middle" font-size="14.5" fill="#6E4A24">环状引导 RNA</text>
   <text x="228" y="398" font-size="16.5" font-weight="700" fill="#1D1916">证据：LEAPER 3.0 细胞/生化 + LE051 猴 ≥1.5 年 &amp; 3 例无对照观察</text>
   <text x="228" y="428" font-size="15.5" fill="#3A3129">门槛：全身 AAV 受衣壳预存免疫与重复给药限制，且待大队列对照</text>
-  <text x="228" y="454" font-size="15.5" fill="#3A3129">验证疗效；AAV 载体工艺与体外合成环状 RNA 纯化分属不同 CMC 账本。</text>
+  <text x="228" y="454" font-size="15.5" fill="#3A3129">验证疗效；AAV 载体工艺与体外合成环状 RNA 纯化分属不同 CMC 体系。</text>
 </svg>

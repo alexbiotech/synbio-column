@@ -42,7 +42,7 @@
   <text x="154" y="251" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8C2F1B">+ 第三条 leak-canceller 抑漏 RNA</text>
 
   <line x1="154" y1="264" x2="154" y2="286" stroke="#B2472E" stroke-width="2.2" marker-end="url(#arrRed)"/>
-  <text x="220" y="281" font-size="12.5" font-weight="600" fill="#B2472E">反式剪接拼装</text>
+  <text x="208" y="281" font-size="12.5" font-weight="600" fill="#B2472E">反式剪接拼装</text>
   <text x="154" y="311" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1916">完整活性蛋白（开/关 &gt;25×）</text>
 
   <!-- Hybrid switch box -->

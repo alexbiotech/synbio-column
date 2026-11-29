@@ -11,37 +11,37 @@
     </marker>
   </defs>
 
-  <!-- Left Panel: Three Hard Engineering Walls -->
+  <!-- Left Panel: Three Core Bottlenecks -->
   <rect x="8" y="8" width="438" height="504" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
   <rect x="24" y="22" width="214" height="28" rx="5" fill="#B2472E"/>
-  <text x="131" y="42" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">01 · 活细胞疗法的三道硬墙</text>
+  <text x="131" y="42" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF8">01 · 活细胞疗法的三个瓶颈</text>
   <text x="24" y="76" font-size="19" font-weight="700" fill="#1D1916">走出培养皿后的工程现实</text>
 
-  <!-- Context analogy strip -->
+  <!-- Context summary strip -->
   <rect x="24" y="92" width="406" height="58" rx="8" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.4"/>
-  <text x="38" y="116" font-size="13.5" font-weight="700" fill="#543414">传统工程细胞 = 隔着毛玻璃的密室药房</text>
-  <text x="38" y="138" font-size="12.5" fill="#5A4E43">下单慢、门缝漏药，植入久了屋外还糊满纤维瘢痕</text>
+  <text x="38" y="116" font-size="13.5" font-weight="700" fill="#543414">从培养皿进入体内，活细胞受限于三个环节</text>
+  <text x="38" y="138" font-size="12.5" fill="#5A4E43">转录响应慢、关态有泄漏，微囊植入还面临异物纤维化</text>
 
-  <!-- Wall 1: Slow -->
+  <!-- Bottleneck 1: Slow -->
   <rect x="24" y="166" width="406" height="98" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.6"/>
   <rect x="36" y="180" width="94" height="24" rx="4" fill="#FDECE6"/>
-  <text x="83" y="197" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">硬墙 ① 慢</text>
+  <text x="83" y="197" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">瓶颈 ① 慢</text>
   <text x="142" y="197" font-size="14.5" font-weight="700" fill="#1D1916">转录–翻译流水线耗时数小时</text>
   <text x="36" y="225" font-size="13" fill="#3A3129">• 激活启动子 → mRNA → 翻译折叠 → 胞外分泌</text>
   <text x="36" y="249" font-size="12.5" fill="#6E6256">• 难追餐后半小时血糖飙升、急性血栓或突发剧痛</text>
 
-  <!-- Wall 2: Leaky -->
+  <!-- Bottleneck 2: Leaky -->
   <rect x="24" y="280" width="406" height="98" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.6"/>
   <rect x="36" y="294" width="94" height="24" rx="4" fill="#FDECE6"/>
-  <text x="83" y="311" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">硬墙 ② 漏</text>
+  <text x="83" y="311" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">瓶颈 ② 漏</text>
   <text x="142" y="311" font-size="14.5" font-weight="700" fill="#1D1916">启动子关态存在本底泄漏</text>
   <text x="36" y="339" font-size="13" fill="#3A3129">• 换作溶瘤病毒 E1A、溶栓酶或镇痛肽即变全身毒性</text>
   <text x="36" y="363" font-size="12.5" fill="#6E6256">• 单层启动子漏水易被病毒复制指数级放大</text>
 
-  <!-- Wall 3: Hard to Deliver -->
+  <!-- Bottleneck 3: Hard to Deliver -->
   <rect x="24" y="394" width="406" height="104" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.6"/>
   <rect x="36" y="408" width="110" height="24" rx="4" fill="#FDECE6"/>
-  <text x="91" y="425" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">硬墙 ③ 难递送</text>
+  <text x="91" y="425" text-anchor="middle" font-size="13" font-weight="700" fill="#B2472E">瓶颈 ③ 难递送</text>
   <text x="158" y="425" font-size="14.5" font-weight="700" fill="#1D1916">微囊纤维化与病毒载体瓶颈</text>
   <text x="36" y="453" font-size="13" fill="#3A3129">• 藻酸盐微囊易引巨噬细胞纤维包被（Vegas 2016）</text>
   <text x="36" y="478" font-size="12.5" fill="#6E6256">• 病毒面临包装上限、人群预存中和抗体与重复给药限制</text>

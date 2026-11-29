@@ -64,7 +64,7 @@
   <text x="104" y="337" text-anchor="middle" font-size="13.5" font-weight="700" fill="#B2472E">2012.11</text>
   <text x="104" y="378" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1916">eLife 发现 NTCP</text>
   <text x="104" y="400" text-anchor="middle" font-size="13" fill="#6E6256">破四十余年受体悬案</text>
-  <text x="104" y="420" text-anchor="middle" font-size="13" fill="#6E6256">五年静默攻关终破题</text>
+  <text x="104" y="420" text-anchor="middle" font-size="13" fill="#6E6256">五年攻关锁定受体</text>
 
   <!-- Node B2: 2015 -->
   <circle cx="282" cy="352" r="8" fill="#B2472E"/>
@@ -96,5 +96,5 @@
 
   <!-- Bottom strip -->
   <rect x="28" y="454" width="864" height="30" rx="6" fill="#EFE4D1"/>
-  <text x="460" y="475" text-anchor="middle" font-size="14" font-weight="700" fill="#3B2E22">周期启示：2012 受体发现至 2026 首药附条件获批历时约十三年，确证试验与支付落地仍是后续考卷。</text>
+  <text x="460" y="475" text-anchor="middle" font-size="14" font-weight="700" fill="#3B2E22">时间跨度：2012 发现受体至 2026 附条件获批历时约十三年，确证试验与医保支付仍在推进。</text>
 </svg>

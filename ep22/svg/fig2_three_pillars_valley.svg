@@ -7,7 +7,7 @@
 
   <!-- Top Header -->
   <rect x="64" y="8" width="792" height="50" rx="10" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.8"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1916">三位学者分工脉络（2008 → 2026）与转化「死亡谷」四道考题</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1916">三位学者分工脉络（2008 → 2026）与转化「死亡谷」四个限制</text>
   <text x="460" y="49" text-anchor="middle" font-size="13.5" fill="#5A4E43">科研与制度底座之外，工业落地仍须逐项通过中试、工具、准入与资金检验</text>
 
   <!-- Column 1: Guoping Zhao -->
@@ -53,13 +53,13 @@
 
   <!-- Bottom Valley of Death 4-Card Ledger -->
   <rect x="8" y="332" width="904" height="180" rx="12" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.8"/>
-  <text x="24" y="358" font-size="15" font-weight="700" fill="#1D1916">跨越转化「死亡谷」的四道现实考题</text>
+  <text x="24" y="358" font-size="15" font-weight="700" fill="#1D1916">跨越转化「死亡谷」的四个具体限制</text>
 
   <!-- Ledger Card 1 -->
   <rect x="22" y="372" width="208" height="126" rx="8" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.5"/>
   <text x="34" y="397" font-size="14" font-weight="700" fill="#8C2F1B">① 中试放大与订单</text>
   <text x="34" y="423" font-size="13" fill="#3A3129">摇瓶到千升级发酵罐，</text>
-  <text x="34" y="445" font-size="13" fill="#3A3129">传质与纯化改写成本账</text>
+  <text x="34" y="445" font-size="13" fill="#3A3129">传质与纯化改变生产成本</text>
   <text x="34" y="472" font-size="13" fill="#8C2F1B">扩产须按品种验真订单</text>
 
   <!-- Ledger Card 2 -->

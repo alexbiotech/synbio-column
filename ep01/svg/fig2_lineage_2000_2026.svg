@@ -46,7 +46,7 @@
   <!-- Bottom Section: Elowitz -->
   <rect x="8" y="278" width="904" height="214" rx="12" fill="#F4F8F8" stroke="#BED3D5" stroke-width="1.6"/>
   <rect x="24" y="292" width="166" height="30" rx="5" fill="#1A565E"/>
-  <text x="107" y="313" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">Elowitz 原理深潜线</text>
+  <text x="107" y="313" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">Elowitz 机制与计算线</text>
   <text x="206" y="313" font-size="16" font-weight="600" fill="#1E4B52">从不准的振荡出发，走向基因噪声、蛋白计算与活体旁分泌</text>
 
   <rect x="24" y="336" width="194" height="140" rx="8" fill="#FFFFFF" stroke="#1A565E" stroke-width="1.8"/>

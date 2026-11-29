@@ -112,7 +112,7 @@
   <text x="652" y="330" font-size="13.5" fill="#3B4D54">• 全 12 种互换 + 定向小插删</text>
   <text x="652" y="352" font-size="13.5" fill="#3B4D54">• 理论覆盖 ClinVar 约 89%</text>
   <line x1="652" y1="366" x2="882" y2="366" stroke="#DCE8E9" stroke-width="1.2"/>
-  <text x="652" y="392" font-size="14.5" font-weight="700" fill="#1A565E">工程账单</text>
+  <text x="652" y="392" font-size="14.5" font-weight="700" fill="#1A565E">核心代价</text>
   <text x="652" y="416" font-size="13.5" fill="#3B4D54">• 编码超单 AAV 约 4.7 kb 上限</text>
   <text x="652" y="440" font-size="13.5" fill="#3B4D54">• 受 3' 降解与细胞 MMR 拮抗</text>
   <text x="652" y="464" font-size="13" fill="#52656D">• PE3 双切口仍可能伴生 indel</text>

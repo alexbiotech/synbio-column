@@ -14,11 +14,11 @@
 
   <text x="24" y="134" font-size="14" font-weight="700" fill="#1D1916">核心问题：多组件共表达难以控比且推高载荷</text>
   <text x="24" y="162" font-size="13.5" fill="#4A4037">• Perceptein 最多需共表达 8 种蛋白（培养细胞）</text>
-  <text x="24" y="188" font-size="13.5" fill="#4A4037">• MASS 压至单蛋白；LIDAR 紧凑编码兼容 mRNA</text>
+  <text x="24" y="188" font-size="13.5" fill="#4A4037">• 单蛋白多价感知配 MASS 模拟；LIDAR 兼容 mRNA</text>
 
   <rect x="24" y="206" width="412" height="60" rx="8" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.4"/>
   <text x="38" y="230" font-size="13.5" font-weight="700" fill="#B2472E">各自实证位置：</text>
-  <text x="38" y="254" font-size="13.5" fill="#3A3129">Perceptein / MASS / LIDAR 均止于体外与培养细胞</text>
+  <text x="38" y="254" font-size="13.5" fill="#3A3129">Perceptein / 多价感知 / LIDAR 均止于体外与培养细胞</text>
 
   <!-- Card 2: Leakage & Trade-off -->
   <rect x="468" y="64" width="444" height="216" rx="12" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.8"/>
@@ -27,7 +27,7 @@
 
   <text x="484" y="134" font-size="14" font-weight="700" fill="#1D1916">核心问题：关态底噪与识别精度彼此牵制</text>
   <text x="484" y="162" font-size="13.5" fill="#26343C">• RADAR 无触发背景编辑限制动态范围</text>
-  <text x="484" y="188" font-size="13.5" fill="#26343C">• RADARS 优化激活 277×；2026 精校靠互抑制破局</text>
+  <text x="484" y="188" font-size="13.5" fill="#26343C">• RADARS 优化激活 277×；2026 精校靠互抑制突破</text>
 
   <rect x="484" y="206" width="412" height="60" rx="8" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.4"/>
   <text x="498" y="230" font-size="13.5" font-weight="700" fill="#1A565E">各自实证位置：</text>

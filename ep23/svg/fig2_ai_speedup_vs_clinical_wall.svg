@@ -96,5 +96,5 @@
 
   <!-- Bottom strip -->
   <rect x="28" y="454" width="864" height="28" rx="6" fill="#EFE4D1"/>
-  <text x="460" y="473" text-anchor="middle" font-size="14" font-weight="700" fill="#3B2E22">结构类比：AI 大幅加速了「画图与风洞」，但潜艇下海后的深海暗流仍须靠临床实测验真。</text>
+  <text x="460" y="473" text-anchor="middle" font-size="14" font-weight="700" fill="#3B2E22">边界对照：AI 显著加快了分子设计与体外优化，但人体疗效、毒性与多期对照仍须靠临床实测。</text>
 </svg>

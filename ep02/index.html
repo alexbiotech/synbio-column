@@ -7,12 +7,12 @@
   <meta name="theme-color" content="#fafafa">
   <title>EP02 · 造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 · 合成生物学前沿人物专栏</title>
   <meta name="description" content="从物理能量函数 Top7 到 2026 年开源模型，
-看 IPD 走过三代计算范式与临床转化账本。">
+梳理 IPD 的三代方法演进与真实转化进度。">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Hui Ning">
   <meta property="og:title" content="EP02 · 造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 · 合成生物学前沿人物专栏">
   <meta property="og:description" content="从物理能量函数 Top7 到 2026 年开源模型，
-看 IPD 走过三代计算范式与临床转化账本。">
+梳理 IPD 的三代方法演进与真实转化进度。">
   <meta property="og:url" content="https://alexbiotech.github.io/synbio-column/ep02/">
   <meta property="og:image" content="https://alexbiotech.github.io/synbio-column/ep02/cards/01.webp">
   <link rel="canonical" href="https://alexbiotech.github.io/synbio-column/ep02/">
@@ -35,7 +35,7 @@
         <p class="ep-meta">第一季 · EP02 · 蛋白设计宗师</p>
         <h1>造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」</h1>
         <p class="ep-subtitle">从物理能量函数 Top7 到 2026 年开源模型，
-看 IPD 走过三代计算范式与临床转化账本。</p>
+梳理 IPD 的三代方法演进与真实转化进度。</p>
         <ul class="ep-people"><li><strong>David Baker</strong>：华盛顿大学教授 · IPD 主任 · HHMI 研究员 · 2024 诺贝尔化学奖得主之一</li><li><strong>IPD 开源协作生态</strong>：Rosetta Commons → RFdiffusion / RFD3 → 2026 与 NVIDIA 联合开源 RFD4-Proteina</li></ul>
         <nav class="topic-jumps" aria-label="本篇导航"><a href="#article">深度长文</a><a href="#cards">10 张图卡</a><a href="#references">参考资料</a></nav>
       </header>
@@ -52,15 +52,15 @@
       </section>
       <article class="ep-article" id="article">
 <p>2024 年 10 月 9 日，诺贝尔化学奖一分为二：一半授予华盛顿大学教授、蛋白质设计研究所（IPD）主任、霍华德·休斯医学研究所（HHMI）研究员 David Baker，表彰「计算蛋白质设计」；另一半授予 Google DeepMind 的 Demis Hassabis 与 John M. Jumper，表彰「蛋白质结构预测」。</p>
-<p>两半奖金对应相反命题。结构预测面对自然界演化数十亿年的序列，判断其三维形状；从头设计（<em>de novo</em> protein design）则反向出题——给定自然界未曾演化过的形状或功能，反推全新序列使其稳定折叠。</p>
+<p>两半奖金对应相反命题。结构预测面对自然界演化数十亿年的序列，判断其三维形状；从头设计（<em>de novo</em> protein design）方向正好相反：先指定自然界未曾演化过的形状或功能，再反推全新序列使其稳定折叠。</p>
 <p>赴斯德哥尔摩领奖时，Baker 带着约 200 名实验室成员与校友。在 <em>Nobel Prize Conversations</em> 中，他把西雅图这套体系比作「共同大脑（communal brain）」：「如果把每位研究者想象成共同大脑里的一个神经元，大家管我叫『连接机器』（connection machine）。」</p>
-<p>截至 2026 年 11 月，IPD 刚交出新答卷：10 月 15 日在线先行、11 月 26 日刊于 <em>Science</em> 的自由原子扩散模型 <strong>RFdiffusion3（RFD3）</strong>；10 月 21 日，IPD 与 NVIDIA 以 BSD-3 开源 <strong>RFD4-Proteina</strong>（11 月 15 日登 bioRxiv）。从 2003 年物理能量函数走到 2026 年潜在推理模型，Baker 团队跨过三代范式，产业账本也冷暖并存。</p>
+<p>截至 2026 年 11 月，IPD 刚发布了两代新模型：10 月 15 日在线先行、11 月 26 日刊于 <em>Science</em> 的自由原子扩散模型 <strong>RFdiffusion3（RFD3）</strong>；10 月 21 日，IPD 与 NVIDIA 以 BSD-3 开源 <strong>RFD4-Proteina</strong>（11 月 15 日登 bioRxiv）。从 2003 年的物理能量函数走到 2026 年的潜在推理模型，Baker 团队先后换过三代计算方法，衍生项目的临床与商业结果则有成有败。</p>
 <hr />
-<h2>一、哲学本科生与第一道墙：为什么能折叠还不够？</h2>
+<h2>一、哲学本科生入场：能稳定折叠，为什么还不够？</h2>
 <p>1962 年生于西雅图的 Baker，在哈佛本科早年主修哲学与社会研究，大四修读发育生物学后转向生科（1984 毕业）；1989 年在加州大学伯克利分校师从 Randy Schekman（2013 诺贝尔生理学或医学奖得主）获生物化学博士；赴 UCSF 随 David Agard 做博后，1993 年入职华盛顿大学。</p>
 <p>1990 年代末，蛋白工程多在天然骨架上做定点突变或定向进化。从零造出非天然折叠卡在两关：100 残基链有 20<sup>100</sup> 种序列，无法穷举；氢键、疏水堆积与范德华力相互牵制，物理力场算偏一点就会沉淀。</p>
 <p>第一代解法是将物理与统计势能软件 <strong>Rosetta</strong> 逆向运转。2003 年 11 月 21 日，Brian Kuhlman 与 Baker 等 6 人在 <em>Science</em> 发表 <strong>Top7</strong>：交替迭代序列设计与结构预测，压低竞争错误折叠。合成的 93 残基 α/β 蛋白高度稳定，晶体结构与设计模型的<strong>主链原子均方根偏差（RMSD）为 1.17 埃（约 1.2 Å）</strong>。</p>
-<p>Top7 走出天然折叠版图，功能设计却暴露第一道鸿沟：<strong>能稳定折叠，远不等于有催化或结合功能</strong>。Top7 只是静态积木。2008 年 5 月，Daniela Röthlisberger、Kendall N. Houk、Dan S. Tawfik 与 Baker 等 14 人在 <em>Nature</em> 发表首批计算设计 <strong>Kemp 消除反应</strong>人工酶。与 Top7 不同，该工作在 <strong>17 种天然骨架</strong>中重设计催化位点，实测 <strong>59 个设计</strong>、检出 <strong>8 个</strong>活性酶。初版相对无酶反应的速率加速（<em>k</em><sub>cat</sub>/<em>k</em><sub>uncat</sub>）最高达 10<sup>5</sup> 倍，绝对催化效率偏低；<strong>KE07</strong> 须接体外定向进化，把 <em>k</em><sub>cat</sub>/<em>K</em><sub>m</sub> 提逾 <strong>200 倍</strong>（约 212 倍）才达约 <strong>2,600 M<sup>&minus;1</sup>s<sup>&minus;1</sup></strong>。结合剂设计也受限于物理力场对界面水分子与侧链微扰的敏感，常须筛数万候选。</p>
+<p>Top7 验证了非天然折叠可以人工造出，但一进入功能设计，限制就暴露出来：<strong>能稳定折叠，远不等于有催化或结合功能</strong>。Top7 只是静态积木。2008 年 5 月，Daniela Röthlisberger、Kendall N. Houk、Dan S. Tawfik 与 Baker 等 14 人在 <em>Nature</em> 发表首批计算设计 <strong>Kemp 消除反应</strong>人工酶。与 Top7 不同，该工作在 <strong>17 种天然骨架</strong>中重设计催化位点，实测 <strong>59 个设计</strong>、检出 <strong>8 个</strong>活性酶。初版相对无酶反应的速率加速（<em>k</em><sub>cat</sub>/<em>k</em><sub>uncat</sub>）最高达 10<sup>5</sup> 倍，绝对催化效率偏低；<strong>KE07</strong> 须接体外定向进化，把 <em>k</em><sub>cat</sub>/<em>K</em><sub>m</sub> 提逾 <strong>200 倍</strong>（约 212 倍）才达约 <strong>2,600 M<sup>&minus;1</sup>s<sup>&minus;1</sup></strong>。结合剂设计也受限于物理力场对界面水分子与侧链微扰的敏感，常须筛数万候选。</p>
 <hr />
 
 <figure class="column-figure"><img src="svg/fig1_paradigm_shift.svg" alt="二十三年三代演进： 蛋白从头设计怎么越算越准？ — 从物理能量函数、骨架扩散与逆向折叠，走向 2024–2026 年的全原子与潜在推理。"><figcaption><span>二十三年三代演进： 蛋白从头设计怎么越算越准？ — 从物理能量函数、骨架扩散与逆向折叠，走向 2024–2026 年的全原子与潜在推理。</span><a class="figure-zoom" href="svg/fig1_paradigm_shift.svg" target="_blank" rel="noopener noreferrer">放大查看机制图 ↗</a></figcaption></figure>
@@ -68,31 +68,31 @@
 <p>Baker 团队对深度学习的探索早于 AlphaFold2：2020 年初他们已在 <em>PNAS</em> 发表残差网络 <strong>trRosetta</strong> 预测残基取向。2020 年底 AlphaFold2 在 CASP14 突破后，团队推进端到端建模：2021 年 8 月，Minkyung Baek、Frank DiMaio 与 Baker 等 32 人在 <em>Science</em> 发布三轨网络 <strong>RoseTTAFold</strong>，耦合 1D 序列、2D 距离图与 3D 坐标。随后设计拆为「生成骨架」与「逆向折叠（inverse folding，由骨架反推序列）」两段。</p>
 <p>2022 年 10 月，Justas Dauparas 等 22 人在 <em>Science</em> 发布 <strong>ProteinMPNN</strong>。在 <strong>402 个天然单体骨架</strong>计算测试集上，其原生序列恢复率达 <strong>52.4%</strong>（Rosetta 为 <strong>32.9%</strong>）；湿实验中救回一批此前遭遇不溶、未按预期组装或未检出结合的失败设计。</p>
 <p>2023 年 8 月（7 月在线），Joseph L. Watson 等 28 人在 <em>Nature</em> 发表 <strong>RFdiffusion</strong>，将 RoseTTAFold 微调成三维去噪扩散模型。在流感血凝素（HA）、IL-7Rα、InsR、PD-L1、TrkA 五靶点上，经 AlphaFold2（AF2）筛选后<strong>每靶点测 95 个设计</strong>（10 μM 单点生物层干涉 BLI，响应 ≥ 阳性对照 50%），总体命中率 <strong>19%</strong>。在有历史 Rosetta 基线的四个靶点（IL-7Rα、InsR、PD-L1、TrkA；HA 基线为零）上，成功率提高约两个数量级；作者指出 RFdiffusion 与 AF2 初筛各贡献约一阶。</p>
-<p>但初代模型只见标准氨基酸，静态骨架也难应付多步化学反应。单步催化能发生，不等于可持续多轮周转——多步酶需在反应全程维持催化残基与中间体的精准预组织。2024 至 2026 年，IPD 围绕全原子与预组织连续推进：</p>
+<p>但初代模型只见标准氨基酸，静态骨架也难应付多步化学反应。单步催化能发生，不等于可持续多轮周转，因为多步酶需要在反应全程维持催化残基与中间体的精准预组织。2024 至 2026 年，IPD 围绕全原子与预组织连续推进：</p>
 <p>2024 年 4 月，Rohith Krishna 等在 <em>Science</em> 推出 <strong>RoseTTAFold All-Atom（RFAA）</strong> 及 <strong>RFdiffusionAA</strong>，纳入小分子、金属与核酸，验证结合<strong>地高辛配基（digoxigenin）</strong>、血红素等的新蛋白；2025 年 4 月，Dauparas 等在 <em>Nature Methods</em> 发表 <strong>LigandMPNN</strong>，提升配体接触残基的序列恢复率。</p>
-<p>同年 4 月，Anna Lauko、Houk 与 Baker 等 21 人在 <em>Science</em> 实现多步催化跨越——从头设计<strong>丝氨酸水解酶（serine hydrolases）</strong>。团队用 RFdiffusion 搭骨架，再借全原子构象集成网络 <strong>PLACER</strong> 评估反应坐标各步预组织。代表设计 <strong>momi120-103</strong> 水解报告底物 <strong>4MU-PhAc</strong> 的 <em>k</em><sub>cat</sub>/<em>K</em><sub>m</sub> 最高达 <strong>2.2 &times; 10<sup>5</sup> M<sup>&minus;1</sup>s<sup>&minus;1</sup></strong>；整组活性设计覆盖 <strong>5 种</strong>新折叠，部分晶体 Cα RMSD 低于 1 埃（win31 为 0.7 Å，win1、dadt1 为 1.42、1.2 Å）。</p>
+<p>同年 4 月，Anna Lauko、Houk 与 Baker 等 21 人在 <em>Science</em> 发表从头设计的<strong>丝氨酸水解酶（serine hydrolases）</strong>，把设计推进到多步催化。团队用 RFdiffusion 搭骨架，再借全原子构象集成网络 <strong>PLACER</strong> 评估反应坐标各步预组织。代表设计 <strong>momi120-103</strong> 水解报告底物 <strong>4MU-PhAc</strong> 的 <em>k</em><sub>cat</sub>/<em>K</em><sub>m</sub> 最高达 <strong>2.2 &times; 10<sup>5</sup> M<sup>&minus;1</sup>s<sup>&minus;1</sup></strong>；整组活性设计覆盖 <strong>5 种</strong>新折叠，部分晶体 Cα RMSD 低于 1 埃（win31 为 0.7 Å，win1、dadt1 为 1.42、1.2 Å）。</p>
 <p>随后扩散模型迈入原子约束：2025 年 12 月在线、2026 年 1 月刊于 <em>Nature Methods</em> 的 <strong>RFdiffusion2</strong>（Woody Ahern 等 15 人）摆脱预指定残基序号束缚，在 41 项计算活性位点支架基准全部找到通过重折筛选的设计（前代 16/41），三类催化均在湿实验<strong>少于 96 条序列</strong>内检出活性酶。2026 年 10 月 15 日在线先行、11 月 26 日刊于 <em>Science</em> 的 <strong>RFdiffusion3（RFD3）</strong>（Jasper Butcher 等 33 人）用自由原子扩散覆盖蛋白酶、双金属中心与 RNA，在磷酸三酯酶与切割转甲状腺素（transthyretin）的锌蛋白酶上，均在零样本 <strong>96 构建体</strong>批次检出活性催化剂。</p>
 <p>2026 年 10 月 21 日，IPD 与 NVIDIA 联合以 <strong>BSD-3 许可</strong>开源 <strong>RFD4-Proteina</strong>（61 人预印本 11 月 15 日登 bioRxiv，<strong>待同行评议</strong>；共同一作为华盛顿大学 Nathaniel Corley、Maxwell W. Kazman、Rafael I. Brent 与 NVIDIA/牛津 Kieran Didi，通讯作者为 Didi 与 Baker）。它融合 IPD 扩散线与 NVIDIA 独立开发的流匹配模型 <strong>Proteina</strong>（Tomas Geffner、Karsten Kreis 等，ICLR 2025）及 NVIDIA 牵头的 <strong>Proteina-Complexa</strong>。</p>
-<p>在显式原子锚点外，模型用物理力场监督的 32 维潜在空间统一表征标准/修饰氨基酸、糖、DNA 与 RNA；「潜在推理」即同次生成中动态增加精修步数，并按几何、能量或 AF3 评分保留更优分支。计算基准上，计入 AF3 评估后，高思考模式每 GPU 时产出的不同合格结构簇较对比方法提高约 <strong>5.0–10.4 倍</strong>（蛋白结合通过率 10.6% 对 BindCraft 5.9% 约 1.8 倍，生成吞吐约 42 倍；酶支架 12.1% 对 5.7% 约 2.1 倍）。预印本湿实验验证包括：人源 TrkA 158/188（84%）体外 <em>K</em><sub>D</sub> &lt; 1 &mu;M；钙调蛋白 12/18 钙依赖结合；据作者所知首次对所测 YAP1、Tau 无序表位设计出结合剂（表面等离子共振 SPR 拟合 <em>K</em><sub>D</sub> 为 112 pM、527 pM）；糖基屏蔽 8/9 设计在已占据位点上寡甘露糖占比超 90%；对有机磷农药 <strong>paraoxon</strong> 的降解酶较此前六残基 RFD3 设计<strong>最高</strong>提效约 <strong>1,000 倍</strong>；lenacapavir 合成一步酰胺形成概念验证中，最佳连接酶（50 μM、30°C、16 小时）将 <strong>79%</strong> 的 (<em>S</em>)-胺转为目标酰胺。</p>
-<p>用结构类比看，Rosetta 像逐砖核算力学平衡的土木草图，RFD3 与 RFD4-Proteina 像内化几何与力场规律并可动态推演的引擎。但分子进入活体后还要独自应对构象起伏、蛋白酶切、肾清除与免疫识别。</p>
+<p>除了显式原子坐标约束外，模型用物理力场监督的 32 维潜在空间统一表征标准/修饰氨基酸、糖、DNA 与 RNA；「潜在推理」即同次生成中动态增加精修步数，并按几何、能量或 AF3 评分保留更优分支。计算基准上，计入 AF3 评估后，高思考模式每 GPU 时产出的不同合格结构簇较对比方法提高约 <strong>5.0–10.4 倍</strong>（蛋白结合通过率 10.6% 对 BindCraft 5.9% 约 1.8 倍，生成吞吐约 42 倍；酶支架 12.1% 对 5.7% 约 2.1 倍）。预印本湿实验验证包括：人源 TrkA 158/188（84%）体外 <em>K</em><sub>D</sub> &lt; 1 &mu;M；钙调蛋白 12/18 钙依赖结合；据作者所知首次对所测 YAP1、Tau 无序表位设计出结合剂（表面等离子共振 SPR 拟合 <em>K</em><sub>D</sub> 为 112 pM、527 pM）；糖基屏蔽 8/9 设计在已占据位点上寡甘露糖占比超 90%；对有机磷农药 <strong>paraoxon</strong> 的降解酶较此前六残基 RFD3 设计<strong>最高</strong>提效约 <strong>1,000 倍</strong>；lenacapavir 合成一步酰胺形成概念验证中，最佳连接酶（50 μM、30°C、16 小时）将 <strong>79%</strong> 的 (<em>S</em>)-胺转为目标酰胺。</p>
+<p>如果把早年的 Rosetta 比作逐项核算力学平衡的手工建模，RFD3 与 RFD4-Proteina 则把几何和物理力场规律内化进了神经网络，并能在推理阶段动态调整精修步数。不过，分子进入活体后，仍要面对构象起伏、蛋白酶切、肾清除与免疫识别。</p>
 <hr />
-<h2>三、IPD 协作生态与四份产业转化账本</h2>
-<p>围绕 IPD 的常见疑问是：开放模型会削弱优势吗？历史许可并非单一口径——2003–2005 年成立的 <strong>Rosetta Commons</strong> 对传统 Rosetta 区分学术免费与商业授权；RoseTTAFold 代码用 MIT，原始权重与数据非商用；近年 RFdiffusion 与 RFD4-Proteina（BSD-3）才以宽松许可同步开放代码与权重。自 Rosetta@home（2005）、Foldit（2008）到 2012 年创立 IPD，西雅图把逾百至二百余名计算与实验研究者聚在同一屋檐下。UW 报道中，博士生 Seth Woodbury 提到几天内设计出优于此前数月方案的农药降解酶，Meg Lunn-Halbert 也提到一周内完成此前数月的糖型控制设计。笔者认为，开放生态借全球应用暴露模型边界，楼内协作则缩短了迭代反馈链。</p>
-<p>把实验室进展放进产业账本，截至 2026 年 11 月，IPD 生态呈现四种状态：</p>
+<h2>三、IPD 协作生态与四类转化现状</h2>
+<p>围绕 IPD 的常见疑问是：开放模型会削弱优势吗？实际上，IPD 历史上的许可策略一直有区分。2003–2005 年成立的 <strong>Rosetta Commons</strong> 对传统 Rosetta 区分学术免费与商业授权；RoseTTAFold 代码用 MIT，原始权重与数据非商用；近年 RFdiffusion 与 RFD4-Proteina（BSD-3）才以宽松许可同步开放代码与权重。自 Rosetta@home（2005）、Foldit（2008）到 2012 年创立 IPD，西雅图把逾百至二百余名计算与实验研究者聚在同一屋檐下。UW 报道中，博士生 Seth Woodbury 提到几天内设计出优于此前数月方案的农药降解酶，Meg Lunn-Halbert 也提到一周内完成此前数月的糖型控制设计。这些案例提示，开放模型便于社区检验短板，同楼协作也可能缩短干湿迭代周期。</p>
+<p>放到真实产业进展里看，截至 2026 年 11 月，IPD 生态衍生出的项目大致落在四种状态：</p>
 <ol>
 <li><strong>获批又经历清单调整的疫苗 SKYCovione（GBP510）</strong>：由 IPD <strong>Neil P. King</strong> 组自组装纳米颗粒与 <strong>David Veesler</strong> 组新冠 RBD 抗原合作设计（Walls 等，2020 <em>Cell</em>，Baker 未署名），经 SK bioscience 与 GSK（AS03 佐剂）推向临床。2022 年 6 月获韩国批准，2023 年 5 月获英国批准、6 月 16 日进 WHO 紧急使用清单（EUL），<strong>2024 年 5 月 16 日移出清单</strong>。疫苗与重复给药治疗蛋白免疫目标不同，I53-50 抗支架抗体反应及其对后续接种影响仍须评估。</li>
 <li><strong>商业并购与待验三期方案 Icosavax</strong>：2017 年由 King、Baker 与 Adam Simpson 联创，推进 RSV/hMPV 双联 VLP 疫苗 <strong>IVX-A12</strong>。2024 年 2 月 19 日，阿斯利康以每股 15 美元首付叠加最高 5 美元或有价值权（CVR，总价<strong>最高约 11 亿美元</strong>）完成收购。商业交易不等于临床终点：公司已公布≥60 岁人群全球三期方案（GEMINI / D8610C00001），截至 2026 年 11 月部分国家登记仍列尚未招募。</li>
 <li><strong>一期中止的 Neoleukin Therapeutics</strong>：核心分子 <strong>NL-201</strong> 源自 Silva 等 2019 <em>Nature</em> 从头设计 IL-2/IL-15 模拟物，公司 <strong>2018 年分拆成立、2019 年初亮相</strong>。2022 年 11 月 14 日公司公告停试重组（2023 年 12 月与 Neurogene 反向合并）。公司披露的一期单药初步数据显示 NL-201 多周期给药「未显示显著免疫原性」，停试出于获益风险比、资本需求与赛道竞争的战略评估；完整分母与随访未公开，单分子结果不可自动外推。</li>
 <li><strong>临床前新锐 Xaira / Archon / Cyrus</strong>：2024 年 4 月 23 日，ARCH、Foresite Labs 与 Baker 联创、Marc Tessier-Lavigne 任 CEO 的 <strong>Xaira Therapeutics</strong> 获逾 <strong>10 亿美元</strong>承诺资本，截至 2026 年 11 月官网显示管线处发现与先导优化阶段。2024 年 10 月 30 日，James Lazarovits、George Ueda 与 Baker 联创的 <strong>Archon Biosciences</strong> 获 2,000 万美元种子轮研发「抗体笼（AbCs）」，截至 2026 年 11 月未见公开临床登记。2014 年创立的 <strong>Cyrus Biotechnology</strong> 自 2021 年建自有管线（2025 年 1 月提名自免候选药 CYR212），2024 年 6 月分拆出的计算服务公司 <strong>Levitate Bio</strong> 由非营利机构 Rosetta Commons Foundation 全资持有。</li>
 </ol>
-<p>四份账本亮出四道门槛：<strong>体内半衰期</strong>（小蛋白肾清除快，须借 Fc 融合或抗体笼包装）、<strong>逐分子人体免疫原性</strong>（含抗药与抗支架抗体）、<strong>工业催化耐受</strong>（周转数、耐溶剂、产物抑制与成本），以及<strong>无法靠计算压缩的毒理、GMP 放大与二三期临床年数</strong>。</p>
+<p>这四类进展背后，摆着四项绕不开的工程与临床限制：<strong>体内半衰期</strong>（小蛋白肾清除快，须借 Fc 融合或抗体笼包装）、<strong>逐分子人体免疫原性</strong>（含抗药与抗支架抗体）、<strong>工业催化耐受</strong>（周转数、耐溶剂、产物抑制与成本），以及<strong>无法靠计算压缩的毒理、GMP 放大与二三期临床年数</strong>。</p>
 <hr />
 
-<figure class="column-figure"><img src="svg/fig2_ipd_flywheel_and_ledger.svg" alt="宽松开源越来越多， IPD 的协作壁垒究竟在哪？ — 许可从分层授权走向宽松开源，外部社区测试短板，大楼内部缩短干湿迭代反馈链。"><figcaption><span>宽松开源越来越多， IPD 的协作壁垒究竟在哪？ — 许可从分层授权走向宽松开源，外部社区测试短板，大楼内部缩短干湿迭代反馈链。</span><a class="figure-zoom" href="svg/fig2_ipd_flywheel_and_ledger.svg" target="_blank" rel="noopener noreferrer">放大查看机制图 ↗</a></figcaption></figure>
-<h2>四、代码开放之后，稀缺的是什么？</h2>
+<figure class="column-figure"><img src="svg/fig2_ipd_flywheel_and_ledger.svg" alt="宽松开源越来越多， IPD 的协作壁垒究竟在哪？ — 许可从分层授权走向宽松开源，便于社区检验短板，同楼协作也有助于缩短干湿迭代反馈链。"><figcaption><span>宽松开源越来越多， IPD 的协作壁垒究竟在哪？ — 许可从分层授权走向宽松开源，便于社区检验短板，同楼协作也有助于缩短干湿迭代反馈链。</span><a class="figure-zoom" href="svg/fig2_ipd_flywheel_and_ledger.svg" target="_blank" rel="noopener noreferrer">放大查看机制图 ↗</a></figcaption></figure>
+<h2>四、代码开放之后，什么依然稀缺</h2>
 <p>2026 年 10 月发布 RFD4-Proteina 时，Baker 说，他认为这些改进的生成式 AI 会带来更好的药物，以及聚合物降解、生物塑料等应用。</p>
-<p>回望二十三年，笔者最深的感受在于瓶颈迁移：开放模型降低了生成门槛，却未抹平算力、湿实验与临床成本。分水岭落在两头——贴近真实生物问题的干湿迭代体系，以及人工蛋白在活体与临床队列中兑现的稳健疗效。</p>
-<p>当单个蛋白元件走向按需定制，下一个考题随之而来：把人工蛋白与 RNA、核酸装进活细胞，能搭出怎样的可编程细胞机器？下期，我们沿着 Baker 与 Michael Elowitz 师承交叉点，看陈子博、高小井、姜凯议三位新生代 PI 如何落子。</p>
+<p>从 2003 年的 Top7 到 2026 年的 RFD4-Proteina，算法与权重逐步走向宽松开源，早期分子生成的门槛确实降下来了，但算力投入、高通量湿实验表征和人体临床周期没有同步缩水。西雅图大楼里能把农药降解酶设计从数月压到几天，靠的是计算与实验团队针对具体靶点的密集往返；至于全新设计蛋白在患者身上能否交出稳健疗效，要看阿斯利康的 GEMINI 三期推进，以及 Xaira、Archon 等公司接下来几年进入人体临床后的实测数据。</p>
+<p>单个蛋白元件可以按需定制之后，下一批研究者把目光转向了活细胞内部：如何把人工蛋白、RNA 与核酸线路组装起来，做出可控的细胞级计算与传感系统。下期，我们沿着 Baker 与 Michael Elowitz 的师承交叉点，看陈子博、高小井、姜凯议三位年轻 PI 各自切入了哪个环节。</p>
 <hr />
 <h2 id="references">参考资料</h2>
 <ol>
@@ -116,7 +116,7 @@
 </ol>
 
       </article>
-      <nav class="ep-pager" aria-label="上下期切换"><a href="../ep01/" class="prev"><span>← 上一期 · EP01</span>同一期 <em>Nature</em>，一个细菌开关，一只不准的钟</a><a href="../ep03/" class="next"><span>下一期 · EP03 →</span>相隔二十二天、名称相近的两套 RNA 工具，和三位新生代 PI 的工程考卷</a></nav>
+      <nav class="ep-pager" aria-label="上下期切换"><a href="../ep01/" class="prev"><span>← 上一期 · EP01</span>同一期 <em>Nature</em>，一个细菌开关，一只不准的钟</a><a href="../ep03/" class="next"><span>下一期 · EP03 →</span>相隔二十二天、名称相近的两套 RNA 工具，与三位年轻 PI 的细胞编程路线</a></nav>
     </main>
     <footer>
       <a href="mailto:nh21@tsinghua.org.cn">nh21@tsinghua.org.cn</a>

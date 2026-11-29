@@ -17,8 +17,8 @@
   <rect class="bg" x="0" y="0" width="920" height="520" rx="12"/>
 
   <!-- Header -->
-  <text class="title" x="34" y="40">活细胞大罐 vs. 无细胞体系：硬工程边界与四大真实生态位</text>
-  <text class="sub" x="34" y="64">结构类比：活细胞大罐像重型钢厂（拼连续满产规模），无细胞体系像 3D 打印机与野战急救包（拼敏捷与降冷链）</text>
+  <text class="title" x="34" y="40">活细胞大罐 vs. 无细胞体系：工程边界与四类适用场景</text>
+  <text class="sub" x="34" y="64">定位对照：活细胞大罐擅长连续满产压低单价，无细胞体系擅长快速切换 DNA、抗毒与降低冷链依赖</text>
 
   <!-- Left panel: Living cells -->
   <rect class="card-l" x="34" y="84" width="414" height="236" rx="10"/>
@@ -53,7 +53,7 @@
   <text class="item-t" x="490" y="302">• 细菌裂解液缺人源复杂糖基化；原型仍须逐产品过审</text>
 
   <!-- Bottom section: 4 Niches -->
-  <text class="sec-t" x="34" y="354">不与大罐硬碰硬：已验证或推进中的四大真实生态位</text>
+  <text class="sec-t" x="34" y="354">不与大罐拼大宗量产：已验证或推进中的四类适用场景</text>
 
   <!-- Niche 1 -->
   <rect class="niche-box" x="34" y="368" width="204" height="132" rx="8"/>

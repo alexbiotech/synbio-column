@@ -63,8 +63,8 @@
   <text x="38" y="364" font-size="14" fill="#3B3128">漏斗：34 入组 → 16 人接种</text>
   <text x="38" y="388" font-size="14" font-weight="700" fill="#8C5E2A">8 免疫应答者 RFS 未达</text>
   <text x="38" y="412" font-size="14" fill="#3B3128">vs 8 无应答者 13.4 月（3.2年）</text>
-  <text x="38" y="436" font-size="13.5" fill="#5A4E43">克隆寿命中位 7.7 年；2 人复发</text>
-  <text x="38" y="464" font-size="13.5" font-weight="600" fill="#6E6256">无随机对照 · 二期预计完成 2031</text>
+  <text x="38" y="436" font-size="13.5" fill="#5A4E43">克隆预计寿命中位 7.7 年；2 人复发</text>
+  <text x="38" y="464" font-size="13.5" font-weight="600" fill="#6E6256">无随机对照 · 二期预计主要完成 2031</text>
 
   <!-- Card 2: CRC Phase 2 Terminated -->
   <rect x="320" y="278" width="280" height="202" rx="10" fill="#FDF3EF" stroke="#B2472E" stroke-width="2"/>

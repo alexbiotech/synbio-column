@@ -14,7 +14,7 @@
   <!-- Shared Origin Header Banner -->
   <rect x="110" y="10" width="700" height="58" rx="10" fill="#F3EADF" stroke="#CBBCA6" stroke-width="1.8"/>
   <text x="460" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1916">同源起点（2000–2005）：细菌线路 × BioBricks × 工程三支柱</text>
-  <text x="460" y="56" text-anchor="middle" font-size="13" fill="#5A4E43">三位宗师把工程抽象带入农田、肿瘤临床与生物安全监测（2011 → 2026）</text>
+  <text x="460" y="56" text-anchor="middle" font-size="13" fill="#5A4E43">三位先驱把工程抽象带入农田、肿瘤临床与生物安全监测（2011 → 2026）</text>
 
   <!-- Three Trident Branches -->
   <path d="M 460 68 L 460 88 L 154 88 L 154 106" fill="none" stroke="#1A565E" stroke-width="2.4" marker-end="url(#arrTeal2)"/>
@@ -83,7 +83,7 @@
   <text x="644" y="384" font-size="13" fill="#3A3129">• 2026.04 BLISS 展示空气采样设备</text>
 
   <rect x="632" y="410" width="266" height="88" rx="8" fill="#F3EAE0"/>
-  <text x="644" y="433" font-size="13.5" font-weight="700" fill="#543414">尚未验证的治理账本</text>
+  <text x="644" y="433" font-size="13.5" font-weight="700" fill="#543414">尚未落地的治理难点</text>
   <text x="644" y="457" font-size="12.5" fill="#4A3824">• 未见全美/跨国常设预算与运行评估</text>
   <text x="644" y="480" font-size="12.5" fill="#4A3824">• 核酸隐私、误报处置与跨境互信待解</text>
 </svg>

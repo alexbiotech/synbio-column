@@ -20,7 +20,7 @@
   <text x="130" y="120" text-anchor="middle" font-size="13" fill="#6E6256">体相批次约 160 µg/mL/h）</text>
 
   <rect x="248" y="50" width="204" height="92" rx="8" fill="#EEF6F7" stroke="#8EB7BC" stroke-width="1.5"/>
-  <text x="350" y="74" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1A565E">2. 空间定位标尺</text>
+  <text x="350" y="74" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1A565E">2. 空间赤道定位</text>
   <text x="350" y="98" text-anchor="middle" font-size="13" fill="#3B3128">MinDE 反应—扩散行波</text>
   <text x="350" y="120" text-anchor="middle" font-size="13" fill="#6E6256">ATP 驱动定位囊泡赤道</text>
 
@@ -42,7 +42,7 @@
 
   <!-- Layer 2: The 4 Hard Coupling Walls (1:1 synced with master article) -->
   <rect x="28" y="180" width="864" height="150" rx="10" fill="#FDF3EF" stroke="#B2472E" stroke-width="2"/>
-  <text x="46" y="208" font-size="16" font-weight="700" fill="#B2472E">第二层：迈向「可持续自维持细胞周期」的四道动力学硬墙（截至 2026 年 11 月）</text>
+  <text x="46" y="208" font-size="16" font-weight="700" fill="#B2472E">第二层：迈向「可持续自维持细胞周期」的四个动力学瓶颈（截至 2026 年 11 月）</text>
 
   <rect x="44" y="222" width="198" height="94" rx="6" fill="#FFFFFF" stroke="#D59A8B" stroke-width="1.4"/>
   <text x="143" y="245" text-anchor="middle" font-size="14" font-weight="700" fill="#8F3722">① 能量再生与物质交换</text>

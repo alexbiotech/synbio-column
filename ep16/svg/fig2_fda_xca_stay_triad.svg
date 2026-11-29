@@ -65,5 +65,5 @@
 
   <!-- Bottom strip -->
   <rect x="28" y="454" width="864" height="30" rx="6" fill="#EFE4D1"/>
-  <text x="460" y="475" text-anchor="middle" font-size="15" font-weight="700" fill="#3B2E22">核心分界：RXE + TAS 是前置审查节点，STAY 与 TRIAD 的双盲终点才是试金石。</text>
+  <text x="460" y="475" text-anchor="middle" font-size="15" font-weight="700" fill="#3B2E22">核心分界：RXE + TAS 属前置审查节点，STAY 与 TRIAD 的双盲终点才是最终检验。</text>
 </svg>

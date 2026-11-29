@@ -8,7 +8,7 @@
   <!-- Upper Track: Mechanism & Chemical Milestones (2001 - 2024) -->
   <rect x="8" y="8" width="904" height="220" rx="12" fill="#F3F8F8" stroke="#BCD1D4" stroke-width="1.6"/>
   <rect x="24" y="22" width="210" height="30" rx="5" fill="#1A565E"/>
-  <text x="129" y="42" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">机制与化学四阶跃迁</text>
+  <text x="129" y="42" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">机制与化学四阶段</text>
   <text x="248" y="42" font-size="14.5" font-weight="600" fill="#1E4B52">Crews × Ebert × Bradner 概念与化学突破（2001 → 2024）</text>
 
   <!-- Node 1: 2001 -->
@@ -47,12 +47,12 @@
 
   <!-- Center Divider Pill (scope legend strictly to lower track!) -->
   <rect x="145" y="236" width="630" height="32" rx="16" fill="#231E1A"/>
-  <text x="460" y="257" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FAF5EB">2025–2026 四组代表性临床项目账本（下轨项目框：实线＝在研/获批 · 虚线＝已终止）</text>
+  <text x="460" y="257" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FAF5EB">2025–2026 四组临床项目进展（下轨项目框：实线＝在研/获批 · 虚线＝已终止）</text>
 
   <!-- Lower Track: 2025-2026 Clinical & Commercial Divergence -->
   <rect x="8" y="276" width="904" height="216" rx="12" fill="#FDF8F4" stroke="#DEC5B8" stroke-width="1.6"/>
   <rect x="24" y="290" width="210" height="30" rx="5" fill="#B2472E"/>
-  <text x="129" y="310" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFDF8">商业与临床真实账本</text>
+  <text x="129" y="310" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFDF8">商业与临床最新进展</text>
   <text x="248" y="310" font-size="14.5" font-weight="600" fill="#6E3B2E">首药获批后窄适应证授权，资本流向自免口服与非 E3 新范式</text>
 
   <!-- Lane 1: Veppanu -->

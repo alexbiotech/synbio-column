@@ -51,7 +51,7 @@
 <p>在一次心肌细胞分选实验中，研究者专门挑出荧光较暗的那一批细胞。</p>
 <p>这项 2015 年发表在 <em>Cell Stem Cell</em> 的工作来自京都大学 iPS 细胞研究所（CiRA）。诱导多能干细胞（iPSC）分化出的心肌细胞缺乏理想表面抗体标志物，培养皿里若残留未分化细胞，移植后还有致瘤风险。团队向细胞送入一段合成信使 RNA（mRNA），在其 5' 非翻译区（5'-UTR）嵌入与心肌细胞高表达微小 RNA（miRNA）互补的序列：心肌细胞内高活性 miRNA 压低了这段报告 mRNA 的翻译，使荧光更暗；研究者顺着低荧光信号直接富集出高纯度心肌细胞。</p>
 <p>此后十年，RNA 工程分化出三个具体追问：<strong>怎么限定在哪些细胞表达？怎么让自扩增 RNA 稳定复制并受控开启？怎么在不递送外源编辑酶的前提下，借细胞自带的酶修改转录本或剪接？</strong></p>
-<p>把京都大学与东京大学的<strong>齊藤博英（Hirohide Saito）</strong>、不列颠哥伦比亚大学（UBC）的 <strong>Anna Blakney</strong>，以及北京大学的<strong>魏文胜</strong>及其合作团队并排观察，可以沿着三条独立技术坐标，看清 2025 至 2026 年核酸工程的真实进展与边界。</p>
+<p>把京都大学与东京大学的<strong>齊藤博英（Hirohide Saito）</strong>、不列颠哥伦比亚大学（UBC）的 <strong>Anna Blakney</strong>，以及北京大学的<strong>魏文胜</strong>及其合作团队放在一起观察，就能沿着三条独立的技术路线，看清 2025 至 2026 年核酸工程的真实进展与限制。</p>
 <hr />
 <h2>一、齊藤博英：从 5'-UTR 开关到分体内含肽级联</h2>
 <p>京都大学团队早在 2006 年就报告了 iPSC，CiRA 随后成立。齊藤博英在 CiRA 长期从事核糖核蛋白（RNP）与合成 RNA 开关研究，同时在东京大学定量生命科学研究所（IQB）主持实验室。</p>
@@ -59,7 +59,7 @@
 <p>单层翻译开关在实验室里容易跑通，推进到治疗载荷时却遇到一个顽固约束：<strong>背景泄漏（leakage）</strong>。不同细胞类型的 miRNA 活性谱往往存在重叠，单靠一层 5'-UTR 结合很难在非靶细胞中把表达压到绝对为零。如果下游编码的是荧光报告蛋白，少量残留信号尚可接受；一旦换成高毒性效应蛋白，关态表达就会迅速压缩安全窗口。</p>
 <p>2025 年，齊藤团队先后发表了两项不同构型的解法。</p>
 <p>7 月在 <em>Nature Communications</em>，Abe 等人与齊藤提出 <strong>分裂 RNA 开关（Split RNA switch）</strong>。他们把目标蛋白拆成两段，接上<strong>分体内含肽（split intein）</strong>，装进两条在 <strong>3' poly(A) 尾之后</strong>带有 miRNA 结合位点的 ON-switch mRNA 中；两段蛋白翻译并在胞内相遇后，由分体内含肽通过蛋白质反式剪接拼出完整活性蛋白。在 <strong>HEK293FT 培养细胞</strong>实验中，采用同一种 miRNA 输入并配合第三条 <strong>leak-canceller 抑漏 RNA</strong>，开态荧光超过了关态的 <strong>25 倍</strong>；多 miRNA 逻辑运算则在同一论文的另一组实验中演示。</p>
-<p>9 月在 <em>Molecular Therapy Nucleic Acids</em>，Masaki、Fujita 与齊藤报道了另一项单分子方案：<strong>ON-OFF 混合 mRNA 开关</strong>。它在 5'-UTR 放入负责关闭的 OFF 模块，并在 <strong>3' 末端 poly(A) 尾之后</strong>接入负责激活的 ON 调节元件（不同于常规 3'-UTR 内部插入）。在小鼠实验中，这套混合开关相比单独的 ON 开关显著压低了肝脏报告基因表达；不过在同一组比较里，单独的 OFF 开关同样表现有效，且开关比高于混合版本。这组数据很诚实地说明：增加调控层级可以换来额外门控能力，却也要为分子复杂度支付幅度代价。</p>
+<p>9 月在 <em>Molecular Therapy Nucleic Acids</em>，Masaki、Fujita 与齊藤报道了另一项单分子方案：<strong>ON-OFF 混合 mRNA 开关</strong>。它在 5'-UTR 放入负责关闭的 OFF 模块，并在 <strong>3' 末端 poly(A) 尾之后</strong>接入负责激活的 ON 调节元件（不同于常规 3'-UTR 内部插入）。在小鼠实验中，这套混合开关相比单独的 ON 开关显著压低了肝脏报告基因表达；不过在同一组比较里，单独的 OFF 开关同样表现有效，且开关比高于混合版本。这组对照的结果很直接：增加调控层级能换来额外门控能力，但分子变复杂后，表达幅度也会跟着折损。</p>
 <hr />
 
 <figure class="column-figure"><img src="svg/fig1_rna_three_routes.svg" alt="三组代表性实验的分子机制与证据标注 — 每条路线解决不同的可控维度；同一张图里把培养细胞、动物模型与人体观察严格标清。"><figcaption><span>三组代表性实验的分子机制与证据标注 — 每条路线解决不同的可控维度；同一张图里把培养细胞、动物模型与人体观察严格标清。</span><a class="figure-zoom" href="svg/fig1_rna_three_routes.svg" target="_blank" rel="noopener noreferrer">放大查看机制图 ↗</a></figcaption></figure>
@@ -68,7 +68,7 @@
 <p>谈论 saRNA 时，外界常把不同实验里的数字揉成一团，读论文时需要把物种、对照与终点严格拆开。在人体疫苗领域，Arcturus 与明治制果开发的 <strong>ARCT-154（Kostaive）</strong>于 <strong>2023 年 11 月获日本正式上市批准</strong>（随后获欧盟与英国批准；另需区分，印度早于 2022 年 6 月对另一款 saRNA 疫苗 <strong>GEMCOVAC-19</strong> 授予紧急使用授权）。在日本开展的三期双盲头对头加强针试验（Oda 等，2024）中，<strong>5 µg ARCT-154</strong> 对比 <strong>30 µg BNT162b2</strong>，第 28 天对原始株的中和免疫应答达到非劣效标准。而在持续时间方面，另一项独立的小鼠递送研究（Opsomer 等，2024）在第 <strong>35 天</strong>仍检测到荧光素酶报告蛋白信号。人体低剂量加强免疫与小鼠报告蛋白检出时长，各自回答的是不同问题，不能笼统当作通用平台常数。</p>
 <p>华盛顿大学生物工程博士、帝国理工 Robin Shattock 组博士后出身的 <strong>Anna Blakney</strong>（现 UBC 副教授），长期在 saRNA 递送与序列工程一线推进。</p>
 <p>她的第一条主线是<strong>载体与长链适配</strong>。塞进全套复制酶后，saRNA 长度往往接近一万个碱基，对载体包封与释放提出截然不同的要求。2020 年，她与末位作者 Molly Stevens 在 <em>ACS Nano</em> 报道了高分子量生物可还原阳离子聚合物 <strong>pABOL</strong>；2021 年，她与 Shattock 团队在 <em>Journal of Controlled Release</em> 的小鼠头对头比较中给出了耐人寻味的分化结果：<strong>所测 pABOL 制剂带来了更高的报告蛋白表达，而所测 LNP 诱导了更强的总体疫苗免疫应答</strong>。载体选择不存在单一赢家，取决于目标是要低免疫原性的蛋白表达，还是高免疫刺激的疫苗佐剂效应。</p>
-<p>另一道长期困扰 saRNA 的难题是<strong>双链 RNA（dsRNA）中间体引发的先天免疫应答</strong>——复制过程生成的 dsRNA 会激活宿主干扰素通路、抑制翻译。2024 年 7 月在线、2025 年 5 月刊出于 <em>Nature Biotechnology</em> 的一项关键研究中，<strong>McGee 等人</strong>（波士顿大学 Grinstaff 团队）打破了「修饰核苷必然阻断复制酶」的旧共识：常规 mRNA 常用的 <strong>N¹-甲基假尿苷（m¹Ψ）</strong>在 saRNA 中会阻断甲病毒复制酶活性，但在所测构型与实验体系中，以 <strong>5-甲基胞苷（m⁵C）、5-甲基尿苷（m⁵U）或 5-羟甲基胞苷（5hmC）</strong>完成对应核苷种类的完全替换，压制了早期干扰素反应并提升效力。</p>
+<p>另一道长期困扰 saRNA 的难题是<strong>双链 RNA（dsRNA）中间体引发的先天免疫应答</strong>：复制过程生成的 dsRNA 会激活宿主干扰素通路、抑制翻译。2024 年 7 月在线、2025 年 5 月刊出于 <em>Nature Biotechnology</em> 的一项关键研究中，<strong>McGee 等人</strong>（波士顿大学 Grinstaff 团队）打破了「修饰核苷必然阻断复制酶」的旧共识：常规 mRNA 常用的 <strong>N¹-甲基假尿苷（m¹Ψ）</strong>在 saRNA 中会阻断甲病毒复制酶活性，但在所测构型与实验体系中，以 <strong>5-甲基胞苷（m⁵C）、5-甲基尿苷（m⁵U）或 5-羟甲基胞苷（5hmC）</strong>完成对应核苷种类的完全替换，压制了早期干扰素反应并提升效力。</p>
 <p>而到了 2026 年，Blakney 课题组自己交出了一项直指序列底层规律的原创发现。2026 年 9 月发表在 <em>Molecular Therapy</em> 的论文中，Bathula 与 Blakney 团队发现：<strong>即便骨架上的 VEEV 复制酶完好无损，多个治疗性转基因的编码序列本身就会导致整条 saRNA 丧失复制能力</strong>；仅仅对同一蛋白做<strong>同义密码子重优化</strong>，就能把复制能力救回来。这说明在 saRNA 里，编码区不只是写给核糖体看的氨基酸说明书，它的核苷酸组成同时直接决定复制酶能不能顺利跑完全程。</p>
 <p>同年 6 月 23 日，Lisa Opsomer 与 Blakney 在 <em>Nature Biomedical Engineering</em> 发表专题评述（<em>News &amp; Views</em>），解读了 MIT 的 Darrell Irvine 团队（Yousefpour 等）同日刊出的可控 saRNA 临床前研究：研究者通过小分子药物<strong>甲氧苄啶（trimethoprim）调控复制相关蛋白的稳定性</strong>，<strong>给药开启并促进复制与蛋白表达，撤药则下调表达</strong>，为需要调节表达幅度的非疫苗应用提供了可逆调控路径。</p>
 <hr />
@@ -82,10 +82,10 @@
 <p>在临床前与首次人体数据上，论文同样给出了清晰的时间与样本边界。DMD 模型猴单次给药后，抗肌萎缩蛋白恢复与运动改善持续了至少 <strong>1.5 年</strong>，未观察到抗肌萎缩蛋白免疫反应。在人体方面，<strong>3 名适合外显子 51 跳跃的 DMD 患儿接受了候选药 LE051 的同情使用（无同期对照，低剂量 2 人、高剂量 1 人）</strong>。研究者在<strong>第 8 周</strong>肌肉活检中检测到抗肌萎缩蛋白（高剂量患儿达到健康对照的 <strong>2.06%</strong>），并对 3 名患儿随访运动量表 <strong>12 个月</strong>（论文图 7G 的心肺运动试验报告了其中 <strong>1 人</strong>）。观察期内未见治疗相关严重不良事件，出现轻度不良事件。这组无对照个体观察验证了初步可行性与耐受性，尚不足以确认剂量反应关系或总体临床疗效。</p>
 <hr />
 
-<figure class="column-figure"><img src="svg/fig2_rna_bottlenecks.svg" alt="三组工作的证据台阶与不同场景的真实门槛 — 离体分选、肌内疫苗与全身 AAV 疗法考题各异，载体与纯化账本也各不相同。"><figcaption><span>三组工作的证据台阶与不同场景的真实门槛 — 离体分选、肌内疫苗与全身 AAV 疗法考题各异，载体与纯化账本也各不相同。</span><a class="figure-zoom" href="svg/fig2_rna_bottlenecks.svg" target="_blank" rel="noopener noreferrer">放大查看机制图 ↗</a></figcaption></figure>
-<h2>四、回到读者手里的三把尺子</h2>
-<p>三组工作面向不同的应用场景，出口瓶颈也各有侧重。离体细胞分选考纯度、活率与成本；肌内 saRNA 疫苗考长链完整性、密码子复制兼容性与免疫平衡；肌肉遗传病的全身 AAV 递送则考衣壳预存免疫对再次给药的限制、长期随访终点及病毒载体工艺（这与体外合成环状 RNA 制剂的纯化工艺是两套完全不同的 CMC 账本）。</p>
-<p>笔者整理这批 2025–2026 原始论文后，最想留给读者的是三条可直接复用的核对习惯：<strong>看到倍数，先找分母（培养细胞还是动物？开态比关态还是比对照？）；看到持续时间，先找测量对象（报告蛋白信号还是人体免疫应答？）；看到患儿改善，先找人数、随访节点和有无对照组。</strong> 把这三件事核清，前沿核酸药物的真实进展与距离便一目了然。</p>
+<figure class="column-figure"><img src="svg/fig2_rna_bottlenecks.svg" alt="三组工作的证据台阶与不同场景的真实门槛 — 离体分选、肌内疫苗与全身 AAV 疗法面对的工程限制各异，载体与纯化工艺体系也各不相同。"><figcaption><span>三组工作的证据台阶与不同场景的真实门槛 — 离体分选、肌内疫苗与全身 AAV 疗法面对的工程限制各异，载体与纯化工艺体系也各不相同。</span><a class="figure-zoom" href="svg/fig2_rna_bottlenecks.svg" target="_blank" rel="noopener noreferrer">放大查看机制图 ↗</a></figcaption></figure>
+<h2>四、读前沿 RNA 论文时的三条核对习惯</h2>
+<p>三组工作面向不同的应用场景，落地门槛也各有侧重。离体细胞分选看纯度、活率与成本；肌内 saRNA 疫苗要兼顾长链完整性、密码子复制兼容性与免疫平衡；肌肉遗传病的全身 AAV 递送则受限于衣壳预存免疫对再次给药的制约、长期随访终点及病毒载体工艺（这与体外合成环状 RNA 制剂的纯化分属两套完全不同的 CMC 体系）。</p>
+<p>读这批 2025 至 2026 年的原始论文，有三条核对习惯随时用得上：<strong>看到倍数，先找分母（培养细胞还是动物？开态比关态还是比线性对照？）；看到持续时间，先找测量对象（报告蛋白信号还是人体中和免疫应答？）；看到患儿改善，先看样本人数、随访时间点和有无对照组。</strong> 把这三项分开核清，前沿核酸药物当前的真实进度与距离就一目了然。</p>
 <hr />
 <h2 id="references">参考资料</h2>
 <ol>
@@ -108,7 +108,7 @@
 </ol>
 
       </article>
-      <nav class="ep-pager" aria-label="上下期切换"><a href="../ep07/" class="prev"><span>← 上一期 · EP07</span>220 万美元之后：Jennifer Doudna 与张锋的 2026 硬墙</a><a href="../ep09/" class="next"><span>下一期 · EP09 →</span>给免疫细胞装上逻辑门：Wendell Lim 如何重写活细胞药物</a></nav>
+      <nav class="ep-pager" aria-label="上下期切换"><a href="../ep07/" class="prev"><span>← 上一期 · EP07</span>220 万美元之后：Jennifer Doudna 与张锋如何推进降价与肝外递送</a><a href="../ep09/" class="next"><span>下一期 · EP09 →</span>给免疫细胞装上逻辑门：Wendell Lim 如何改写活细胞药物</a></nav>
     </main>
     <footer>
       <a href="mailto:nh21@tsinghua.org.cn">nh21@tsinghua.org.cn</a>

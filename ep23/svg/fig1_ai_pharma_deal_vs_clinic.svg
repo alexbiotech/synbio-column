@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Hiragino Sans GB','PingFang SC',sans-serif">
   <!-- Outer warm paper frame -->
   <rect x="8" y="8" width="904" height="484" rx="12" fill="#FAF7F0" stroke="#D7CBB8" stroke-width="1.8"/>
-  <text x="28" y="42" font-size="21.5" font-weight="700" fill="#1D1916">AI 制药三极账本：已披露合同首付 vs. 里程碑上限与临床坐标</text>
+  <text x="28" y="42" font-size="21.5" font-weight="700" fill="#1D1916">AI 制药三家对照：已披露合同首付 vs. 里程碑上限与临床坐标</text>
   <text x="28" y="65" font-size="14" fill="#6E6256">核验基准日：2026-11-28 · 严格拆分「合同首付款 / 股权融资」与「或有里程碑上限（biobucks）」</text>
 
   <!-- TOP PANEL: Contracted Upfront vs Milestone Cap (0 to $2,000M -> 340px, x=292 to x=632, 0.17 px/$M) -->

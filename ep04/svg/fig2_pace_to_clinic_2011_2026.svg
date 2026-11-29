@@ -48,7 +48,7 @@
 
   <!-- Center Divider Pill -->
   <rect x="210" y="238" width="500" height="32" rx="16" fill="#231E1A"/>
-  <text x="460" y="259" text-anchor="middle" font-size="14" font-weight="700" fill="#FAF5EB">跨越转化鸿沟：2024–2026 四条人体临床与产业账本</text>
+  <text x="460" y="259" text-anchor="middle" font-size="14" font-weight="700" fill="#FAF5EB">进入人体阶段：2024–2026 四条临床管线与产业进展</text>
 
   <!-- Lower Track: Human Clinical & Commercial Ledger (ALL solid borders!) -->
   <rect x="8" y="278" width="904" height="214" rx="12" fill="#FDF8F4" stroke="#DEC5B8" stroke-width="1.6"/>

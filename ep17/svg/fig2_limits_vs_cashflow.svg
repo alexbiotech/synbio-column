@@ -20,7 +20,7 @@
   <text x="74" y="162" text-anchor="middle" font-size="13" fill="#6E6256">运行介质</text>
 
   <rect x="148" y="110" width="378" height="72" rx="7" fill="#FFFFFF" stroke="#E4D8C6" stroke-width="1.4"/>
-  <text x="160" y="135" font-size="13" font-weight="700" fill="#8C2F1B">扩散受限液相 · 小时至天级（无意替代硅芯片）</text>
+  <text x="160" y="135" font-size="13" font-weight="700" fill="#8C2F1B">扩散受限液相 · 小时至天级</text>
   <text x="160" y="160" font-size="13" fill="#3A3129">100 位监督学习训 ~50 h / 读 8 h；16 轮电路跨 640 h</text>
 
   <rect x="534" y="110" width="378" height="72" rx="7" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.4"/>
@@ -38,11 +38,11 @@
 
   <rect x="534" y="190" width="378" height="68" rx="7" fill="#FFFFFF" stroke="#D0DFDF" stroke-width="1.4"/>
   <text x="546" y="215" font-size="13" font-weight="700" fill="#1D1916">免活体递送 + 兼容既有显微镜与 qPCR 仪</text>
-  <text x="546" y="240" font-size="13" fill="#3A3129">把指数扩增交给成熟 PCR 酶，绕过专机装机墙</text>
+  <text x="546" y="240" font-size="13" fill="#3A3129">把指数扩增交给成熟 PCR 酶，无需铺设专用仪器</text>
 
   <!-- Row 3: Bottlenecks (tall 82px for comfortable 3-line breathing room) -->
   <rect x="8" y="266" width="132" height="82" rx="7" fill="#FAF7F0" stroke="#D8CBB8" stroke-width="1.4"/>
-  <text x="74" y="301" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3A3129">核心硬墙</text>
+  <text x="74" y="301" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3A3129">核心限制</text>
   <text x="74" y="323" text-anchor="middle" font-size="13" fill="#6E6256">实测制约</text>
 
   <rect x="148" y="266" width="378" height="82" rx="7" fill="#FFFDF8" stroke="#B2472E" stroke-width="1.5"/>
@@ -74,6 +74,6 @@
   <rect x="8" y="446" width="904" height="66" rx="10" fill="#FFFDF8" stroke="#8C5624" stroke-width="1.6"/>
   <rect x="20" y="463" width="110" height="32" rx="5" fill="#8C5624"/>
   <text x="75" y="484" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">隔空交汇点</text>
-  <text x="146" y="474" font-size="13" font-weight="700" fill="#1D1916">① 双方不约而同用「温度脉冲」破局（2024 Thermal-plex 换通道 / 2025 热能充电复位）</text>
+  <text x="146" y="474" font-size="13" font-weight="700" fill="#1D1916">① 双方均用「温度脉冲」切换状态（2024 Thermal-plex 换通道 / 2025 热能充电复位）</text>
   <text x="146" y="497" font-size="13" fill="#543414">② Tianqi Song 与钱璐璐（2025 Nature）明确指向尹鹏组 PER，作为未来选择性复位候选</text>
 </svg>
