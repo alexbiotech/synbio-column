@@ -5,11 +5,11 @@
     "originalTitle": "同一期 Nature，一个细菌开关，一只不准的钟",
     "topic": "细胞控制",
     "question": "双稳态开关与振荡器解释了哪些不同的时间行为？",
-    "input": "外部信号",
-    "relation": "反馈关系",
+    "input": "细胞状态与调控网络",
+    "relation": "状态保持或内部振荡",
     "output": "细胞状态随时间变化",
-    "meaning": "短暂输入可以触发状态转换；周期性变化则需要观察完整时间轨迹。",
-    "limit": "群体平均曲线会掩盖单细胞差异，模型预测仍需活体测量。",
+    "meaning": "双稳态开关可由短暂外部信号触发状态切换；振荡器由内部反馈产生周期变化，两者的驱动机制不同。",
+    "limit": "群体平均曲线会掩盖单细胞差异；状态切换与振荡需分别观察时间轨迹。",
     "lookFor": "区分状态保持、周期变化和细胞间波动。",
     "people": "James J. Collins ：MIT / Wyss / Broad · 双稳态开关、纸基无细胞诊断、AI 抗菌药设计 Michael B. Elowitz ：Caltech / HHMI · 阻遏振荡器、单细胞噪声、哺乳动物蛋白神经网络",
     "sources": [
@@ -74,11 +74,18 @@
     "input": "细胞内分子状态",
     "relation": "识别与信号耦合",
     "output": "响应强度与选择性",
-    "meaning": "感知模块把分子状态关联到表达或蛋白活动的变化。",
+    "meaning": "陈子博的蛋白逻辑、高小井的 RADAR 与姜凯议参与的 RADARS 属于不同路线，均把分子状态与可观察响应关联。",
     "limit": "培养细胞中的选择性不能直接外推到复杂组织。",
     "lookFor": "关注背景响应、细胞类型和重复验证。",
     "people": "陈子博（西湖大学生命科学学院助理教授） ：研究问题：如何把从头设计蛋白做成蛋白层计算、单蛋白多价感知与高保真精校回路？ 高小井（斯坦福大学化学工程系助理教授） ：研究问题：如何用人源蛋白酶、RNA 传感与多层级载体，降低潜在免疫风险并控住递送？ 姜凯议（普林斯顿大学 Omenn-Darling 生物工程研究所助理教授） ：研究问题：如何打通活细胞 RNA 感知、真核核酸工具挖掘与 AI 少样本蛋白质定向进化？",
     "sources": [
+      {
+        "doi": "10.1126/science.aay2790",
+        "url": "https://doi.org/10.1126/science.aay2790",
+        "title": "De novo design of protein logic gates.",
+        "year": "2020",
+        "metadataVerified": true
+      },
       {
         "doi": "10.1038/s41587-022-01493-x",
         "url": "https://doi.org/10.1038/s41587-022-01493-x",
@@ -87,10 +94,10 @@
         "metadataVerified": true
       },
       {
-        "doi": "10.1038/s41586-022-05280-1",
-        "url": "https://doi.org/10.1038/s41586-022-05280-1",
-        "title": "Programmable RNA sensing for cell monitoring and manipulation.",
-        "year": "2022",
+        "doi": "10.1038/s41587-022-01534-5",
+        "url": "https://doi.org/10.1038/s41587-022-01534-5",
+        "title": "Programmable eukaryotic protein synthesis with RNA sensors by harnessing ADAR.",
+        "year": "2023",
         "metadataVerified": true
       }
     ],
@@ -104,11 +111,11 @@
     "originalTitle": "不剪断 DNA：刘如谦如何把基因编辑改写成化学反应",
     "topic": "核酸与基因",
     "question": "编辑的分子结果与患者获益之间如何衔接？",
-    "input": "遗传变异或功能缺失",
+    "input": "遗传变异与研究问题",
     "relation": "基因信息改变",
-    "output": "分子修复与功能变化",
+    "output": "目标改变与功能读数",
     "meaning": "碱基编辑和先导编辑提供不同的信息改写方式，研究需分别评价目标改变与非预期结果。",
-    "limit": "分子层面的修复比例不能独立证明长期安全或临床获益。",
+    "limit": "分子编辑比例不能独立证明功能恢复、长期安全或临床获益。",
     "lookFor": "区分分子检测、细胞功能和患者相关终点。",
     "people": "David R. Liu（刘如谦） ：Harvard / Broad / HHMI · 2025 生命科学突破奖得主 十五年工程主线 ：PACE 连续进化 · 碱基与先导编辑 · PERT 与人体临床",
     "sources": [
@@ -257,6 +264,13 @@
         "title": "Complete substitution with modified nucleotides in self-amplifying RNA suppresses the interferon response and increases potency.",
         "year": "2025",
         "metadataVerified": true
+      },
+      {
+        "doi": "10.1016/j.cell.2026.05.030",
+        "url": "https://doi.org/10.1016/j.cell.2026.05.030",
+        "title": "Long-term reversal of Duchenne muscular dystrophy via circular arRNA-guided exon skipping in monkeys and humans.",
+        "year": "2026",
+        "metadataVerified": true
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -273,7 +287,7 @@
     "relation": "条件识别",
     "output": "免疫细胞响应",
     "meaning": "多条件识别试图让细胞响应更依赖所处环境。",
-    "limit": "识别更复杂也会增加失效模式；模型中的选择性需要人体证据。",
+    "limit": "复杂识别可能出现额外的漏识别或非预期作用；模型中的选择性不能代替人体证据。",
     "lookFor": "一起阅读效应、背景响应和随访中的安全信号。",
     "people": "Wendell A. Lim ：UCSF 细胞设计研究所创始主任 · HHMI 研究员 临床与师承坐标 ：串联 Carl H. June（宾大）与 Kole T. Roybal（UCSF）",
     "sources": [
