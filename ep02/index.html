@@ -5,24 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#fafafa">
-  <title>EP02 · 造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 · 合成生物学前沿人物专栏</title>
+  <title>蛋白质设计：David Baker 与 IPD 的计算、实验及转化路线 · 生物技术人物与机制</title>
   <meta name="description" content="从物理能量函数 Top7 到 2026 年开源模型，
 梳理 IPD 的三代方法演进与真实转化进度。">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Hui Ning">
-  <meta property="og:title" content="EP02 · 造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 · 合成生物学前沿人物专栏">
+  <meta property="og:title" content="蛋白质设计：David Baker 与 IPD 的计算、实验及转化路线">
   <meta property="og:description" content="从物理能量函数 Top7 到 2026 年开源模型，
 梳理 IPD 的三代方法演进与真实转化进度。">
   <meta property="og:url" content="https://alexbiotech.github.io/synbio-column/ep02/">
-  <meta property="og:image" content="https://alexbiotech.github.io/synbio-column/ep02/cards/01.webp">
+  <meta property="og:image" content="https://alexbiotech.github.io/synbio-column/ep02/cards/01-reading.svg">
   <link rel="canonical" href="https://alexbiotech.github.io/synbio-column/ep02/">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../assets/column.css?v=1">
   <script src="../assets/interactions.js" defer></script>
   <script src="../assets/column.js?v=2" defer></script>
+  <link rel="stylesheet" href="../assets/reading.css?v=1">
+  <script src="../assets/reading.js?v=1" defer></script>
 </head>
-<body>
+<body data-episode="ep02">
   <a class="skip-link" href="#main">跳到正文</a>
   <div class="site-shell">
     <header class="masthead">
@@ -32,24 +34,27 @@
     <main id="main" tabindex="-1">
       <a href="../" class="back"><span class="link-mark">全部 24 期</span></a>
       <header class="ep-header">
-        <p class="ep-meta">第一季 · EP02 · 蛋白设计宗师</p>
-        <h1>造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」</h1>
+        <p class="ep-meta">第 2 篇 · 计算与设计</p>
+        <h1>蛋白质设计：David Baker 与 IPD 的计算、实验及转化路线</h1>
         <p class="ep-subtitle">从物理能量函数 Top7 到 2026 年开源模型，
 梳理 IPD 的三代方法演进与真实转化进度。</p>
         <ul class="ep-people"><li><strong>David Baker</strong>：华盛顿大学教授 · IPD 主任 · HHMI 研究员 · 2024 诺贝尔化学奖得主之一</li><li><strong>IPD 开源协作生态</strong>：Rosetta Commons → RFdiffusion / RFD3 → 2026 与 NVIDIA 联合开源 RFD4-Proteina</li></ul>
-        <nav class="topic-jumps" aria-label="本篇导航"><a href="#article">深度长文</a><a href="#cards">10 张图卡</a><a href="#references">参考资料</a></nav>
+        <nav class="topic-jumps" aria-label="本篇导航"><a href="#mechanism">机制导读</a><a href="#article">阅读全文</a><a href="#cards">10 张图卡</a><a href="#references">参考资料</a></nav>
       </header>
+<section class="story-reading" id="mechanism" aria-label="机制与证据导读"><div data-reading-outlet><div class="lens-heading"><div><h2>蛋白设计与功能验证</h2><p>一个预测结构距离可用的蛋白功能还有哪些证据？</p></div></div><div class="lens-flow"><div class="lens-node"><span>研究对象</span><strong>结构或功能问题</strong></div><span class="lens-arrow" aria-hidden="true">→</span><div class="lens-node"><span>作用关系</span><strong>计算提出候选假说</strong></div><span class="lens-arrow" aria-hidden="true">→</span><div class="lens-node"><span>观察读数</span><strong>折叠与功能读数</strong></div></div><p class="lens-caption">概念示意。箭头表示作用关系，不表示效应大小或实验步骤。</p><p class="lens-explanation">结构预测和设计把问题转成可检验的候选；功能由实验测量。</p><div class="lens-boundary"><h3>结论到哪里为止</h3><p>结构置信度不能直接代表催化、结合、稳定性或临床价值。</p><p class="lens-look">阅读时核对：逐一核对预测结构、实测结构和功能实验。</p></div><details class="lens-sources"><summary>相关文献（2 篇）</summary><ul><li><a href="https://doi.org/10.1126/science.1089427" target="_blank" rel="noopener noreferrer">Design of a novel globular protein fold with atomic-level accuracy.</a></li><li><a href="https://doi.org/10.1038/s41586-023-06415-8" target="_blank" rel="noopener noreferrer">De novo design of protein structure and function with RFdiffusion.</a></li></ul></details></div><noscript><p>正文与参考资料可继续阅读。</p></noscript></section>
+<details class="cards-archive"><summary>查看原有 10 张图卡</summary><p>首张为机制导读；其余图卡保留文章的视觉摘要。研究进展与证据范围请结合正文及相关来源阅读。</p>
       <section class="cards-section" id="cards" aria-label="图文卡片">
         <div class="cards-bar">
           <h2>图卡速览（点击放大）</h2>
           <div class="cards-controls">
-            <span data-cards-status>1 / 10</span>
+            <span data-cards-status aria-live="polite">1 / 10</span>
             <button type="button" class="cards-btn" data-cards-prev aria-label="向左滚动图卡">←</button>
             <button type="button" class="cards-btn" data-cards-next aria-label="向右滚动图卡">→</button>
           </div>
         </div>
-        <div class="cards-track"><button type="button" class="card-slide" aria-label="查看第 1 张卡片"><img src="cards/01.webp" width="720" height="960" alt="造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 图卡 1" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 2 张卡片"><img src="cards/02.webp" width="720" height="960" alt="造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 图卡 2" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 3 张卡片"><img src="cards/03.webp" width="720" height="960" alt="造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 图卡 3" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 4 张卡片"><img src="cards/04.webp" width="720" height="960" alt="造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 图卡 4" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 5 张卡片"><img src="cards/05.webp" width="720" height="960" alt="造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 图卡 5" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 6 张卡片"><img src="cards/06.webp" width="720" height="960" alt="造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 图卡 6" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 7 张卡片"><img src="cards/07.webp" width="720" height="960" alt="造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 图卡 7" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 8 张卡片"><img src="cards/08.webp" width="720" height="960" alt="造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 图卡 8" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 9 张卡片"><img src="cards/09.webp" width="720" height="960" alt="造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 图卡 9" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 10 张卡片"><img src="cards/10.webp" width="720" height="960" alt="造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 图卡 10" loading="lazy"></button></div>
+        <div class="cards-track"><button type="button" class="card-slide" aria-label="查看第 1 张卡片"><img src="cards/01-reading.svg" width="720" height="960" alt="蛋白设计与功能验证：概念机制导读" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 2 张卡片"><img src="cards/02.webp" width="720" height="960" alt="蛋白设计与功能验证 · 图卡 2" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 3 张卡片"><img src="cards/03.webp" width="720" height="960" alt="蛋白设计与功能验证 · 图卡 3" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 4 张卡片"><img src="cards/04.webp" width="720" height="960" alt="蛋白设计与功能验证 · 图卡 4" loading="eager"></button><button type="button" class="card-slide" aria-label="查看第 5 张卡片"><img src="cards/05.webp" width="720" height="960" alt="蛋白设计与功能验证 · 图卡 5" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 6 张卡片"><img src="cards/06.webp" width="720" height="960" alt="蛋白设计与功能验证 · 图卡 6" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 7 张卡片"><img src="cards/07.webp" width="720" height="960" alt="蛋白设计与功能验证 · 图卡 7" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 8 张卡片"><img src="cards/08.webp" width="720" height="960" alt="蛋白设计与功能验证 · 图卡 8" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 9 张卡片"><img src="cards/09.webp" width="720" height="960" alt="蛋白设计与功能验证 · 图卡 9" loading="lazy"></button><button type="button" class="card-slide" aria-label="查看第 10 张卡片"><img src="cards/10.webp" width="720" height="960" alt="蛋白设计与功能验证 · 图卡 10" loading="lazy"></button></div>
       </section>
+</details>
       <article class="ep-article" id="article">
 <p>2024 年 10 月 9 日，诺贝尔化学奖一分为二：一半授予华盛顿大学教授、蛋白质设计研究所（IPD）主任、霍华德·休斯医学研究所（HHMI）研究员 David Baker，表彰「计算蛋白质设计」；另一半授予 Google DeepMind 的 Demis Hassabis 与 John M. Jumper，表彰「蛋白质结构预测」。</p>
 <p>两半奖金对应相反命题。结构预测面对自然界演化数十亿年的序列，判断其三维形状；从头设计（<em>de novo</em> protein design）方向正好相反：先指定自然界未曾演化过的形状或功能，再反推全新序列使其稳定折叠。</p>
@@ -133,7 +138,7 @@
   </div>
   <dialog id="card-dialog" aria-label="卡片大图">
     <div class="dialog-frame">
-      <img src="cards/01.webp" alt="造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」 图卡 1">
+      <img src="cards/01-reading.svg" alt="蛋白设计与功能验证：概念机制导读">
       <div class="dialog-bar">
         <button type="button" data-dialog-prev aria-label="上一张">← 上一张</button>
         <span data-dialog-idx>1 / 10</span>

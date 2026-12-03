@@ -44,8 +44,8 @@
   }
   syncDeckStatus();
 
-  if (prevBtn) prevBtn.addEventListener('click', () => track.scrollBy({ left: -cardStep() * 2, behavior: 'smooth' }));
-  if (nextBtn) nextBtn.addEventListener('click', () => track.scrollBy({ left: cardStep() * 2, behavior: 'smooth' }));
+  if (prevBtn) prevBtn.addEventListener('click', () => track.scrollBy({ left: -cardStep() * 2, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+  if (nextBtn) nextBtn.addEventListener('click', () => track.scrollBy({ left: cardStep() * 2, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
 
   if (!dialog) return;
   const dlgImg = dialog.querySelector('img');

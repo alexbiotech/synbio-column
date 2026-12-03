@@ -1,0 +1,794 @@
+[
+  {
+    "id": "ep01",
+    "title": "反馈与细胞状态",
+    "originalTitle": "同一期 Nature，一个细菌开关，一只不准的钟",
+    "topic": "细胞控制",
+    "question": "双稳态开关与振荡器解释了哪些不同的时间行为？",
+    "input": "外部信号",
+    "relation": "反馈关系",
+    "output": "细胞状态随时间变化",
+    "meaning": "短暂输入可以触发状态转换；周期性变化则需要观察完整时间轨迹。",
+    "limit": "群体平均曲线会掩盖单细胞差异，模型预测仍需活体测量。",
+    "lookFor": "区分状态保持、周期变化和细胞间波动。",
+    "people": "James J. Collins ：MIT / Wyss / Broad · 双稳态开关、纸基无细胞诊断、AI 抗菌药设计 Michael B. Elowitz ：Caltech / HHMI · 阻遏振荡器、单细胞噪声、哺乳动物蛋白神经网络",
+    "sources": [
+      {
+        "doi": "10.1038/35002125",
+        "url": "https://doi.org/10.1038/35002125",
+        "title": "A synthetic oscillatory network of transcriptional regulators.",
+        "year": "2000",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1038/35002131",
+        "url": "https://doi.org/10.1038/35002131",
+        "title": "Construction of a genetic toggle switch in Escherichia coli.",
+        "year": "2000",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep02",
+    "title": "蛋白设计与功能验证",
+    "originalTitle": "造出自然界没有的蛋白质：David Baker、AI 扩散模型与 IPD 的「共同大脑」",
+    "topic": "计算与设计",
+    "question": "一个预测结构距离可用的蛋白功能还有哪些证据？",
+    "input": "结构或功能问题",
+    "relation": "计算提出候选假说",
+    "output": "折叠与功能读数",
+    "meaning": "结构预测和设计把问题转成可检验的候选；功能由实验测量。",
+    "limit": "结构置信度不能直接代表催化、结合、稳定性或临床价值。",
+    "lookFor": "逐一核对预测结构、实测结构和功能实验。",
+    "people": "David Baker ：华盛顿大学教授 · IPD 主任 · HHMI 研究员 · 2024 诺贝尔化学奖得主之一 IPD 开源协作生态 ：Rosetta Commons → RFdiffusion / RFD3 → 2026 与 NVIDIA 联合开源 RFD4-Proteina",
+    "sources": [
+      {
+        "doi": "10.1126/science.1089427",
+        "url": "https://doi.org/10.1126/science.1089427",
+        "title": "Design of a novel globular protein fold with atomic-level accuracy.",
+        "year": "2003",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1038/s41586-023-06415-8",
+        "url": "https://doi.org/10.1038/s41586-023-06415-8",
+        "title": "De novo design of protein structure and function with RFdiffusion.",
+        "year": "2023",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep03",
+    "title": "细胞感知与响应",
+    "originalTitle": "相隔二十二天、名称相近的两套 RNA 工具，与三位年轻 PI 的细胞编程路线",
+    "topic": "细胞控制",
+    "question": "细胞内的识别事件如何连接到可观察的响应？",
+    "input": "细胞内分子状态",
+    "relation": "识别与信号耦合",
+    "output": "响应强度与选择性",
+    "meaning": "感知模块把分子状态关联到表达或蛋白活动的变化。",
+    "limit": "培养细胞中的选择性不能直接外推到复杂组织。",
+    "lookFor": "关注背景响应、细胞类型和重复验证。",
+    "people": "陈子博（西湖大学生命科学学院助理教授） ：研究问题：如何把从头设计蛋白做成蛋白层计算、单蛋白多价感知与高保真精校回路？ 高小井（斯坦福大学化学工程系助理教授） ：研究问题：如何用人源蛋白酶、RNA 传感与多层级载体，降低潜在免疫风险并控住递送？ 姜凯议（普林斯顿大学 Omenn-Darling 生物工程研究所助理教授） ：研究问题：如何打通活细胞 RNA 感知、真核核酸工具挖掘与 AI 少样本蛋白质定向进化？",
+    "sources": [
+      {
+        "doi": "10.1038/s41587-022-01493-x",
+        "url": "https://doi.org/10.1038/s41587-022-01493-x",
+        "title": "Modular, programmable RNA sensing using ADAR editing in living cells.",
+        "year": "2023",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1038/s41586-022-05280-1",
+        "url": "https://doi.org/10.1038/s41586-022-05280-1",
+        "title": "Programmable RNA sensing for cell monitoring and manipulation.",
+        "year": "2022",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep04",
+    "title": "基因编辑与修复结果",
+    "originalTitle": "不剪断 DNA：刘如谦如何把基因编辑改写成化学反应",
+    "topic": "核酸与基因",
+    "question": "编辑的分子结果与患者获益之间如何衔接？",
+    "input": "遗传变异或功能缺失",
+    "relation": "基因信息改变",
+    "output": "分子修复与功能变化",
+    "meaning": "碱基编辑和先导编辑提供不同的信息改写方式，研究需分别评价目标改变与非预期结果。",
+    "limit": "分子层面的修复比例不能独立证明长期安全或临床获益。",
+    "lookFor": "区分分子检测、细胞功能和患者相关终点。",
+    "people": "David R. Liu（刘如谦） ：Harvard / Broad / HHMI · 2025 生命科学突破奖得主 十五年工程主线 ：PACE 连续进化 · 碱基与先导编辑 · PERT 与人体临床",
+    "sources": [
+      {
+        "doi": "10.1038/nature17946",
+        "url": "https://doi.org/10.1038/nature17946",
+        "title": "Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage.",
+        "year": "2016",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1038/s41586-019-1711-4",
+        "url": "https://doi.org/10.1038/s41586-019-1711-4",
+        "title": "Search-and-replace genome editing without double-strand breaks or donor DNA.",
+        "year": "2019",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep05",
+    "title": "蛋白变化与功能选择",
+    "originalTitle": "试管进化与第 21 种氨基酸：AI 浪潮前的两座蛋白工程基石",
+    "topic": "计算与设计",
+    "question": "筛选得到的功能改善是否能迁移到实际使用环境？",
+    "input": "蛋白多样性",
+    "relation": "功能评价与选择",
+    "output": "可测量的性能差异",
+    "meaning": "定向进化通过评价和选择连接分子变化与功能；遗传密码扩展研究增加可用的化学功能。",
+    "limit": "筛选条件与实际环境不同时，性能排序可能改变。",
+    "lookFor": "核对评价对象、对照和环境依赖。",
+    "people": "Frances H. Arnold（加州理工学院 · 2018 诺贝尔化学奖） ：定向进化先驱 · 从 60% DMF 蛋白酶、碳-硅/碳-硼键催化到 2026 MLDE 与 AI 酶设计 Peter G. Schultz（Scripps Research 总裁兼 CEO） ：遗传密码扩展先驱 · 正交翻译体系写入第 21 种氨基酸 · Ambrx 定点 ADC 源头 Jason W. Chin（牛津 EIT GBI 创所所长 / 前剑桥 MRC-LMB） ：Schultz 博士后师承 · 全基因组压缩 Syn61（2019）到 Syn57（2025）与 SynHG 计划",
+    "sources": [
+      {
+        "doi": "10.1073/pnas.90.12.5618",
+        "url": "https://doi.org/10.1073/pnas.90.12.5618",
+        "title": "Tuning the activity of an enzyme for unusual environments: sequential random mutagenesis of subtilisin E for catalysis in dimethylformamide.",
+        "year": "1993",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1126/science.1060077",
+        "url": "https://doi.org/10.1126/science.1060077",
+        "title": "Expanding the genetic code of Escherichia coli.",
+        "year": "2001",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep06",
+    "title": "基因组模型与功能证据",
+    "originalTitle": "从写一个蛋白到写一段基因组：Patrick Hsu、Brian Hie 与 AI×Bio 的干湿闭环现实",
+    "topic": "计算与设计",
+    "question": "序列中的统计规律能回答哪些功能问题？",
+    "input": "公开序列记录",
+    "relation": "统计表示与推断",
+    "output": "功能相关假说",
+    "meaning": "基因组模型从既有数据学习规律，输出需要独立生物学证据解释。",
+    "limit": "相似性、预测能力和机制因果性是不同结论。",
+    "lookFor": "检查数据重叠、独立测试及功能验证范围。",
+    "people": "Patrick D. Hsu ：Arc Institute 联合创始人兼核心研究员 · 斯坦福医学院病理学系助理教授 Brian L. Hie ：斯坦福大学化学工程助理教授 · Arc Institute 驻所创新研究员",
+    "sources": [
+      {
+        "doi": "10.1126/science.ado9336",
+        "url": "https://doi.org/10.1126/science.ado9336",
+        "title": "Sequence modeling and design from molecular to genome scale with Evo.",
+        "year": "2024",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1016/j.cell.2024.11.015",
+        "url": "https://doi.org/10.1016/j.cell.2024.11.015",
+        "title": "How to build the virtual cell with artificial intelligence: Priorities and opportunities.",
+        "year": "2024",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep07",
+    "title": "基因治疗的递送与可及性",
+    "originalTitle": "220 万美元之后：Jennifer Doudna 与张锋如何推进降价与肝外递送",
+    "topic": "核酸与基因",
+    "question": "编辑方法在患者中起作用，还受到哪些环节限制？",
+    "input": "治疗目标与患者条件",
+    "relation": "递送及组织暴露",
+    "output": "功能终点与安全随访",
+    "meaning": "编辑潜力需要与目标组织可达性、持久性和治疗负担一起评价。",
+    "limit": "一种疾病的批准或一种器官的结果不能推广到所有人群。",
+    "lookFor": "按产品、适应证、地区和时间核对临床证据。",
+    "people": "Jennifer A. Doudna ：UC Berkeley / IGI / HHMI · 伞式监管草案、儿科中心、miniEDV 与肺部 RNP-LNP 张锋（Feng Zhang） ：MIT / Broad / McGovern / HHMI · Fanzor / TIGR-Tas 迷你剪刀、eCIS 与 dArc1 递送",
+    "sources": [
+      {
+        "doi": "10.1126/science.1225829",
+        "url": "https://doi.org/10.1126/science.1225829",
+        "title": "A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity.",
+        "year": "2012",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1056/NEJMoa2504747",
+        "url": "https://doi.org/10.1056/NEJMoa2504747",
+        "title": "Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease.",
+        "year": "2025",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep08",
+    "title": "RNA控制与时间响应",
+    "originalTitle": "三组 RNA 实验，分别控制在哪些细胞表达、表达多久、怎样改变剪接",
+    "topic": "核酸与基因",
+    "question": "细胞选择性、表达持续时间和剪接改变如何分别测量？",
+    "input": "RNA与细胞状态",
+    "relation": "表达或加工调节",
+    "output": "时间、位置与功能读数",
+    "meaning": "RNA研究可以关注表达发生的位置、维持的时间，或转录本加工后的功能。",
+    "limit": "三个问题的终点不同，不能用一个表达分数概括全部效果。",
+    "lookFor": "核对细胞背景、时间轴和功能读数。",
+    "people": "齊藤博英（京都大学 CiRA / 东京大学 IQB） ：研究问题：如何用 miRNA 门控与分体内含肽剪接，压低非靶细胞背景泄漏？ Anna Blakney（UBC） ：研究问题：saRNA 的载体选择、编码区密码子与小分子可控表达如何落地？ 魏文胜（北京大学 / 昌平实验室）及合作团队 ：研究问题：如何借内源 ADAR 结构设计与环状引导 RNA，修饰转录本与外显子剪接？",
+    "sources": [
+      {
+        "doi": "10.1016/j.stem.2015.04.005",
+        "url": "https://doi.org/10.1016/j.stem.2015.04.005",
+        "title": "Efficient Detection and Purification of Cell Populations Using Synthetic MicroRNA Switches.",
+        "year": "2015",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1038/s41587-024-02306-z",
+        "url": "https://doi.org/10.1038/s41587-024-02306-z",
+        "title": "Complete substitution with modified nucleotides in self-amplifying RNA suppresses the interferon response and increases potency.",
+        "year": "2025",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep09",
+    "title": "免疫细胞的识别逻辑",
+    "originalTitle": "给免疫细胞装上逻辑门：Wendell Lim 如何改写活细胞药物",
+    "topic": "细胞控制",
+    "question": "增加识别条件能否改善效应与安全性的平衡？",
+    "input": "组织与抗原环境",
+    "relation": "条件识别",
+    "output": "免疫细胞响应",
+    "meaning": "多条件识别试图让细胞响应更依赖所处环境。",
+    "limit": "识别更复杂也会增加失效模式；模型中的选择性需要人体证据。",
+    "lookFor": "一起阅读效应、背景响应和随访中的安全信号。",
+    "people": "Wendell A. Lim ：UCSF 细胞设计研究所创始主任 · HHMI 研究员 临床与师承坐标 ：串联 Carl H. June（宾大）与 Kole T. Roybal（UCSF）",
+    "sources": [
+      {
+        "doi": "10.1016/j.cell.2016.01.012",
+        "url": "https://doi.org/10.1016/j.cell.2016.01.012",
+        "title": "Engineering Customized Cell Sensing and Response Behaviors Using Synthetic Notch Receptors.",
+        "year": "2016",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1016/j.cell.2016.01.011",
+        "url": "https://doi.org/10.1016/j.cell.2016.01.011",
+        "title": "Precision Tumor Recognition by T Cells With Combinatorial Antigen-Sensing Circuits.",
+        "year": "2016",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep10",
+    "title": "生物制造与放大约束",
+    "originalTitle": "从摇瓶到百吨罐：三条合成生物制造路线的成本与工艺现实",
+    "topic": "制造与系统",
+    "question": "实验室产出为什么不能直接代表可持续制造？",
+    "input": "原料与生产系统",
+    "relation": "生物转化",
+    "output": "产品质量与单位成本",
+    "meaning": "产出、分离、质量和设施条件共同决定制造路线的可行性。",
+    "limit": "单项产量改善不能覆盖原料、后处理和稳定运行成本。",
+    "lookFor": "比较系统边界、产品标准和放大证据。",
+    "people": "Jay D. Keasling（UC Berkeley 教授 / LBNL / JBEI CEO） ：代谢工程先驱 · 青蒿酸酵母通路与 Amyris 教训 · 持续推进聚酮合酶燃料与可回收塑料 Christina D. Smolke（斯坦福大学教授 / Antheia 联创兼 CEO） ：Keasling 博士生师承 · 20 余步酵母多区室造药原料 · 2024–26 商业交付蒂巴因 陈国强（清华大学教授 / 合成与系统生物学中心主任） ：下一代工业生物技术（NGIB）提出者 · 艾丁湖嗜盐菌开放无灭菌发酵 PHA · 2026 攻克低盐路线",
+    "sources": [
+      {
+        "doi": "10.1038/nature12051",
+        "url": "https://doi.org/10.1038/nature12051",
+        "title": "High-level semi-synthetic production of the potent antimalarial artemisinin.",
+        "year": "2013",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1016/j.joule.2022.05.011",
+        "url": "https://doi.org/10.1016/j.joule.2022.05.011",
+        "title": "Biosynthesis of polycyclopropanated high energy biofuels",
+        "year": "2022",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep11",
+    "title": "RNA药物与免疫结局",
+    "originalTitle": "改写一枚核苷之后：mRNA 疫苗与个体化肿瘤治疗的临床现实",
+    "topic": "核酸与基因",
+    "question": "分子表达如何连接到特定疾病中的临床终点？",
+    "input": "治疗相关信息",
+    "relation": "暂时表达与免疫响应",
+    "output": "疾病相关结局",
+    "meaning": "RNA医学的证据链包含表达、免疫变化和患者结局，三个层级需要各自的测量。",
+    "limit": "一种疫苗的有效性不能证明其他适应证或递送方式有效。",
+    "lookFor": "按研究人群、对照、终点与随访核对结论。",
+    "people": "Katalin Karikó × Drew Weissman ：塞格德大学 / 宾大 · 2023 诺奖得主 · 修饰核苷降低 TLR 识别与 HPLC 纯化 Uğur Şahin & Özlem Türeci ：BioNTech 联合创始人 · RNA-LPX 肿瘤疫苗、光速计划与 2026 新公司 Arife SE",
+    "sources": [
+      {
+        "doi": "10.1016/j.immuni.2005.06.008",
+        "url": "https://doi.org/10.1016/j.immuni.2005.06.008",
+        "title": "Suppression of RNA recognition by Toll-like receptors: the impact of nucleoside modification and the evolutionary origin of RNA.",
+        "year": "2005",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1056/NEJMoa2034577",
+        "url": "https://doi.org/10.1056/NEJMoa2034577",
+        "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine.",
+        "year": "2020",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep12",
+    "title": "组织替代与功能重建",
+    "originalTitle": "69 处基因组编辑的猪肾与小分子重编程的胰岛：生命工程走进人体之后",
+    "topic": "细胞与组织",
+    "question": "替代细胞或器官能否持续完成患者需要的功能？",
+    "input": "组织功能缺失",
+    "relation": "细胞或器官替代",
+    "output": "功能、存活与排斥",
+    "meaning": "移植物的功能和宿主反应共同决定组织替代的结果。",
+    "limit": "早期个案不能确定广泛适用性；免疫抑制和长期随访属于独立证据。",
+    "lookFor": "分开查看功能恢复、移植物存活和不良事件。",
+    "people": "George M. Church ：Harvard Medical School / Wyss · MAGE、C321.ΔA、eGenesis 异种器官、AI AAV 与抗衰老 邓宏魁（Hongkui Deng） ：北京大学 / 昌平实验室 / 中科院院士 · 化学重编程 CiPS、p53 护航机制、自体胰岛与自动化",
+    "sources": [
+      {
+        "doi": "10.1038/s41586-023-06594-4",
+        "url": "https://doi.org/10.1038/s41586-023-06594-4",
+        "title": "Design and testing of a humanized porcine donor for xenotransplantation.",
+        "year": "2023",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1056/NEJMoa2412747",
+        "url": "https://doi.org/10.1056/NEJMoa2412747",
+        "title": "Xenotransplantation of a Porcine Kidney for End-Stage Kidney Disease.",
+        "year": "2025",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep13",
+    "title": "蛋白降解与药物效应",
+    "originalTitle": "造出全球首款 PROTAC 药，为何 11 天后就转手？",
+    "topic": "分子作用",
+    "question": "靶蛋白减少能否转化为可靠的疾病获益？",
+    "input": "目标蛋白",
+    "relation": "细胞内降解过程",
+    "output": "蛋白水平与功能变化",
+    "meaning": "降解路线改变蛋白数量，需将分子读数与药理、耐受性和临床结局连接。",
+    "limit": "降解程度并不等同于疗效，药物暴露和组织背景也影响结果。",
+    "lookFor": "区分靶点下降、疾病信号和患者获益。",
+    "people": "Craig M. Crews ：Yale 讲席教授 · PROTAC 与 RIPTAC 开拓者（Arvinas / Halda） Benjamin L. Ebert ：Dana-Farber 院长兼 CEO · 分子胶机制破局者（Neomorph） Jay Bradner（延伸） ：Amgen 研发 EVP & CSO · dBET1 把 CRBN 接入 PROTAC",
+    "sources": [
+      {
+        "doi": "10.1073/pnas.141230798",
+        "url": "https://doi.org/10.1073/pnas.141230798",
+        "title": "Protacs: chimeric molecules that target proteins to the Skp1-Cullin-F box complex for ubiquitination and degradation.",
+        "year": "2001",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1038/nchembio.1858",
+        "url": "https://doi.org/10.1038/nchembio.1858",
+        "title": "Catalytic in vivo protein knockdown by small-molecule PROTACs.",
+        "year": "2015",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep14",
+    "title": "空间测量与组织解释",
+    "originalTitle": "把「切薄」的组织还给三维：王潇与完整组织里的 RNA 翻译现场",
+    "topic": "测量与证据",
+    "question": "分子位置提供了哪些单一总量测量无法提供的信息？",
+    "input": "保留空间信息的样本",
+    "relation": "分子定位与读出",
+    "output": "组织中的空间分布",
+    "meaning": "空间组学把分子测量与组织位置关联，帮助提出细胞关系假说。",
+    "limit": "共定位不等于相互作用或因果关系；覆盖和分辨率有权衡。",
+    "lookFor": "核对检测覆盖、空间尺度与独立验证。",
+    "people": "王潇（Xiao Wang） ：MIT 化学系终身副教授 · Broad Institute 核心成员 · Stellaromics 科学联创 核心演进与商业载体 ：STARmap（2018）→ RIBOmap（2023）→ Deep-STARmap（2025）→ Pyxa（2026）",
+    "sources": [
+      {
+        "doi": "10.1126/science.aat5691",
+        "url": "https://doi.org/10.1126/science.aat5691",
+        "title": "Three-dimensional intact-tissue sequencing of single-cell transcriptional states.",
+        "year": "2018",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1126/science.add3067",
+        "url": "https://doi.org/10.1126/science.add3067",
+        "title": "Spatially resolved single-cell translatomics at molecular resolution.",
+        "year": "2023",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep15",
+    "title": "生物系统的可预测性",
+    "originalTitle": "硅芯片比喻失效二十年后：三位合成生物学先驱的农田、临床与监测路线",
+    "topic": "制造与系统",
+    "question": "工程模块进入不同环境后，哪些行为还可预测？",
+    "input": "设计目标与生物背景",
+    "relation": "模块之间的相互作用",
+    "output": "环境中的系统行为",
+    "meaning": "细胞的资源、噪声和生长状态会影响模块组合后的表现。",
+    "limit": "单个元件的行为不能直接推定整个系统的行为。",
+    "lookFor": "检查环境变化、模块耦合与系统级验证。",
+    "people": "Christopher A. Voigt（MIT） ：Cello 编译器、2026 活体电路板与 Pivot Bio 玉米农田固氮争议 Ron Weiss（MIT） ：哺乳动物纯 RNA 逻辑开关与 Strand Therapeutics 可编程 mRNA 临床 Drew Endy（Stanford / 胡佛研究所） ：从 2005 工程三支柱转向镜像生命红线与生物情报（BIOINT）蓝图",
+    "sources": [
+      {
+        "doi": "10.1038/nature04342",
+        "url": "https://doi.org/10.1038/nature04342",
+        "title": "Foundations for engineering biology.",
+        "year": "2005",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1126/science.aac7341",
+        "url": "https://doi.org/10.1126/science.aac7341",
+        "title": "Genetic circuit design automation.",
+        "year": "2016",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep16",
+    "title": "生物年龄与干预证据",
+    "originalTitle": "犬类延寿药闯关 FDA，血液能算出器官年龄吗？",
+    "topic": "测量与证据",
+    "question": "预测年龄的指标能否证明干预延长了健康寿命？",
+    "input": "纵向样本与个体信息",
+    "relation": "生物标志物建模",
+    "output": "风险或年龄估计",
+    "meaning": "生物年龄模型总结与衰老相关的信号；干预效应需要另外的研究设计。",
+    "limit": "预测关联不能证明逆转衰老，动物和人的结论也需分开。",
+    "lookFor": "核对预测效度、功能终点、对照与监管状态。",
+    "people": "Tony Wyss-Coray（斯坦福大学） ：血浆蛋白组器官时钟（2023 Nature / 2025 Nat Med）与 40+ 细胞时钟（2026） Celine Halioua（Loyal 创始人兼 CEO） ：伴侣犬延寿药 FDA 兽药 XCA 先导路径 · LOY-001/002/003 与 STAY 1,300 犬双盲试验 Matt Kaeberlein（Dog Aging Project / Optispan） ：目标招募 580 犬的 TRIAD 雷帕霉素双盲试验 · 人体 RAPA-EX-01 与生物龄检测批评",
+    "sources": [
+      {
+        "doi": "10.1038/s41586-023-06802-1",
+        "url": "https://doi.org/10.1038/s41586-023-06802-1",
+        "title": "Organ aging signatures in the plasma proteome track health and disease.",
+        "year": "2023",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1038/s41591-025-03798-1",
+        "url": "https://doi.org/10.1038/s41591-025-03798-1",
+        "title": "Plasma proteomics links brain and immune system aging with healthspan and longevity.",
+        "year": "2025",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep17",
+    "title": "分子计算与检测读出",
+    "originalTitle": "同用 DNA 碱基编程：钱璐璐的分子学习与尹鹏的超敏诊断",
+    "topic": "测量与证据",
+    "question": "分子系统如何把识别关系变成可读的信号？",
+    "input": "分子识别事件",
+    "relation": "信息传递与信号整合",
+    "output": "模式识别或检测结果",
+    "meaning": "分子计算与诊断都关联输入信号和输出，但任务、环境和验证标准不同。",
+    "limit": "受控条件下的演示不等于在复杂样本中稳定运行。",
+    "lookFor": "分别核对错误率、背景信号和真实样本验证。",
+    "people": "钱璐璐（Lulu Qian · Caltech） ：DNA 链置换神经网络 · 2025 年秋背靠背两篇 Nature（监督学习 + 热能充电复位） 尹鹏（Peng Yin · HMS / Wyss） ：DNA bricks、Exchange-PAINT、Thermal-plex 与 Spear Bio / Ultivue 体外转化矩阵",
+    "sources": [
+      {
+        "doi": "10.1038/nature10262",
+        "url": "https://doi.org/10.1038/nature10262",
+        "title": "Neural network computation with DNA strand displacement cascades.",
+        "year": "2011",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1038/nmeth.2835",
+        "url": "https://doi.org/10.1038/nmeth.2835",
+        "title": "Multiplexed 3D cellular super-resolution imaging with DNA-PAINT and Exchange-PAINT.",
+        "year": "2014",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep18",
+    "title": "靶点发现与临床验证",
+    "originalTitle": "王晓东 × 李文辉：从发现 NTCP 受体到立贝韦塔单抗获批，北生所的十三年原创药路",
+    "topic": "分子作用",
+    "question": "发现疾病相关靶点后，还需哪些证据支持治疗？",
+    "input": "疾病相关过程",
+    "relation": "针对性的干预",
+    "output": "患者结局与安全性",
+    "meaning": "基础研究定位可干预环节，药物研究再检验干预能否带来患者获益。",
+    "limit": "机制证据、早期临床信号和监管批准属于不同层级。",
+    "lookFor": "核对原始论文、具体批准范围与确证随访。",
+    "people": "王晓东（Xiaodong Wang） ：NIBS 所长 / BeOne Medicines 联创 · 线粒体凋亡、坏死性凋亡、2025–2026 细胞与小鼠新通路及全球肿瘤商业化 李文辉（Wenhui Li） ：NIBS / 清华生物医学交叉研究院 / 华辉安健联创 · 2003 ACE2、2012 NTCP 受体、2026 HBV SCARF2 与立贝韦塔单抗",
+    "sources": [
+      {
+        "doi": "10.7554/eLife.00049",
+        "url": "https://doi.org/10.7554/eLife.00049",
+        "title": "Sodium taurocholate cotransporting polypeptide is a functional receptor for human hepatitis B and D virus.",
+        "year": "2012",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.7554/eLife.26738",
+        "url": "https://doi.org/10.7554/eLife.26738",
+        "title": "A potent human neutralizing antibody Fc-dependently reduces established HBV infections.",
+        "year": "2017",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep19",
+    "title": "胞外作用与细胞内处理",
+    "originalTitle": "LYTAC 公司上市，活细胞测绘长出开关：Carolyn Bertozzi 与 Alice Ting 的双轨路",
+    "topic": "分子作用",
+    "question": "分子接近、位置和清除分别说明什么？",
+    "input": "胞外或膜相关分子",
+    "relation": "细胞识别与处理",
+    "output": "分子变化与功能读数",
+    "meaning": "胞外靶向降解和活细胞测绘回答不同问题：前者改变分子命运，后者记录邻近关系。",
+    "limit": "邻近标记不直接证明功能作用；分子清除也需要药效验证。",
+    "lookFor": "将测量工具与治疗干预的证据分开。",
+    "people": "Carolyn R. Bertozzi（Stanford / HHMI） ：2022 诺贝尔化学奖 · 生物正交、LYTAC 胞外降解、2025/26 AbLecs 糖免疫与 Lycia/Palleon 转化 Alice Y. Ting（Stanford / CZ Biohub） ：APEX2 / TurboID / LaccID 活细胞邻近标记、2025 Nature 合成 GPCR（PAGER）与 Addgene 工具生态",
+    "sources": [
+      {
+        "doi": "10.1038/s41586-020-2545-9",
+        "url": "https://doi.org/10.1038/s41586-020-2545-9",
+        "title": "Lysosome-targeting chimaeras for degradation of extracellular proteins.",
+        "year": "2020",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1038/nbt.4201",
+        "url": "https://doi.org/10.1038/nbt.4201",
+        "title": "Efficient proximity labeling in living cells and organisms with TurboID.",
+        "year": "2018",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep20",
+    "title": "治疗响应的时空约束",
+    "originalTitle": "当瑞士导师试水无细胞路线：三位中国学者如何应对治疗线路的「慢、漏、难递送」",
+    "topic": "细胞控制",
+    "question": "治疗效应出现的时间和位置如何影响安全边界？",
+    "input": "生理或疾病状态",
+    "relation": "条件相关的治疗响应",
+    "output": "功能变化与非预期作用",
+    "meaning": "响应的延迟、背景活动和组织环境会影响治疗系统的可用性。",
+    "limit": "局部模型中的响应不能直接代表人体中的选择性和持久性。",
+    "lookFor": "分开记录效应、时间变化与非目标作用。",
+    "people": "谢震（清华大学 / 合生基因 Syngentech） ：从 Science 2011 HeLa 分类器到 SynOV1.1 溶瘤腺病毒：多输入防漏与 I 期临床现状 叶海峰（华东师范大学） ：从手机光控细胞到近红外肿瘤菌 NETMAP 与口服闭环益生菌 GIFT（Nature 2026） 解明岐（西湖大学） ：从 TriLoS 三态逻辑到 ERAD 分钟级分泌开关 + 单 AAV（Nature Communications 2026）",
+    "sources": [
+      {
+        "doi": "10.1038/s42255-023-00850-7",
+        "url": "https://doi.org/10.1038/s42255-023-00850-7",
+        "title": "An electrogenetic interface to program mammalian gene expression by direct current.",
+        "year": "2023",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1126/science.aau7187",
+        "url": "https://doi.org/10.1126/science.aau7187",
+        "title": "Electrogenetic cellular insulin release for real-time glycemic control in type 1 diabetic mice.",
+        "year": "2020",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep21",
+    "title": "无细胞系统的应用边界",
+    "originalTitle": "砸开细胞壁之后：无细胞工程的成本、现场与落地边界",
+    "topic": "制造与系统",
+    "question": "移出活细胞之后，哪些控制更容易，哪些成本仍然存在？",
+    "input": "生物反应能力",
+    "relation": "离体反应体系",
+    "output": "测量或生产结果",
+    "meaning": "无细胞体系把部分生物功能放到可观察的离体环境，适合不同的测量与应用场景。",
+    "limit": "可控性不自动带来低成本，稳定性和批间差异仍需评价。",
+    "lookFor": "比较用途、系统边界、重复性和完整成本。",
+    "people": "Michael C. Jewett（Stanford） ：Cytomim 能源再生 · Ribo-T 核糖体 · 2026 sfGFP ~$39/g 试剂配方与 NSF DREAM 云实验室 Keith Pardee（University of Toronto） ：冻干无细胞传感（2014–2016 Cell）· 2026 全球 6 国 10 站点分布式制造网络",
+    "sources": [
+      {
+        "doi": "10.1002/bit.20026",
+        "url": "https://doi.org/10.1002/bit.20026",
+        "title": "Mimicking the Escherichia coli cytoplasmic environment activates long-lived and efficient cell-free protein synthesis.",
+        "year": "2004",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1038/msb.2008.57",
+        "url": "https://doi.org/10.1038/msb.2008.57",
+        "title": "An integrated cell-free metabolic platform for protein production and synthetic biology.",
+        "year": "2008",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep22",
+    "title": "定量模型与转化证据",
+    "originalTitle": "论文和大设施起量之后：赵国屏、张先恩与刘陈立如何面对转化「死亡谷」",
+    "topic": "制造与系统",
+    "question": "研究设施和定量模型如何连接到可复用的结果？",
+    "input": "可测量的生物问题",
+    "relation": "模型与实验反馈",
+    "output": "可重复的系统表现",
+    "meaning": "设施和模型支持更系统的测量；可复用性来自跨条件和跨团队的证据。",
+    "limit": "论文数量或设施规模不能单独证明产业转化效果。",
+    "lookFor": "检查测量标准、外部复现及应用环境。",
+    "people": "赵国屏（中国科学院院士） ：「建物致知/用」、白箱+黑箱自主实验室与分类分级科学监管 张先恩（深理工合成生物学院 / 生物物理所） ：国家专项顶层设计、《路线图 2030》、标准与建制化育人 刘陈立（中科院深圳先进院 / 定量合生国重） ：定量生长规律、2025 Cell 细菌免疫迟滞机制与 SynCell Asia",
+    "sources": [
+      {
+        "doi": "10.1038/s41586-019-1734-x",
+        "url": "https://doi.org/10.1038/s41586-019-1734-x",
+        "title": "An evolutionarily stable strategy to colonize spatially extended habitats.",
+        "year": "2019",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1016/j.cell.2025.02.002",
+        "url": "https://doi.org/10.1016/j.cell.2025.02.002",
+        "title": "Bacterial immunotherapy leveraging IL-10R hysteresis for both phagocytosis evasion and tumor immunity revitalization.",
+        "year": "2025",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep23",
+    "title": "AI制药的证据链",
+    "originalTitle": "诺奖两年后，AI 制药走上三条岔路：Demis Hassabis、Daphne Koller 与 Molly Gibson",
+    "topic": "计算与设计",
+    "question": "计算上的进步在哪一层转化成了可验证的药物进展？",
+    "input": "分子与表型数据",
+    "relation": "模型提出假说",
+    "output": "实验及临床证据",
+    "meaning": "结构、表型和生成模型服务于不同研发环节，需按各自任务评价。",
+    "limit": "融资、合作和计算基准不能替代人体疗效终点。",
+    "lookFor": "分开记录计算评测、实验结果、登记研究和临床结局。",
+    "people": "Demis Hassabis（Google DeepMind / Isomorphic Labs） ：2024 诺奖得主 · 闭源引擎 IsoDDE 与 $7.7B 三轮融资，11.28 未见公开首例人体给药 Daphne Koller（insitro 创始人兼 CEO） ：人类遗传学 + iPSC 数据工厂 · 警示「旧靶标分子丰裕」，2025.05 裁员 22% Molly Gibson（Generate / Expedition 联创；Expedition 创始 CEO） ：Generate 联合创始人 · 2025.10 任 Expedition 创始 CEO（现任 CEO 为 Alec Reynolds）",
+    "sources": [
+      {
+        "doi": "10.1038/s41586-021-03819-2",
+        "url": "https://doi.org/10.1038/s41586-021-03819-2",
+        "title": "Highly accurate protein structure prediction with AlphaFold.",
+        "year": "2021",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1038/s41586-024-07487-w",
+        "url": "https://doi.org/10.1038/s41586-024-07487-w",
+        "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3.",
+        "year": "2024",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  },
+  {
+    "id": "ep24",
+    "title": "细胞模块的重构与耦合",
+    "originalTitle": "不改现成细菌，用无生命分子从零拼出一个活细胞：Cees Dekker × Petra Schwille 与人工生命的真实边界",
+    "topic": "细胞与组织",
+    "question": "分开的生命功能能否在同一系统里持续协同？",
+    "input": "简化的细胞模块",
+    "relation": "功能之间的耦合",
+    "output": "受控条件下的系统行为",
+    "meaning": "人工细胞研究分解生命功能，再研究边界、生长和分裂等过程如何相互配合。",
+    "limit": "单个过程或局部耦合的演示不等于获得持续自维持的生命系统。",
+    "lookFor": "查看耦合了哪些功能、持续多久、哪些功能仍由外部支持。",
+    "people": "Cees Dekker ：TU Delft / Kavli Institute · 纳米孔、condensin 环挤出、Dynamin A 膜剪断与 EVOLF 十年计划 Petra Schwille ：Max Planck Institute of Biochemistry · MinDE 自组织行波、cytoFtsN 分裂环收缩与 PUREdrop",
+    "sources": [
+      {
+        "doi": "10.1126/science.1154413",
+        "url": "https://doi.org/10.1126/science.1154413",
+        "title": "Spatial regulators for bacterial cell division self-organize into surface waves in vitro.",
+        "year": "2008",
+        "metadataVerified": true
+      },
+      {
+        "doi": "10.1038/ncomms10447",
+        "url": "https://doi.org/10.1038/ncomms10447",
+        "title": "Octanol-assisted liposome assembly on chip.",
+        "year": "2016",
+        "metadataVerified": true
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "diagram": "conceptual",
+    "baselineDate": "2026-11-29"
+  }
+]
