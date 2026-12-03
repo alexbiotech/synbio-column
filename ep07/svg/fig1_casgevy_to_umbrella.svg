@@ -38,7 +38,7 @@
 
   <!-- Bottom Reality Box Left -->
   <rect x="26" y="316" width="406" height="158" rx="9" fill="#FFFFFF" stroke="#E2D9C9" stroke-width="1.5"/>
-  <text x="42" y="344" font-size="15" font-weight="700" fill="#3B3128">2025–2026 商业实测与疾病背景</text>
+  <text x="42" y="344" font-size="15" font-weight="700" fill="#3B3128">2025–2026 商业数据与疾病背景</text>
   <line x1="42" y1="356" x2="416" y2="356" stroke="#EAE2D3" stroke-width="1.2"/>
   <text x="42" y="382" font-size="13.5" fill="#1D1916">• 药品目录价：<tspan font-weight="700" fill="#B2472E">220 万美元</tspan>（不含清髓住院费）</text>
   <text x="42" y="408" font-size="13.5" fill="#1D1916">• 2025（SCD+TDT）：<tspan font-weight="700" fill="#B2472E">64 例回输</tspan> / 147 采集 / 301 启动</text>

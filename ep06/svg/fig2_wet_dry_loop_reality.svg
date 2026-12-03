@@ -35,7 +35,7 @@
   <!-- Column 2: 2026 Hard Reality Wall -->
   <rect x="317" y="8" width="286" height="428" rx="12" fill="#FDF8F4" stroke="#DEC5B8" stroke-width="1.8"/>
   <rect x="333" y="22" width="184" height="30" rx="5" fill="#B2472E"/>
-  <text x="425" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFDF8">二 · 2026 基准实测</text>
+  <text x="425" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFDF8">二 · 2026 基准与实验结果</text>
   <text x="333" y="78" font-size="20" font-weight="700" fill="#1D1916">复杂真核暴露短板</text>
 
   <rect x="333" y="96" width="254" height="92" rx="7" fill="#FFFFFF" stroke="#D9A798" stroke-width="1.5"/>
